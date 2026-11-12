@@ -63,7 +63,7 @@ tags:
     - [[3.10 - ThreadGroup]] ✅
     - [[3.11 - ThreadFactory]] ✅
     - [[3.12 - ThreadLocal]] ✅
-    - [[3.E - Ejercicios del Tema 3]] (en curso: ejercicios 3.1–3.4)
+    - [[3.E - Ejercicios del Tema 3]] (en curso: ejercicios 3.1–3.9)
     
 - 4 - Cerrojos
     - [Intro 4]
