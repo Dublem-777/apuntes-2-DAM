@@ -10,19 +10,311 @@ tags:
 
 ## Temas
 
-- [[01 - Planificacion de interfaces graficas]] ✅ completo
-- [[02 - Fundamentos del diseno UI-UX]] ✅ completo
-- [[03 - Introduccion al Design Thinking]] ✅ completo
-
-## Actividades evaluables
-
-- [[01.1 - Actividades evaluables 01]] ✅ 6 ejercicios resueltos (unidades 01–06) — solo faltan las capturas
-- [[01.2 - Actividades evaluables 02]] ✅ 2 pantallas de EcoVida Explorer en móvil y escritorio — falta publicarlo en el foro
-- [[01.3 - Actividades evaluables 02 - Version B]] ✅ las mismas pantallas con otra disposición
-- [[02.1 - Actividad evaluable - Rediseño accesible de Lens para Amazon]] · Rediseño accesible de una búsqueda visual
-- [[03.1 - Customer Journey Map - App de guardias]] ✅ dos perfiles: receptiva y menos receptiva
-- [[04.1 - Formulario de registro movil]] ✅ formulario de registro en 4 pantallas con validación (HTML + PDF)
-
-## Recursos
-
-- [[Aprende Dart - Moises Belchin - Patricia Juberias.pdf|Aprende Dart (Moisés Belchín y Patricia Juberías)]]
+- [[01 - Planificación de interfaces gráficas]] ✅ completo
+	- [[01 - Planificación de interfaces gráficas#1. Introducción y contexto profesional|1. Introducción y contexto profesional]] ✅
+		- 1.1 Características clave de las interfaces gráficas ✅
+		- 1.2 El papel del diseñador de interfaces ✅
+		- 1.3 Colaboración con equipos de desarrollo, UX y cliente ✅
+		- 1.4 Objetivos de una interfaz gráfica ✅
+	- [[01 - Planificación de interfaces gráficas#2. Tipos de interfaces gráficas|2. Tipos de interfaces gráficas]] ✅
+		- 2.1 Interfaces de escritorio (Windows, MacOS, Linux) ✅
+		- 2.2 Interfaces móviles (Android, iOS) ✅
+		- 2.3 Interfaces híbridas (app multiplataforma) ✅
+		- 2.4 Realidad Aumentada (AR) y Realidad Virtual (VR) ✅
+		- 2.5 Interfaces gestuales (Kinect, sensores) ✅
+		- 2.6 Interfaces por voz (asistentes personales) ✅
+		- 2.7 Resumen de los distintos tipos de interfaces ✅
+	- [[01 - Planificación de interfaces gráficas#3. Usabilidad y experiencia de usuario|3. Usabilidad y experiencia de usuario]] ✅
+		- 3.1 Definición y principios de usabilidad ✅
+		- 3.2 Diferencias entre usabilidad y experiencia de usuario (UX) ✅
+		- 3.3 Métricas de evaluación ✅
+		- 3.4 Heurísticas de usabilidad de Jakob Nielsen ✅
+		- 3.5 Accesibilidad principios básicos ✅
+	- [[01 - Planificación de interfaces gráficas#4. Diseño visual y percepción|4. Diseño visual y percepción]] ✅
+		- 4.1 Teoría de la Gestalt aplicada al diseño ✅
+		- 4.2 Colorimetría y representación del color ✅
+		- 4.3 Tipografía y legibilidad ✅
+		- 4.4 Composición y coherencia visual ✅
+		- 4.5 Iconografía y semiótica visual ✅
+	- [[01 - Planificación de interfaces gráficas#5. Guías de estilo|5. Guías de estilo]] ✅
+		- 5.1 ¿Qué es y para qué sirve una guía de estilo? ✅
+		- 5.2 Elementos comunes en una guía de estilo ✅
+		- 5.3 Ventajas de usar una guía de estilo ✅
+		- 5.4 Ejemplos reales de guías de estilo ✅
+	- [[01 - Planificación de interfaces gráficas#6. Componentes y estructuras de una interfaz|6. Componentes y estructuras de una interfaz]] ✅
+		- 6.1 Componentes típicos ✅
+		- 6.2 Estructura de ventanas ✅
+		- 6.3 Interfaces SDI vs MDI ✅
+		- 6.4 Patrones de interacción ✅
+	- [[01 - Planificación de interfaces gráficas#7. Planificación del diseño de la interfaz|7. Planificación del diseño de la interfaz]] ✅
+		- 7.1 Investigación del usuario ✅
+		- 7.2 Modelado conceptual ✅
+		- 7.3 Flujos de navegación y diagramas ✅
+		- 7.4 Mapa de pantallas o módulos ✅
+		- 7.5 Wireframes (estructuras básicas) ✅
+		- 7.6 Mockups (maquetas visuales detalladas) ✅
+		- 7.7 Documentación del diseño ✅
+	- [[01 - Planificación de interfaces gráficas#8. Herramientas de diseño y prototipado (sin código)|8. Herramientas de diseño y prototipado (sin código)]] ✅
+		- 8.1 Introducción a herramientas visuales ✅
+		- 8.2 Comparativa básica funcionalidad y uso educativo ✅
+- [[02 - Fundamentos del diseño UI - UX]] ✅ completo
+	- [[02 - Fundamentos del diseño UI - UX#1. Introducción - Diseño UI/UX, dos caras de una misma moneda|1. Introducción - Diseño UI/UX, dos caras de una misma moneda]] ✅
+		- 1.1 ¿UI o UX? Diferencias clave ✅
+		- 1.2 ¿Por qué son complementarios? ✅
+		- 1.3 El usuario en el centro ✅
+		- 1.4 Impacto en el negocio ✅
+		- 1.5 La analogía del restaurante ✅
+	- [[02 - Fundamentos del diseño UI - UX#2. Principios de diseño de interfaces gráficas|2. Principios de diseño de interfaces gráficas]] ✅
+		- 2.1 Consistencia (el déjà vu positivo) ✅
+		- 2.2 Visibilidad del estado del sistema (¿esto sigue vivo?) ✅
+		- 2.3 Control y libertad del usuario (la puerta de emergencia) ✅
+		- 2.4 Prevención de errores (mejor un «no puedes» que un «ups») ✅
+		- 2.5 Reconocimiento antes que recuerdo (¿dónde estaba eso? ¡ah, aquí!) ✅
+	- [[02 - Fundamentos del diseño UI - UX#3. Arquitectura emocional - Diseño centrado en el usuario|3. Arquitectura emocional - Diseño centrado en el usuario]] ✅
+		- 3.1 ¿Por qué las emociones importan en el diseño? ✅
+		- 3.2 Claves para diseñar emociones ✅
+		- 3.3 Ejemplo profundo - El botón que cobra vida ✅
+		- 3.4 Técnicas avanzadas para conectar emocionalmente ✅
+	- [[02 - Fundamentos del diseño UI - UX#4. Modelos mentales y diseño intuitivo - Hablar el idioma del usuario|4. Modelos mentales y diseño intuitivo - Hablar el idioma del usuario]] ✅
+		- 4.1 ¿Qué es un modelo mental? ✅
+		- 4.2 Claves para diseñar con modelos mentales ✅
+		- 4.3 Casos de fracaso por ignorar modelos mentales ✅
+	- [[02 - Fundamentos del diseño UI - UX#5. Jerarquía visual e interacción - El arte de guiar la mirada|5. Jerarquía visual e interacción - El arte de guiar la mirada]] ✅
+		- 5.1 ¿Por qué es crucial la jerarquía visual? ✅
+		- 5.2 Técnicas para dominar la jerarquía visual ✅
+		- 5.3 Ejemplo práctico - Análisis de una landing page ✅
+		- 5.4 Errores comunes que rompen la jerarquía ✅
+	- [[02 - Fundamentos del diseño UI - UX#6. Diseño centrado en tareas y objetivos del usuario|6. Diseño centrado en tareas y objetivos del usuario]] ✅
+		- 6.1 ¿Por qué enfocarse en tareas? ✅
+		- 6.2 Los tres pilares del diseño centrado en tareas ✅
+		- 6.3 Ejemplo práctico - App de reparto de comida ✅
+		- 6.4 Errores que matan la eficiencia ✅
+	- [[02 - Fundamentos del diseño UI - UX#7. UI vs UX - La colaboración perfecta entre ciencia y arte|7. UI vs UX - La colaboración perfecta entre ciencia y arte]] ✅
+		- 7.1 Diferencias clave entre UI y UX ✅
+		- 7.2 ¿Cómo colaboran? ✅
+		- 7.3 Errores comunes en la colaboración ✅
+		- 7.4 Flujo ideal de trabajo conjunto ✅
+- [[03 - Introducción al Design Thinking]] ✅ completo
+	- [[03 - Introducción al Design Thinking#1. ¿Qué es el Design Thinking?|1. ¿Qué es el Design Thinking?]] ✅
+		- 1.1 Características clave ✅
+		- 1.2 Esencia del Design Thinking ✅
+		- 1.3 Frase clave y su significado ✅
+		- 1.4 ¿Por qué usarlo en diseño de interfaces? ✅
+		- 1.5 Ejemplo aplicado - Diseño de una app educativa ✅
+	- [[03 - Introducción al Design Thinking#2. Características del Design Thinking|2. Características del Design Thinking]] ✅
+		- 2.1 Empatía como punto de partida ✅
+		- 2.2 Iterativo y no lineal ✅
+		- 2.3 Colaborativo ✅
+		- 2.4 Visual y tangible ✅
+		- 2.5 Orientado a la acción ✅
+		- 2.6 Ejemplo integrador - Rediseño de una app de reparto de comida ✅
+		- 2.7 Comparativa con otros enfoques ✅
+	- [[03 - Introducción al Design Thinking#3. Las 5 fases del proceso de Design Thinking|3. Las 5 fases del proceso de Design Thinking]] ✅
+		- 3.1 Empatizar ✅
+		- 3.2 Definir el problema ✅
+		- 3.3 Idear ✅
+		- 3.4 Prototipar ✅
+		- 3.5 Testear ✅
+	- [[03 - Introducción al Design Thinking#4. Design Thinking aplicado al diseño de interfaces|4. Design Thinking aplicado al diseño de interfaces]] ✅
+		- 4.1 Comprender los objetivos del usuario (fase de empatía) ✅
+		- 4.2 Diseñar flujos de interacción coherentes (definición e ideación) ✅
+		- 4.3 Probar alternativas visuales antes de programar (prototipado) ✅
+		- 4.4 Corregir errores antes de codificar (testeo) ✅
+		- 4.5 Ejemplo aplicado al aula - App para biblioteca de instituto ✅
+		- 4.6 Beneficios clave para el diseño de interfaces ✅
+	- [[03 - Introducción al Design Thinking#5. ¿Cuándo usar Design Thinking?|5. ¿Cuándo usar Design Thinking?]] ✅
+		- 5.1 ¿Cuándo usar cada enfoque? ✅
+		- 5.2 Ejemplo práctico - App de reservas de hotel ✅
+		- 5.3 Conclusión ✅
+	- [[03 - Introducción al Design Thinking#6. Ejemplo detallado de Design Thinking - FocusFlow|6. Ejemplo detallado de Design Thinking - FocusFlow]] ✅
+		- 6.1 Contexto ✅
+		- 6.2 Fase 1 Empatizar - Profundizando en las barreras de la procrastinación ✅
+		- 6.3 Fase 2 Definir - Reformulando el desafío estratégico ✅
+		- 6.4 Fase 3 Idear - Generación de soluciones innovadoras ✅
+		- 6.5 Fase 4 Prototipar - Materializando conceptos prioritarios ✅
+		- 6.6 Fase 5 Testear - Evaluación iterativa con usuarios ✅
+		- 6.7 Conclusión y valor del ciclo de Design Thinking ✅
+	- [[03 - Introducción al Design Thinking#7. Ficha resumen y checklist|7. Ficha resumen y checklist]] ✅
+		- 7.1 Características del Design Thinking en breve ✅
+		- 7.2 Design Thinking vs diseño tradicional ✅
+		- 7.3 Las 5 fases en breve ✅
+		- 7.4 Iterativo y no lineal en breve ✅
+		- 7.5 Aplicado al diseño de interfaces en breve ✅
+		- 7.6 ¿Cuándo usar Design Thinking? en breve ✅
+		- 7.7 Checklist ¿estoy aplicando Design Thinking? ✅
+- [[04 - Diseño de interfaz de usuario - Colores, tipografía y layout]] ✅ completo
+	- [[04 - Diseño de interfaz de usuario - Colores, tipografía y layout#1. Introducción al diseño de interfaz de usuario (UI)|1. Introducción al diseño de interfaz de usuario (UI)]] ✅
+		- 1.1 ¿Por qué es esencial el diseño UI? ✅
+		- 1.2 Los 3 pilares del UI Design ✅
+		- 1.3 Impacto en la experiencia de usuario ✅
+	- [[04 - Diseño de interfaz de usuario - Colores, tipografía y layout#2. ¿Qué es el diseño de interfaz de usuario (UI)?|2. ¿Qué es el diseño de interfaz de usuario (UI)?]] ✅
+		- 2.1 UI vs UX - diferencias clave ✅
+		- 2.2 Objetivos fundamentales del UI Design ✅
+	- [[04 - Diseño de interfaz de usuario - Colores, tipografía y layout#3. El color en el diseño UI|3. El color en el diseño UI]] ✅
+		- 3.1 Psicología del color ✅
+		- 3.2 Creación de paletas de color ✅
+		- 3.3 Contraste y accesibilidad ✅
+	- [[04 - Diseño de interfaz de usuario - Colores, tipografía y layout#4. Tipografía en interfaces|4. Tipografía en interfaces]] ✅
+		- 4.1 Elección de fuentes ✅
+		- 4.2 Jerarquía visual ✅
+		- 4.3 Espaciado y alineación ✅
+	- [[04 - Diseño de interfaz de usuario - Colores, tipografía y layout#5. Distribución visual (layout)|5. Distribución visual (layout)]] ✅
+		- 5.1 Principios fundamentales de diseño visual ✅
+		- 5.2 Rejillas (grids) ✅
+		- 5.3 Layouts comunes ✅
+	- [[04 - Diseño de interfaz de usuario - Colores, tipografía y layout#6. Diseño responsive y mobile-first|6. Diseño responsive y mobile-first]] ✅
+		- 6.1 Conceptos clave ✅
+		- 6.2 Buenas prácticas para mobile-first ✅
+		- 6.3 Ejemplo de flujo mobile-first ✅
+		- 6.4 Errores comunes a evitar ✅
+	- [[04 - Diseño de interfaz de usuario - Colores, tipografía y layout#7. Ejemplo práctico de elementos clave del diseño UI|7. Ejemplo práctico de elementos clave del diseño UI]] ✅
+		- 7.1 Repaso de elementos clave ✅
+		- 7.2 Ejemplo práctico - UI de una app de clima ✅
+	- [[04 - Diseño de interfaz de usuario - Colores, tipografía y layout#8. Ficha resumen y checklist|8. Ficha resumen y checklist]] ✅
+		- 8.1 Color ✅
+		- 8.2 Tipografía ✅
+		- 8.3 Layout (distribución) ✅
+		- 8.4 Responsive y adaptabilidad ✅
+		- 8.5 Diseño tradicional vs UI moderna ✅
+		- 8.6 Checklist de evaluación ✅
+- [[05 - Patrones de diseño de formularios]] ✅ completo
+	- [[05 - Patrones de diseño de formularios#1. Introducción|1. Introducción]] ✅
+		- 1.1 ¿Por qué optimizar los formularios? ✅
+		- 1.2 Componentes críticos de un formulario efectivo ✅
+		- 1.3 Ejemplo de formulario bien diseñado ✅
+		- 1.4 Errores comunes a evitar ✅
+	- [[05 - Patrones de diseño de formularios#2. Principios generales de diseño de formularios|2. Principios generales de diseño de formularios]] ✅
+		- 2.1 Claridad ✅
+		- 2.2 Brevedad ✅
+		- 2.3 Flujo lógico ✅
+		- 2.4 Retroalimentación (feedback) ✅
+		- 2.5 Accesibilidad ✅
+		- 2.6 Checklist de evaluación ✅
+	- [[05 - Patrones de diseño de formularios#3. Estructuras probadas para optimizar la experiencia de usuario|3. Estructuras probadas para optimizar la experiencia de usuario]] ✅
+		- 3.1 Formulario de una sola columna ✅
+		- 3.2 Formulario dividido por pasos (wizard) ✅
+		- 3.3 Campos dependientes ✅
+		- 3.4 Campos agrupados en bloques ✅
+		- 3.5 Autocompletado y sugerencias ✅
+		- 3.6 Comparativa de patrones ✅
+	- [[05 - Patrones de diseño de formularios#4. Normativa y buenas prácticas de implementación|4. Normativa y buenas prácticas de implementación]] ✅
+		- 4.1 Normas de accesibilidad (WCAG 2.1) ✅
+		- 4.2 Normas de usabilidad ✅
+		- 4.3 Normas de desarrollo web (aplicables a otras tecnologías) ✅
+	- [[05 - Patrones de diseño de formularios#5. Tipos de campos más comunes|5. Tipos de campos más comunes]] ✅
+		- 5.1 Campos de entrada básica ✅
+		- 5.2 Componentes de selección ✅
+		- 5.3 Campos especializados ✅
+		- 5.4 Componentes avanzados ✅
+		- 5.5 Consideraciones multiplataforma ✅
+		- 5.6 Arquitectura de implementación ✅
+	- [[05 - Patrones de diseño de formularios#6. Feedback y validación de formularios|6. Feedback y validación de formularios]] ✅
+		- 6.1 Feedback inline (junto al campo) ✅
+		- 6.2 Feedback global (al final del formulario) ✅
+		- 6.3 Iconografía ✅
+		- 6.4 Color y texto (rojo/verde + mensajes claros) ✅
+		- 6.5 Validación en tiempo real vs. post-envío ✅
+		- 6.6 Ejemplo de flujo completo ✅
+	- [[05 - Patrones de diseño de formularios#7. Microinteracciones relevantes|7. Microinteracciones relevantes]] ✅
+		- 7.1 Botón que cambia a «Enviando...» ✅
+		- 7.2 Mensajes de error animados ✅
+		- 7.3 Progreso de pasos en formularios múltiples ✅
+		- 7.4 Otras microinteracciones clave ✅
+	- [[05 - Patrones de diseño de formularios#8. Diseño mobile-first|8. Diseño mobile-first]] ✅
+		- 8.1 Formularios de una sola columna ✅
+		- 8.2 Campos grandes y fáciles de tocar ✅
+		- 8.3 Inputs adaptados al tipo de dato ✅
+		- 8.4 Consideraciones adicionales para mobile-first ✅
+	- [[05 - Patrones de diseño de formularios#9. Accesibilidad y formularios inclusivos|9. Accesibilidad y formularios inclusivos]] ✅
+		- 9.1 Etiquetas claras, visibles y permanentes ✅
+		- 9.2 Compatibilidad con lectores de pantalla ✅
+		- 9.3 Contraste visual suficiente ✅
+		- 9.4 Descripciones accesibles ✅
+		- 9.5 Checklist de validación final ✅
+	- [[05 - Patrones de diseño de formularios#10. Propuesta de nomenclatura universal para componentes de UI|10. Propuesta de nomenclatura universal para componentes de UI]] ✅
+		- 10.1 Convenciones generales multiplataforma ✅
+	- [[05 - Patrones de diseño de formularios#11. Ficha resumen y checklist|11. Ficha resumen y checklist]] ✅
+		- 11.1 Principios generales ✅
+		- 11.2 Estructuras comunes ✅
+		- 11.3 Tipos de campos ✅
+		- 11.4 Feedback y validación ✅
+		- 11.5 Microinteracciones útiles ✅
+		- 11.6 Diseño mobile-first ✅
+		- 11.7 Formularios accesibles ✅
+		- 11.8 Nomenclatura universal para componentes ✅
+		- 11.9 Checklist de evaluación ✅
+- [[06 - Arquitectura de la información, wireframes y prototipado]] ✅ completo
+	- [[06 - Arquitectura de la información, wireframes y prototipado#1. Introducción a la arquitectura de la información y wireframes|1. Introducción a la arquitectura de la información y wireframes]] ✅
+		- 1.1 ¿Por qué son clave la AI y los wireframes? ✅
+		- 1.2 Impacto en la experiencia de usuario ✅
+		- 1.3 Relación con otros conceptos de diseño ✅
+		- 1.4 Ejemplo aplicado - App de biblioteca universitaria ✅
+		- 1.5 Errores comunes al omitir esta fase ✅
+	- [[06 - Arquitectura de la información, wireframes y prototipado#2. ¿Qué es la arquitectura de la información (AI)?|2. ¿Qué es la arquitectura de la información (AI)?]] ✅
+		- 2.1 Objetivos clave de la AI ✅
+		- 2.2 Componentes clave de la AI (modelo de Rosenfeld y Morville) ✅
+		- 2.3 Ejemplo práctico - AI en una app educativa ✅
+		- 2.4 Herramientas para diseñar AI ✅
+		- 2.5 ¿Por qué fracasan algunos proyectos sin AI? ✅
+	- [[06 - Arquitectura de la información, wireframes y prototipado#3. Componentes básicos de la arquitectura de la información|3. Componentes básicos de la arquitectura de la información]] ✅
+		- 3.1 Organización del contenido ✅
+		- 3.2 Navegación ✅
+		- 3.3 Etiquetado ✅
+		- 3.4 Búsqueda ✅
+		- 3.5 Comparativa - AI buena vs. AI mala ✅
+		- 3.6 Ejemplo de análisis - WhatsApp ✅
+	- [[06 - Arquitectura de la información, wireframes y prototipado#4. Mapas de navegación y flujos de usuario|4. Mapas de navegación y flujos de usuario]] ✅
+		- 4.1 Mapa de pantallas ✅
+		- 4.2 Flujo de usuario ✅
+		- 4.3 Diferencias clave ✅
+		- 4.4 Ejemplo integrado - App de reparto de comida rápida ✅
+	- [[06 - Arquitectura de la información, wireframes y prototipado#5. ¿Qué es un wireframe?|5. ¿Qué es un wireframe?]] ✅
+		- 5.1 Características esenciales ✅
+		- 5.2 Tipos de wireframes ✅
+		- 5.3 Errores comunes al hacer wireframes ✅
+		- 5.4 Plantilla para wireframes efectivos ✅
+	- [[06 - Arquitectura de la información, wireframes y prototipado#6. Elementos comunes en un wireframe|6. Elementos comunes en un wireframe]] ✅
+		- 6.1 Encabezado ✅
+		- 6.2 Menú de navegación ✅
+		- 6.3 Cuerpo principal ✅
+		- 6.4 Botones ✅
+		- 6.5 Campos de formulario ✅
+		- 6.6 Mensajes o alertas ✅
+		- 6.7 Pie de página ✅
+		- 6.8 Plantilla de wireframe completa ✅
+	- [[06 - Arquitectura de la información, wireframes y prototipado#7. Buenas prácticas al crear wireframes|7. Buenas prácticas al crear wireframes]] ✅
+		- 7.1 Empieza simple - baja fidelidad primero ✅
+		- 7.2 Crea varias versiones (exploración de alternativas) ✅
+		- 7.3 Sin color ni imágenes decorativas ✅
+		- 7.4 Piensa en la experiencia del usuario (UX-first) ✅
+		- 7.5 Etiquetado claro y consistente ✅
+	- [[06 - Arquitectura de la información, wireframes y prototipado#8. Herramientas para wireframes|8. Herramientas para wireframes]] ✅
+	- [[06 - Arquitectura de la información, wireframes y prototipado#9. Del wireframe al prototipo|9. Del wireframe al prototipo]] ✅
+		- 9.1 Diferencia entre wireframe, mockup y prototipo ✅
+		- 9.2 Ventajas del prototipado en el diseño iterativo ✅
+		- 9.3 Niveles de fidelidad en prototipos ✅
+		- 9.4 Prototipos en papel vs. digitales ✅
+	- [[06 - Arquitectura de la información, wireframes y prototipado#10. Buenas prácticas de prototipado|10. Buenas prácticas de prototipado]] ✅
+		- 10.1 Prototipado progresivo - de simple a interactivo ✅
+		- 10.2 Uso para validar ideas con usuarios reales ✅
+		- 10.3 Testeo temprano sin necesidad de código ✅
+		- 10.4 Ciclos rápidos de iteración y mejora ✅
+	- [[06 - Arquitectura de la información, wireframes y prototipado#11. Prototipado con Figma|11. Prototipado con Figma]] ✅
+		- 11.1 Configuración inicial ✅
+		- 11.2 Crear interacciones básicas ✅
+		- 11.3 Microinteracciones avanzadas ✅
+		- 11.4 Simulación de scroll y overlays ✅
+		- 11.5 Testeo y compartición ✅
+		- 11.6 Plugins útiles para prototipado ✅
+		- 11.7 Buenas prácticas en Figma ✅
+	- [[06 - Arquitectura de la información, wireframes y prototipado#12. Prototipado con Flutter|12. Prototipado con Flutter]] ✅
+		- 12.1 ¿Qué es Flutter? ✅
+		- 12.2 Flujo de prototipado con Flutter ✅
+		- 12.3 Ventajas frente a herramientas de diseño (Figma/XD) ✅
+		- 12.4 ¿Cuándo elegir Flutter para prototipar? ✅
+	- [[06 - Arquitectura de la información, wireframes y prototipado#13. Ficha resumen y checklist|13. Ficha resumen y checklist]] ✅
+		- 13.1 Cheat sheet - Arquitectura de la información (AI) ✅
+		- 13.2 Cheat sheet - Prototipos ✅
+		- 13.3 Checklist - Arquitectura de la información ✅
+		- 13.4 Checklist - Prototipado de interfaces ✅
+		- 13.5 Checklist - Wireframes ✅

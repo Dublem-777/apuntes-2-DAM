@@ -3,13 +3,6 @@
 
 [⬅️ Volver a Desarrollo de Interfaces](../README.md) · [🏠 Inicio](../../../README.md)
 
-## 💻 Ejercicios y actividades
+## 📖 Teoría y apuntes
 
-- [4.1 · Formulario de registro para app móvil](04.1%20-%20Formulario%20de%20registro%20movil.md) ✅
-
-## 📎 Adjuntos
-
-- [Formulario_Registro_Movil.pdf](Formulario_Registro_Movil.pdf)
-- [Pantalla_3_Datos_laborales.svg](Pantalla_3_Datos_laborales.svg)
-- [Pantalla_4_Datos_familiares.svg](Pantalla_4_Datos_familiares.svg)
-- [formulario_registro.html](formulario_registro.html)
+- [4 · Diseño de interfaz de usuario - Colores, tipografía y layout](04%20-%20Dise%C3%B1o%20de%20interfaz%20de%20usuario%20-%20Colores%2C%20tipograf%C3%ADa%20y%20layout.md) ✅
