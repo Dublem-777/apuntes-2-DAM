@@ -8,6 +8,7 @@
 | Carpeta | Notas |
 | --- | --- |
 | [Tema 1](Tema%201/README.md) | 7 |
+| [Tema 2](Tema%202/README.md) | 6 |
 
 ## 📄 Notas generales
 
@@ -61,7 +62,52 @@
 - [01.4 - Ejercicios 1 Ficheros binarios de objetos](Tema%201/Ejercicios/01.4%20-%20Ejercicios%201%20Ficheros%20binarios%20de%20objetos.md) ✅ boletín 1 (ejercicio 1)
 - [01.5 - Ejercicios 1 Ficheros de acceso aleatorio](Tema%201/Ejercicios/01.5%20-%20Ejercicios%201%20Ficheros%20de%20acceso%20aleatorio.md) ✅ boletín 1 (ejercicio 1)
 - [01.6 - Ejercicios 1 Ficheros JSON y XML](Tema%201/Ejercicios/01.6%20-%20Ejercicios%201%20Ficheros%20JSON%20y%20XML.md) ✅ boletín 1 (ejercicios 1–2)
-- 02 - Bases de datos relacionales _(pendiente)_
+- [02 - API Rest con Spring Boot](Tema%202/02%20-%20API%20Rest%20con%20Spring%20Boot.md)
+	- [1. Introducción](Tema%202/02%20-%20API%20Rest%20con%20Spring%20Boot.md#1-introducción)
+	- [2. Conceptos previos](Tema%202/02%20-%20API%20Rest%20con%20Spring%20Boot.md#2-conceptos-previos)
+		- 2.1 Definición URI y URL
+		- 2.2 Arquitectura cliente-servidor y HTTP
+		- 2.3 JSON
+		- 2.4 Principios de REST
+	- [3. Spring Boot](Tema%202/02%20-%20API%20Rest%20con%20Spring%20Boot.md#3-spring-boot)
+		- 3.1 ¿Qué es Spring Boot?
+		- 3.2 Crear el proyecto
+		- 3.3 Estructura del proyecto
+		- 3.4 Ejecutar la aplicación
+	- [4. Primer controlador](Tema%202/02%20-%20API%20Rest%20con%20Spring%20Boot.md#4-primer-controlador)
+		- 4.1 `@RestController` y `@GetMapping`
+		- 4.2 Devolver objetos
+	- [5. Arquitectura en capas](Tema%202/02%20-%20API%20Rest%20con%20Spring%20Boot.md#5-arquitectura-en-capas)
+		- 5.1 Las capas
+		- 5.2 Inyección de dependencias
+	- [6. CRUD de libros en memoria](Tema%202/02%20-%20API%20Rest%20con%20Spring%20Boot.md#6-crud-de-libros-en-memoria)
+		- 6.1 Modelo y DTO
+		- 6.2 Repositorio
+		- 6.3 Servicio
+		- 6.4 Controlador
+	- [7. Validación de datos](Tema%202/02%20-%20API%20Rest%20con%20Spring%20Boot.md#7-validación-de-datos)
+	- [8. Gestión de errores](Tema%202/02%20-%20API%20Rest%20con%20Spring%20Boot.md#8-gestión-de-errores)
+	- [9. Probar la API](Tema%202/02%20-%20API%20Rest%20con%20Spring%20Boot.md#9-probar-la-api)
+		- 9.1 Bruno
+	- [10. Buenas prácticas y errores frecuentes](Tema%202/02%20-%20API%20Rest%20con%20Spring%20Boot.md#10-buenas-prácticas-y-errores-frecuentes)
+	- [11. Resumen](Tema%202/02%20-%20API%20Rest%20con%20Spring%20Boot.md#11-resumen)
+- [02.1 - Ejercicios 2 Conceptos previos](Tema%202/Ejercicios/02.1%20-%20Ejercicios%202%20Conceptos%20previos.md) ✅ boletín 2 (ejercicios 1–3)
+- [02.2 - Ejercicios 2 Primeros controladores](Tema%202/Ejercicios/02.2%20-%20Ejercicios%202%20Primeros%20controladores.md) ✅ boletín 2 (ejercicios 1–4)
+- [02.3 - Ejercicios 2 CRUD en memoria](Tema%202/Ejercicios/02.3%20-%20Ejercicios%202%20CRUD%20en%20memoria.md) ✅ boletín 2 (ejercicios 1–4)
+- [02.4 - Ejercicios 2 Validación y errores](Tema%202/Ejercicios/02.4%20-%20Ejercicios%202%20Validaci%C3%B3n%20y%20errores.md) ✅ boletín 2 (ejercicios 1–6)
+- 02.5 - Ejercicios 2 Probar la API _(pendiente: falta el enunciado)_
+- [02.6 - Ejercicios 2 Proyecto final del tema](Tema%202/Ejercicios/02.6%20-%20Ejercicios%202%20Proyecto%20final%20del%20tema.md) ✅ boletín 2 (ejercicios 1–5 y ampliación)
+- 03 - Bases de datos relacionales _(pendiente)_
+
+### Exámenes del curso pasado (2025-26)
+
+> [!NOTE]
+> **Exámenes reales de 2025-26, resueltos por un compañero (sin corregir)**
+> **1.er trimestre**
+> - 🧪 Examen 2025-26 - AD Ficheros (1T) — ficheros de objetos, de acceso aleatorio (con una función de MySQL), XML y de texto · enunciado en fotos (falta el ejercicio 1).
+>
+> **2.º trimestre** _(estimado)_
+> - 🧪 Examen 2025-26 - AD MongoDB (2T) — consultas en la *shell* y driver de Java · sin enunciado.
 
 ### Normas
 
