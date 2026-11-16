@@ -7,7 +7,7 @@
 
 | Carpeta | Notas |
 | --- | --- |
-| [Android](Android/README.md) | 15 |
+| [Android](Android/README.md) | 29 |
 | [Kotlin](Kotlin/README.md) | 37 |
 
 ---
@@ -17,6 +17,18 @@
 > Copia del `Indice.md` de Obsidian con los enlaces adaptados a GitHub.
 
 ## Programacion Multimedia y Dispositivos Moviles — Indice
+
+> [!NOTE]
+> **Exámenes del curso pasado (2025-26), resueltos por un compañero (sin corregir)**
+> El año pasado los módulos estaban cruzados: Kotlin se examinaba en la Optativa y Android con vistas en PMDMO. Aquí van colocados por contenido.
+>
+> **1.er trimestre**
+> - 🧪 Examen 2025-26 - Kotlin RA1 (1T) — Kotlin (ejercicios 1, 2, 3 y 5) · sin enunciado.
+> - 🧪 Examen 2025-26 - Android StockKeeper RA1-RA2 (1T) — Android con vistas, `RecyclerView` y Room · enunciado en fotos.
+>
+> **2.º trimestre**
+> - 🧪 Examen 2025-26 - Compose CallApp RA3 (2T) — Jetpack Compose, navegación y Room · enunciado completo en fotos.
+> - 🧪 Examen 2025-26 - Compose API REST RA3-RA4 (2T) — Jetpack Compose y Retrofit · sin enunciado.
 
 ## Kotlin
 
@@ -84,20 +96,20 @@
 - [Práctica 0 - Marco Polo](Android/Practicas/Pr%C3%A1ctica%200%20-%20Marco%20Polo.md) ✅ completa
 - [Práctica 1 - BMI](Android/Practicas/Pr%C3%A1ctica%201%20-%20BMI.md) ✅ completa
 - [Práctica 2 - Login con Snackbar y diálogo](Android/Practicas/Pr%C3%A1ctica%202%20-%20Login%20con%20Snackbar%20y%20di%C3%A1logo.md) ✅ completa
-- [09 - ViewGroups básicos]
-- [10 - ConstraintLayout]
-- [11 - Cards y FABs]
-- [12 - App bar]
-- [13 - Menús]
-- [14 - Actividades y tareas]
-- [15 - Intents]
-- [16 - Resultado de una actividad]
-- [17 - Cambio de configuración]
-- [18 - ViewModel]
-- [19 - ViewModel-SavedState]
-- [20 - Listas]
-- [21 - Listas desplegables]
-- [22 - Corutinas]
+- [09 - ViewGroups básicos](Android/Tema%209/09%20-%20ViewGroups%20b%C3%A1sicos.md) ✅ completo
+- [10 - ConstraintLayout](Android/Tema%2010/10%20-%20ConstraintLayout.md) ✅ completo
+- [11 - Cards y FABs](Android/Tema%2011/11%20-%20Cards%20y%20FABs.md) ✅ completo
+- [12 - App bar](Android/Tema%2012/12%20-%20App%20bar.md) ✅ completo
+- [13 - Menús](Android/Tema%2013/13%20-%20Men%C3%BAs.md) ✅ completo
+- [14 - Actividades y tareas](Android/Tema%2014/14%20-%20Actividades%20y%20tareas.md) ✅ completo
+- [15 - Intents](Android/Tema%2015/15%20-%20Intents.md) ✅ completo
+- [16 - Resultado de una actividad](Android/Tema%2016/16%20-%20Resultado%20de%20una%20actividad.md) ✅ completo
+- [17 - Cambio de configuración](Android/Tema%2017/17%20-%20Cambio%20de%20configuraci%C3%B3n.md) ✅ completo
+- [18 - ViewModel](Android/Tema%2018/18%20-%20ViewModel.md) ✅ completo
+- [19 - ViewModel-SavedState](Android/Tema%2019/19%20-%20ViewModel-SavedState.md) ✅ completo
+- [20 - Listas](Android/Tema%2020/20%20-%20Listas.md) ✅ completo
+- [21 - Listas desplegables](Android/Tema%2021/21%20-%20Listas%20desplegables.md) ✅ completo
+- [22 - Corutinas](Android/Tema%2022/22%20-%20Corutinas.md) ✅ completo
 - [23 - Room]
 - [24 - Preferencias]
 - [25 - Fragmentos]

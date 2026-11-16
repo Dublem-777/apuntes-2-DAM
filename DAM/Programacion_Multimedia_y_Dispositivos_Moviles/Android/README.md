@@ -74,3 +74,87 @@
 ### 💻 Ejercicios y actividades
 
 - [08.1 · Ejercicios 8: Gestión de la entrada de texto](Tema%208/08.1%20-%20Ejercicios%208%20Gesti%C3%B3n%20de%20la%20entrada%20de%20texto.md) ✅
+
+## 📁 Tema 9
+
+### 📖 Teoría y apuntes
+
+- [9 · ViewGroups básicos](Tema%209/09%20-%20ViewGroups%20b%C3%A1sicos.md) ✅
+
+## 📁 Tema 10
+
+### 📖 Teoría y apuntes
+
+- [10 · ConstraintLayout](Tema%2010/10%20-%20ConstraintLayout.md) ✅
+
+## 📁 Tema 11
+
+### 📖 Teoría y apuntes
+
+- [11 · Cards y FABs](Tema%2011/11%20-%20Cards%20y%20FABs.md) ✅
+
+## 📁 Tema 12
+
+### 📖 Teoría y apuntes
+
+- [12 · App bar](Tema%2012/12%20-%20App%20bar.md) ✅
+
+## 📁 Tema 13
+
+### 📖 Teoría y apuntes
+
+- [13 · Menús](Tema%2013/13%20-%20Men%C3%BAs.md) ✅
+
+## 📁 Tema 14
+
+### 📖 Teoría y apuntes
+
+- [14 · Actividades y tareas](Tema%2014/14%20-%20Actividades%20y%20tareas.md) ✅
+
+## 📁 Tema 15
+
+### 📖 Teoría y apuntes
+
+- [15 · Intents](Tema%2015/15%20-%20Intents.md) ✅
+
+## 📁 Tema 16
+
+### 📖 Teoría y apuntes
+
+- [16 · Resultado de una actividad](Tema%2016/16%20-%20Resultado%20de%20una%20actividad.md) ✅
+
+## 📁 Tema 17
+
+### 📖 Teoría y apuntes
+
+- [17 · Cambio de configuración](Tema%2017/17%20-%20Cambio%20de%20configuraci%C3%B3n.md) ✅
+
+## 📁 Tema 18
+
+### 📖 Teoría y apuntes
+
+- [18 · ViewModel](Tema%2018/18%20-%20ViewModel.md) ✅
+
+## 📁 Tema 19
+
+### 📖 Teoría y apuntes
+
+- [19 · ViewModel-SavedState](Tema%2019/19%20-%20ViewModel-SavedState.md) ✅
+
+## 📁 Tema 20
+
+### 📖 Teoría y apuntes
+
+- [20 · Listas](Tema%2020/20%20-%20Listas.md) ✅
+
+## 📁 Tema 21
+
+### 📖 Teoría y apuntes
+
+- [21 · Listas desplegables](Tema%2021/21%20-%20Listas%20desplegables.md) ✅
+
+## 📁 Tema 22
+
+### 📖 Teoría y apuntes
+
+- [22 · Corutinas](Tema%2022/22%20-%20Corutinas.md) ✅

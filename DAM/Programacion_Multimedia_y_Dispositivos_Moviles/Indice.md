@@ -8,6 +8,17 @@ tags:
 
 # Programacion Multimedia y Dispositivos Moviles — Indice
 
+> [!example] Exámenes del curso pasado (2025-26), resueltos por un compañero (sin corregir)
+> El año pasado los módulos estaban cruzados: Kotlin se examinaba en la Optativa y Android con vistas en PMDMO. Aquí van colocados por contenido.
+>
+> **1.er trimestre**
+> - 🧪 [[Examen 2025-26 - Kotlin RA1 (1T)]] — Kotlin (ejercicios 1, 2, 3 y 5) · sin enunciado.
+> - 🧪 [[Examen 2025-26 - Android StockKeeper RA1-RA2 (1T)]] — Android con vistas, `RecyclerView` y Room · enunciado en fotos.
+>
+> **2.º trimestre**
+> - 🧪 [[Examen 2025-26 - Compose CallApp RA3 (2T)]] — Jetpack Compose, navegación y Room · enunciado completo en fotos.
+> - 🧪 [[Examen 2025-26 - Compose API REST RA3-RA4 (2T)]] — Jetpack Compose y Retrofit · sin enunciado.
+
 # Kotlin
 
 - [[01 - Introduccion a Kotlin]] ✅ completo
@@ -72,20 +83,20 @@ tags:
 - [[Práctica 0 - Marco Polo]] ✅ completa
 - [[Práctica 1 - BMI]] ✅ completa
 - [[Práctica 2 - Login con Snackbar y diálogo]] ✅ completa
-- [09 - ViewGroups básicos]
-- [10 - ConstraintLayout]
-- [11 - Cards y FABs]
-- [12 - App bar]
-- [13 - Menús]
-- [14 - Actividades y tareas]
-- [15 - Intents]
-- [16 - Resultado de una actividad]
-- [17 - Cambio de configuración]
-- [18 - ViewModel]
-- [19 - ViewModel-SavedState]
-- [20 - Listas]
-- [21 - Listas desplegables]
-- [22 - Corutinas]
+- [[09 - ViewGroups básicos]] ✅ completo
+- [[10 - ConstraintLayout]] ✅ completo
+- [[11 - Cards y FABs]] ✅ completo
+- [[12 - App bar]] ✅ completo
+- [[13 - Menús]] ✅ completo
+- [[14 - Actividades y tareas]] ✅ completo
+- [[15 - Intents]] ✅ completo
+- [[16 - Resultado de una actividad]] ✅ completo
+- [[17 - Cambio de configuración]] ✅ completo
+- [[18 - ViewModel]] ✅ completo
+- [[19 - ViewModel-SavedState]] ✅ completo
+- [[20 - Listas]] ✅ completo
+- [[21 - Listas desplegables]] ✅ completo
+- [[22 - Corutinas]] ✅ completo
 - [23 - Room]
 - [24 - Preferencias]
 - [25 - Fragmentos]

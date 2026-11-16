@@ -301,7 +301,7 @@ Desglose de la línea clave:
 ## Relaciones
 
 - Ejercicios prácticos del tema: [[01.1 - Ejercicios 1 Introduccion a Kotlin]]
-- [[02 - Jerarquía de tipos]] — tipos básicos y `Any` (pendiente)
+- [[02 - Jerarquia de tipos]] — tipos básicos y `Any` (pendiente)
 - [[03 - Funciones]] — `fun`, parámetros, nivel de archivo (pendiente)
 - Tema 1 de [[DAM/Programacion_Multimedia_y_Dispositivos_Moviles/Indice|Acceso a Datos]] — comparación implícita Kotlin vs Java en cada fragmento
 
