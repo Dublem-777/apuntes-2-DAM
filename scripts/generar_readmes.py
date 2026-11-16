@@ -27,7 +27,7 @@ MARK = "<!-- generado por scripts/generar_readmes.py: no editar a mano -->"
 PROJECT_URL = "https://github.com/dmadmer501/WarrantyKeep"
 
 # Carpetas y archivos que no se suben (deben coincidir con el .gitignore)
-EXCLUDED_DIRS = {".idea", "out", "logs", ".git", ".obsidian", ".trash"}
+EXCLUDED_DIRS = {".idea", "out", "logs", ".git", ".obsidian", ".trash", "Exámenes 2025-26"}
 EXCLUDED_SUBJECTS = {"Proyecto"}
 EXCLUDED_FILES = {
     "DAM/Sistema_de_Gestion_Empresarial/Sistemas-de-Gestion-Empresarial-LIBRO.pdf",

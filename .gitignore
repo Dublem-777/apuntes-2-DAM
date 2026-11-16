@@ -24,6 +24,9 @@ DAM/Sistema_de_Gestion_Empresarial/Tema 2/UD2. ERP (Enterprise Resource Planning
 DAM/Inglés/Libro Ingles.pdf
 DAM/Inglés/Computing-and-Information-Technology.pdf
 
+# Exámenes de cursos anteriores (enunciados del profesor y código de compañeros, con sus nombres)
+DAM/**/Exámenes 2025-26/
+
 # Datos personales (correos, DNIs, teléfonos)
 DAM/Inglés/Unit_2/2026-10-05 - Unit 2 - Email.md
 DAM/Sistema_de_Gestion_Empresarial/Practica/ListadoClientes_Zoho_Cuentas.csv
@@ -31,19 +34,6 @@ DAM/Sistema_de_Gestion_Empresarial/Practica/1-1-b-ListadoClientes.xlsx
 
 # >>> resources usados (generado)
 resources/*
-!resources/Pasted image 20260925083856.png
-!resources/Pasted image 20260925084109.png
-!resources/Pasted image 20260925084527.png
-!resources/Pasted image 20260925085009.png
-!resources/Pasted image 20260925090054.png
-!resources/Pasted image 20260925091634.png
-!resources/Pasted image 20260925091709.png
-!resources/Pasted image 20260925092607.png
-!resources/Pasted image 20260925093059.png
-!resources/Pasted image 20260925093449.png
-!resources/Pasted image 20260925093518.png
-!resources/Pasted image 20260925093603.png
-!resources/WhatsApp Image 2026-10-02 at 10.52.41.jpeg
 !resources/android-practica1-bmi-error.png
 !resources/android-practica1-bmi.png
 !resources/android-practica2-default.png
@@ -52,14 +42,6 @@ resources/*
 !resources/android-practica2-logged-in.png
 !resources/android-practica2-not-found.png
 !resources/distribuida.jpg
-!resources/ecovida_b_catalogo_escritorio.png
-!resources/ecovida_b_catalogo_movil.png
-!resources/ecovida_b_detalle_escritorio.png
-!resources/ecovida_b_detalle_movil.png
-!resources/ecovida_catalogo_escritorio.png
-!resources/ecovida_catalogo_movil.png
-!resources/ecovida_detalle_escritorio.png
-!resources/ecovida_detalle_movil.png
 !resources/estados_proceso.png
 !resources/gantt_concurrent.svg
 !resources/gantt_sequential.svg
@@ -68,10 +50,4 @@ resources/*
 !resources/proceso_memoria.png
 !resources/process_control_blocks.gif
 !resources/process_queues.gif
-!resources/registro_01_vacio.png
-!resources/registro_02_ayuda.png
-!resources/registro_03_errores.png
-!resources/registro_04_errores2.png
-!resources/registro_05_correcto.png
-!resources/registro_06_exito.png
 # <<< resources usados (generado)
