@@ -1,3 +1,11 @@
+---
+asignatura: Ingles
+tipo: ejercicio
+unidad: Unit 1 - Business skills for IT
+fecha: 2026-10-05
+tags:
+  - DAM/ingles
+---
 
 # Software requirements for Transmore
 

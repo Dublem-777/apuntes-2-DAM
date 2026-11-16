@@ -1,3 +1,13 @@
+---
+asignatura: Ingles
+tipo: ejercicio
+unidad: Unit 1 - Business skills for IT
+fecha: 2026-10-01
+tags:
+  - DAM/ingles
+---
+
+# Unit 1 - Business skills for IT
 
 ## 1. Reading
 1. general pupose application programs and Application - specific programs

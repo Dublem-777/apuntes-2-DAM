@@ -1,3 +1,13 @@
+---
+asignatura: Ingles
+tipo: ejercicio
+unidad: Unit 1 - Business skills for IT
+fecha: 2026-10-01
+tags:
+  - DAM/ingles
+---
+
+# Unit 1 - Business skills for IT
 
 ## L Warm UP
 1. website

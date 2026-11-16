@@ -7,7 +7,7 @@ tags:
   - DAM/ingles
 ---
 
-# Unit 2 - Business skills for IT
+# Unit 2 - Word Processing
 
 Daniel Madrid Mérida - 2ºDAM
 
