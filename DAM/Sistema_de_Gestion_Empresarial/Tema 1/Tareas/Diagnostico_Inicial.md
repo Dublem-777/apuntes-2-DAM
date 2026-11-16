@@ -6,7 +6,7 @@ estado: terminado
 fecha: 2026-09-17
 tags:
   - DAM/ejercicio
-  - DAM/SGE
+  - DAM/sge/gestion-empresarial
 fuente: Documentos/Notas/diagnostico.txt
 ---
 

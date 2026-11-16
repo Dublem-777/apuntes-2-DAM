@@ -6,7 +6,7 @@ estado: completado
 fecha: 2026-10-10
 tags:
   - DAM/ejercicio
-  - DAM/SGE
+  - DAM/sge/gestion-empresarial
 ---
 ### 1. Reflexiona sobre las diferencias entre empresa pública y privada.
 

@@ -6,7 +6,7 @@ estado: terminado
 fecha: 2026-09-24
 tags:
   - DAM/ejercicio
-  - DAM/SGE
+  - DAM/sge/gestion-empresarial
 fuente: Documentos/Notas/actividad_2_debate_erp.pdf
 ---
 

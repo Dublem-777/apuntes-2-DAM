@@ -1,3 +1,15 @@
+---
+asignatura: SGE
+tema: 1
+tipo: ejercicio
+estado: completo
+fecha: 2026-10-10
+tags:
+  - DAM/ejercicio
+  - DAM/sge/gestion-empresarial
+---
+
+# Una empresa sin un sistema integrado
 
 # 1. ¿Qué problemas detectáis y a quién perjudican?
 

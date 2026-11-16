@@ -6,7 +6,7 @@ estado: completo
 fecha: 2026-10-10
 tags:
   - DAM/cuestionario
-  - DAM/SGE
+  - DAM/sge/crm
 ---
 
 # Cuestionario de repaso · Tema 1

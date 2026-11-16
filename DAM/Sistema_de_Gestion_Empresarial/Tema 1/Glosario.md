@@ -1,3 +1,15 @@
+---
+asignatura: SGE
+tema: 1
+tipo: guia
+estado: en curso
+fecha: 2026-11-15
+tags:
+  - DAM/guia
+  - DAM/sge/gestion-empresarial
+---
+
+# Glosario · Tema 1
 
 - **Acrónimo:** Conjunto de siglas o partes ordenadas de varias palabra que se lee y pronuncia como una palabra
 

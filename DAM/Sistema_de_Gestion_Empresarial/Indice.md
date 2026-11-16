@@ -10,7 +10,7 @@ tags:
 
 ## Ejercicios y diagnósticos
 
-- [[DAM/Sistema_de_Gestion_Empresarial/Tema 1/Tareas/Diagnostico_Inicial]]
+- [[Tema 1/Tareas/Diagnostico_Inicial]]
 - [[DAM/Sistema_de_Gestion_Empresarial/Tema 1/Tareas/Debate_ERP_Moda_Urbana]] — Actividad 2 (debate): postura crítica frente a la implantación del ERP
 - [[Tarea 1. Empresa pública y privada. Beneficios, objetivos y propósito]] — Tema 1
 - [[Tema 1/Tareas/Una empresa sin un sistema integrado]] — Tema 1

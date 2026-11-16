@@ -1,3 +1,16 @@
+---
+asignatura: SGE
+tema: 1
+tipo: ejercicio
+estado: completo
+fecha: 2026-10-10
+tags:
+  - DAM/ejercicio
+  - DAM/sge/gestion-empresarial
+---
+
+# Trabajo grupal · Reto de los 100 €
+
 ## Reto de los 100 € - Sistemas de Gestión Empresarial 
 Imaginad que sois seleccionados para un concurso juvenil de emprendimiento. Os entregan una beca inicial de 100 € y debéis diseñar, en equipos de 3 personas, un proyecto que pueda generar beneficios en una semana. Este ejercicio servirá como introducción al módulo de Sistemas de Gestión Empresarial, ya que os permitirá reflexionar sobre los problemas de organización, clientes, inventario o facturación que luego aprenderemos a resolver con un ERP-CRM. 
 

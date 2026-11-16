@@ -10,6 +10,7 @@
 | [Practica](Practica/README.md) | 1 |
 | [Tema 1](Tema%201/README.md) | 14 |
 | [Tema 2](Tema%202/README.md) | 7 |
+| [Tema 3](Tema%203/README.md) | 0 |
 
 ---
 
