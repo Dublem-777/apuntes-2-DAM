@@ -5,11 +5,7 @@
 
 ## 📖 Teoría y apuntes
 
-- [2.1 · Instalación, ejecución y empaquetado de Java](2.1%20-%20Instalaci%C3%B3n%20y%20configuracion%20de%20java.md) ✅
-- [2.2 · Gestión de subprocesos](2.2%20-%20Gesti%C3%B3n%20de%20subprocesos.md) ✅
-- [2.3 · Flujos de comunicación entre procesos](2.3%20-%20Flujos%20de%20comunicaci%C3%B3n.md) ✅
-- [2.4 · Finalización de subprocesos](2.4%20-%20Finalizaci%C3%B3n%20de%20subprocesos.md) ✅
-- [2.5 · Información sobre procesos](2.5%20-%20Informaci%C3%B3n%20sobre%20procesos.md) ✅
+- [2 · Gestión de procesos](02%20-%20Gesti%C3%B3n%20de%20procesos.md) ✅
 
 ## 📁 Ejercicios
 

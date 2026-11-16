@@ -18,76 +18,81 @@ tags:
 > - ⏱️ [[2.3 Simulacros por apartado (T2)]] — 5 simulacros (las 149 preguntas reales de los cuestionarios 2-1 … 2-5, uno por apartado) con hoja de respuestas.
 > - 📝 [[2.5 Examen completo - 40 preguntas (T2)]] — examen tipo test del Tema 2 (30 de test + 10 de hueco de los cuestionarios 2-1 … 2-5), con nota con y sin penalización.
 > - 💻 [[3.1 Ejercicios resueltos (T1-T2)]] — ejercicios resueltos y explicados (huecos de código).
+> - 🧪 [[3.4 Examen del año pasado]] — enunciado real del examen práctico (Analizador de textos distribuido; proyecto `CharacterCounterExamen`).
+
+> [!example] Exámenes del curso pasado (2025-26), resueltos por un compañero (sin corregir)
+> **1.er trimestre**
+> - 🧪 [[Examen 2025-26 - PSyP RA1 Procesos (1T)]] — Temas 1 y 2 · intento a medias del mismo examen que [[3.4 Examen del año pasado]].
+> - 🧪 [[Examen 2025-26 - PSyP RA2 Hilos (1T)]] — Tema 3 · alumnos y profesor, parking «Baldomero» · enunciado en foto (solo la página 2).
+>
+> **2.º trimestre**
+> - 🧪 [[Examen 2025-26 - PSyP RA3 Sockets (2T)]] — cliente/servidor con sockets · sin enunciado.
+> - 🧪 [[Examen 2025-26 - PSyP RA4 API REST (2T)]] — cliente HTTP de una API REST · sin enunciado.
 
 # Procesos e Hilos
 
-- 1 - Program. concurrente
-	- [Intro 1]
-    - [[1.1 - Programa vs. Proceso]] ✅
-    - [[1.2 - Computacion concurrente]] ✅
-    - [[1.3 - Procesos en el sistema operativo]] ✅
-    - [[1.4 - Tecnicas de programacion concurrente]] ✅
-    - [[1.C - Cuestionario Apartado 1.1]] ✅ 38/40 (auto-test)
-    - [[1.5 - Orden de ejecucion]] ✅
-    - [[1.6 - Sincronizacion]] ✅
-    - [[1.R - Preguntas del Tema 1]] ✅ (repaso 14 preguntas)
-    - [[1.R2 - Preguntas del Tema 1 (II)]] ✅ (repaso 13 preguntas)
-    - [[1.7 - Comunicación]] ✅
-    - [1.8 - Propiedades de corrección]
-    
-- 2 - Gestión de procesos
-    - [Intro 2]
-    - [[2.Repaso - Ejercicio filtro con subproceso]] ✅
-    - [[2.Repaso - Listar archivos con Runtime]] ✅
-    - [[2.1 - Instalación y configuracion de java]] ✅
-    - [[2.2 - Gestión de subprocesos]] ✅
-    - [[2.3 - Flujos de comunicación]] ✅
-    - [[2.4 - Finalización de subprocesos]] ✅
-    - [[2.5 - Información sobre procesos]] ✅
-    - [[2.E - Ejercicio filtro con subproceso]] ✅
-    - [[2.E2 - Listar archivos con Runtime]] ✅
-    - [[2.E3 - Diccionario con subprocesos]] ✅
-    - [[2.E4 - Invertir líneas con subproceso]] ✅
-    
-- 3 - Gestión de hilos
-    - [Intro 3]
-    - [[3.1 - Introduccion|3.1 - Introducción]] ✅
-    - [[3.2 - Thread]] ✅
-    - [[3.3 - Runnable]] ✅
-    - [[3.4 - Prioridad]] ✅
-    - [[3.5 - Interrumpir]] ✅
-    - [[3.6 - Dormir]] ✅
-    - [[3.7 - Esperar la finalización]] ✅
-    - [[3.8 - Daemons]] ✅
-    - [[3.9 - UncaughtExceptionHandler]] ✅
-    - [[3.10 - ThreadGroup]] ✅
-    - [[3.11 - ThreadFactory]] ✅
-    - [[3.12 - ThreadLocal]] ✅
-    - [[3.E - Ejercicios del Tema 3]] (en curso: ejercicios 3.1–3.9)
-    
-- 4 - Cerrojos
-    - [Intro 4]
-    - [4.1 - Introducción a los sincronizadores]
-    - [4.2 - Volatile]
-    - [4.3 - Cerrojo intrínseco]
-    - [4.4 - Lock striping]
-    - [4.5 - Spin waiting]
-    - [4.6 - Wait notify]
-    - [4.7 - Lock]
-    - [4.8 - Condition]
-    - [4.9 - ReentrantReadWriteLock]
-    - [4.10 - StampedLock]
-    - [4.11 - Semaphore]
-    - [4.12 - Caso de estudio - La cena de los filósofos]
-    
-- 5 - Barreras
-    - [Intro 5]
-    - [5.1 - Barreras de sincronización]
-    - [5.2 - CountDownLatch]
-    - [5.3 - CyclicBarrier]
-    - [5.4 - Phaser]
-    - [5.5 - Exchanger]
-    
+- [[01 - Programación concurrente|1 - Programación concurrente]] ✅ completo
+	- [[01 - Programación concurrente#1.1 Programa vs. Proceso|1.1 Programa vs. Proceso]] ✅
+	- [[01 - Programación concurrente#1.2 Computación concurrente|1.2 Computación concurrente]] ✅
+	- [[01 - Programación concurrente#1.3 Procesos en el sistema operativo|1.3 Procesos en el sistema operativo]] ✅
+	- [[01 - Programación concurrente#1.4 Técnicas de programación concurrente|1.4 Técnicas de programación concurrente]] ✅
+	- [[01 - Programación concurrente#1.5 Orden de ejecución|1.5 Orden de ejecución]] ✅
+	- [[01 - Programación concurrente#1.6 Sincronización|1.6 Sincronización]] ✅
+	- [[01 - Programación concurrente#1.7 Comunicación|1.7 Comunicación]] ✅
+	- [[01 - Programación concurrente#1.8 Corrección en los programas concurrentes|1.8 Corrección en los programas concurrentes]] ✅
+	- [[1.C - Cuestionario Apartado 1.1]] ✅ 38/40 (auto-test)
+	- [[1.R - Preguntas del Tema 1]] ✅ (repaso 14 preguntas)
+	- [[1.R2 - Preguntas del Tema 1 (II)]] ✅ (repaso 13 preguntas)
+
+- [[02 - Gestión de procesos|2 - Gestión de procesos]] ✅ completo
+	- [[02 - Gestión de procesos#2.1 Instalación, ejecución y empaquetado de Java|2.1 Instalación, ejecución y empaquetado de Java]] ✅
+	- [[02 - Gestión de procesos#2.2 Gestión de subprocesos|2.2 Gestión de subprocesos]] ✅
+	- [[02 - Gestión de procesos#2.3 Flujos de comunicación entre procesos|2.3 Flujos de comunicación entre procesos]] ✅
+	- [[02 - Gestión de procesos#2.4 Finalización de subprocesos|2.4 Finalización de subprocesos]] ✅
+	- [[02 - Gestión de procesos#2.5 Información sobre procesos|2.5 Información sobre procesos]] ✅
+	- [[2.Repaso - Ejercicio filtro con subproceso]] ✅
+	- [[2.Repaso - Listar archivos con Runtime]] ✅
+	- [[2.E - Ejercicio filtro con subproceso]] ✅
+	- [[2.E2 - Listar archivos con Runtime]] ✅
+	- [[2.E3 - Diccionario con subprocesos]] ✅
+	- [[2.E4 - Invertir líneas con subproceso]] ✅
+
+- [[03 - Gestión de hilos|3 - Gestión de hilos]] ✅ completo
+	- [[03 - Gestión de hilos#3.1 Introducción a los hilos|3.1 Introducción a los hilos]] ✅
+	- [[03 - Gestión de hilos#3.2 La clase Thread|3.2 La clase Thread]] ✅
+	- [[03 - Gestión de hilos#3.3 La interfaz Runnable|3.3 La interfaz Runnable]] ✅
+	- [[03 - Gestión de hilos#3.4 Prioridad de los hilos|3.4 Prioridad de los hilos]] ✅
+	- [[03 - Gestión de hilos#3.5 Interrumpir un hilo|3.5 Interrumpir un hilo]] ✅
+	- [[03 - Gestión de hilos#3.6 Dormir un hilo|3.6 Dormir un hilo]] ✅
+	- [[03 - Gestión de hilos#3.7 Esperar la finalización de un hilo|3.7 Esperar la finalización de un hilo]] ✅
+	- [[03 - Gestión de hilos#3.8 Hilos daemon|3.8 Hilos daemon]] ✅
+	- [[03 - Gestión de hilos#3.9 UncaughtExceptionHandler|3.9 UncaughtExceptionHandler]] ✅
+	- [[03 - Gestión de hilos#3.10 ThreadGroup|3.10 ThreadGroup]] ✅
+	- [[03 - Gestión de hilos#3.11 ThreadFactory|3.11 ThreadFactory]] ✅
+	- [[03 - Gestión de hilos#3.12 ThreadLocal|3.12 ThreadLocal]] ✅
+	- [[3.E - Ejercicios del Tema 3]] (en curso: ejercicios 3.1–3.9)
+
+- [[04 - Cerrojos|4 - Cerrojos]] ✅ completo
+	- [[04 - Cerrojos#4.1 Introducción a los sincronizadores|4.1 Introducción a los sincronizadores]] ✅
+	- [[04 - Cerrojos#4.2 Volatile|4.2 Volatile]] ✅
+	- [[04 - Cerrojos#4.3 Cerrojo intrínseco|4.3 Cerrojo intrínseco]] ✅
+	- [[04 - Cerrojos#4.4 Sincronización independiente (lock striping)|4.4 Sincronización independiente (lock striping)]] ✅
+	- [[04 - Cerrojos#4.5 Espera activa (spin waiting)|4.5 Espera activa (spin waiting)]] ✅
+	- [[04 - Cerrojos#4.6 Condiciones y wait/notify|4.6 Condiciones y wait/notify]] ✅
+	- [[04 - Cerrojos#4.7 La interfaz Lock|4.7 La interfaz Lock]] ✅
+	- [[04 - Cerrojos#4.8 Condition|4.8 Condition]] ✅
+	- [[04 - Cerrojos#4.9 ReentrantReadWriteLock|4.9 ReentrantReadWriteLock]] ✅
+	- [[04 - Cerrojos#4.10 StampedLock|4.10 StampedLock]] ✅
+	- [[04 - Cerrojos#4.11 Semaphore|4.11 Semaphore]] ✅
+	- [[04 - Cerrojos#4.12 La cena de los filósofos|4.12 La cena de los filósofos]] ✅
+
+- [[05 - Barreras|5 - Barreras]] ✅ completo
+	- [[05 - Barreras#5.1 Barreras de sincronización|5.1 Barreras de sincronización]] ✅
+	- [[05 - Barreras#5.2 CountDownLatch|5.2 CountDownLatch]] ✅
+	- [[05 - Barreras#5.3 CyclicBarrier|5.3 CyclicBarrier]] ✅
+	- [[05 - Barreras#5.4 Phaser|5.4 Phaser]] ✅
+	- [[05 - Barreras#5.5 Exchanger|5.5 Exchanger]] ✅
+
 - 6 - Variables atómicas
     - [Intro 6]
     - [6.1 - Paquete atomic]

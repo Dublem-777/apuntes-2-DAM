@@ -7,10 +7,11 @@
 
 | Carpeta | Notas |
 | --- | --- |
-| [Preparación examen temas 1 y 2](Preparaci%C3%B3n%20examen%20temas%201%20y%202/README.md) | 33 |
-| [Tema 1](Tema%201/README.md) | 11 |
-| [Tema 2](Tema%202/README.md) | 9 |
-| [Tema 3](Tema%203/README.md) | 13 |
+| [Tema 1](Tema%201/README.md) | 4 |
+| [Tema 2](Tema%202/README.md) | 5 |
+| [Tema 3](Tema%203/README.md) | 2 |
+| [Tema 4](Tema%204/README.md) | 1 |
+| [Tema 5](Tema%205/README.md) | 1 |
 
 ---
 
@@ -22,85 +23,91 @@
 
 > [!TIP]
 > **Preparación de examen (Temas 1 y 2)**
-> - 🐣 [Explicación desde cero](Preparaci%C3%B3n%20examen%20temas%201%20y%202/1%20-%20Teoria/1.1%20Explicacion%20desde%20cero%20%28T1-T2%29.md) — empieza aquí: Tema 1 y Tema 2 con analogías y palabras de los huecos (test del jueves), Tema 2 paso a paso y recetario para completar funciones.
-> - 📝 [3.2 Simulacro examen practico (T2)](Preparaci%C3%B3n%20examen%20temas%201%20y%202/3%20-%20Practico/3.2%20Simulacro%20examen%20practico%20%28T2%29.md) — simulacro del práctico (1 h, 24 huecos + 12 líneas completas) · [soluciones](Preparaci%C3%B3n%20examen%20temas%201%20y%202/3%20-%20Practico/3.3%20Simulacro%20examen%20practico%20%28T2%29%20-%20Soluciones.md)
-> - 🧠 [Teoría y chuleta](Preparaci%C3%B3n%20examen%20temas%201%20y%202/1%20-%20Teoria/1.2%20Guia%20y%20chuleta%20%28T1-T2%29.md) — conceptos, tablas comparativas y resumen final.
-> - ✅ [2.1 Repaso general - 55 preguntas (T1-T2)](Preparaci%C3%B3n%20examen%20temas%201%20y%202/2%20-%20Test/2.1%20Repaso%20general%20-%2055%20preguntas%20%28T1-T2%29.md) — 55 preguntas tipo test con solución razonada.
-> - ⏱️ [2.2 Simulacros por apartado (T1)](Preparaci%C3%B3n%20examen%20temas%201%20y%202/2%20-%20Test/2.2%20Simulacros%20por%20apartado%20%28T1%29.md) — 8 simulacros (174 preguntas de los cuestionarios Moodle, uno por apartado) con hoja de respuestas.
-> - 📝 [2.4 Examen completo - 50 preguntas (T1)](Preparaci%C3%B3n%20examen%20temas%201%20y%202/2%20-%20Test/2.4%20Examen%20completo%20-%2050%20preguntas%20%28T1%29.md) — examen completo de 50 preguntas con opciones barajadas y patrones de respuesta detectados.
-> - ⏱️ [2.3 Simulacros por apartado (T2)](Preparaci%C3%B3n%20examen%20temas%201%20y%202/2%20-%20Test/2.3%20Simulacros%20por%20apartado%20%28T2%29.md) — 5 simulacros (las 149 preguntas reales de los cuestionarios 2-1 … 2-5, uno por apartado) con hoja de respuestas.
-> - 📝 [2.5 Examen completo - 40 preguntas (T2)](Preparaci%C3%B3n%20examen%20temas%201%20y%202/2%20-%20Test/2.5%20Examen%20completo%20-%2040%20preguntas%20%28T2%29.md) — examen tipo test del Tema 2 (30 de test + 10 de hueco de los cuestionarios 2-1 … 2-5), con nota con y sin penalización.
-> - 💻 [3.1 Ejercicios resueltos (T1-T2)](Preparaci%C3%B3n%20examen%20temas%201%20y%202/3%20-%20Practico/3.1%20Ejercicios%20resueltos%20%28T1-T2%29.md) — ejercicios resueltos y explicados (huecos de código).
+> - 🐣 Explicación desde cero — empieza aquí: Tema 1 y Tema 2 con analogías y palabras de los huecos (test del jueves), Tema 2 paso a paso y recetario para completar funciones.
+> - 📝 3.2 Simulacro examen practico (T2) — simulacro del práctico (1 h, 24 huecos + 12 líneas completas) · soluciones
+> - 🧠 Teoría y chuleta — conceptos, tablas comparativas y resumen final.
+> - ✅ 2.1 Repaso general - 55 preguntas (T1-T2) — 55 preguntas tipo test con solución razonada.
+> - ⏱️ 2.2 Simulacros por apartado (T1) — 8 simulacros (174 preguntas de los cuestionarios Moodle, uno por apartado) con hoja de respuestas.
+> - 📝 2.4 Examen completo - 50 preguntas (T1) — examen completo de 50 preguntas con opciones barajadas y patrones de respuesta detectados.
+> - ⏱️ 2.3 Simulacros por apartado (T2) — 5 simulacros (las 149 preguntas reales de los cuestionarios 2-1 … 2-5, uno por apartado) con hoja de respuestas.
+> - 📝 2.5 Examen completo - 40 preguntas (T2) — examen tipo test del Tema 2 (30 de test + 10 de hueco de los cuestionarios 2-1 … 2-5), con nota con y sin penalización.
+> - 💻 3.1 Ejercicios resueltos (T1-T2) — ejercicios resueltos y explicados (huecos de código).
+> - 🧪 3.4 Examen del año pasado — enunciado real del examen práctico (Analizador de textos distribuido; proyecto `CharacterCounterExamen`).
+
+> [!NOTE]
+> **Exámenes del curso pasado (2025-26), resueltos por un compañero (sin corregir)**
+> **1.er trimestre**
+> - 🧪 Examen 2025-26 - PSyP RA1 Procesos (1T) — Temas 1 y 2 · intento a medias del mismo examen que 3.4 Examen del año pasado.
+> - 🧪 Examen 2025-26 - PSyP RA2 Hilos (1T) — Tema 3 · alumnos y profesor, parking «Baldomero» · enunciado en foto (solo la página 2).
+>
+> **2.º trimestre**
+> - 🧪 Examen 2025-26 - PSyP RA3 Sockets (2T) — cliente/servidor con sockets · sin enunciado.
+> - 🧪 Examen 2025-26 - PSyP RA4 API REST (2T) — cliente HTTP de una API REST · sin enunciado.
 
 ## Procesos e Hilos
 
-- 1 - Program. concurrente
-	- [Intro 1]
-    - [1.1 - Programa vs. Proceso](Tema%201/1.1%20-%20Programa%20vs.%20Proceso.md) ✅
-    - [1.2 - Computacion concurrente](Tema%201/1.2%20-%20Computacion%20concurrente.md) ✅
-    - [1.3 - Procesos en el sistema operativo](Tema%201/1.3%20-%20Procesos%20en%20el%20sistema%20operativo.md) ✅
-    - [1.4 - Tecnicas de programacion concurrente](Tema%201/1.4%20-%20Tecnicas%20de%20programacion%20concurrente.md) ✅
-    - [1.C - Cuestionario Apartado 1.1](Tema%201/Ejercicios/1.C%20-%20Cuestionario%20Apartado%201.1.md) ✅ 38/40 (auto-test)
-    - [1.5 - Orden de ejecucion](Tema%201/1.5%20-%20Orden%20de%20ejecucion.md) ✅
-    - [1.6 - Sincronizacion](Tema%201/1.6%20-%20Sincronizacion.md) ✅
-    - [1.R - Preguntas del Tema 1](Tema%201/Ejercicios/1.R%20-%20Preguntas%20del%20Tema%201.md) ✅ (repaso 14 preguntas)
-    - [1.R2 - Preguntas del Tema 1 (II)](Tema%201/Ejercicios/1.R2%20-%20Preguntas%20del%20Tema%201%20%28II%29.md) ✅ (repaso 13 preguntas)
-    - [1.7 - Comunicación](Tema%201/1.7%20-%20Comunicaci%C3%B3n.md) ✅
-    - [1.8 - Propiedades de corrección]
-    
-- 2 - Gestión de procesos
-    - [Intro 2]
-    - [2.Repaso - Ejercicio filtro con subproceso](Preparaci%C3%B3n%20examen%20temas%201%20y%202/3%20-%20Practico/Enunciados%20de%20repaso/2.Repaso%20-%20Ejercicio%20filtro%20con%20subproceso.md) ✅
-    - [2.Repaso - Listar archivos con Runtime](Preparaci%C3%B3n%20examen%20temas%201%20y%202/3%20-%20Practico/Enunciados%20de%20repaso/2.Repaso%20-%20Listar%20archivos%20con%20Runtime.md) ✅
-    - [2.1 - Instalación y configuracion de java](Tema%202/2.1%20-%20Instalaci%C3%B3n%20y%20configuracion%20de%20java.md) ✅
-    - [2.2 - Gestión de subprocesos](Tema%202/2.2%20-%20Gesti%C3%B3n%20de%20subprocesos.md) ✅
-    - [2.3 - Flujos de comunicación](Tema%202/2.3%20-%20Flujos%20de%20comunicaci%C3%B3n.md) ✅
-    - [2.4 - Finalización de subprocesos](Tema%202/2.4%20-%20Finalizaci%C3%B3n%20de%20subprocesos.md) ✅
-    - [2.5 - Información sobre procesos](Tema%202/2.5%20-%20Informaci%C3%B3n%20sobre%20procesos.md) ✅
-    - [2.E - Ejercicio filtro con subproceso](Tema%202/Ejercicios/2.E%20-%20Ejercicio%20filtro%20con%20subproceso.md) ✅
-    - [2.E2 - Listar archivos con Runtime](Tema%202/Ejercicios/2.E2%20-%20Listar%20archivos%20con%20Runtime.md) ✅
-    - [2.E3 - Diccionario con subprocesos](Tema%202/Ejercicios/2.E3%20-%20Diccionario%20con%20subprocesos.md) ✅
-    - [2.E4 - Invertir líneas con subproceso](Tema%202/Ejercicios/2.E4%20-%20Invertir%20l%C3%ADneas%20con%20subproceso.md) ✅
-    
-- 3 - Gestión de hilos
-    - [Intro 3]
-    - [3.1 - Introducción](Tema%203/3.1%20-%20Introduccion.md) ✅
-    - [3.2 - Thread](Tema%203/3.2%20-%20Thread.md) ✅
-    - [3.3 - Runnable](Tema%203/3.3%20-%20Runnable.md) ✅
-    - [3.4 - Prioridad](Tema%203/3.4%20-%20Prioridad.md) ✅
-    - [3.5 - Interrumpir](Tema%203/3.5%20-%20Interrumpir.md) ✅
-    - [3.6 - Dormir](Tema%203/3.6%20-%20Dormir.md) ✅
-    - [3.7 - Esperar la finalización](Tema%203/3.7%20-%20Esperar%20la%20finalizaci%C3%B3n.md) ✅
-    - [3.8 - Daemons](Tema%203/3.8%20-%20Daemons.md) ✅
-    - [3.9 - UncaughtExceptionHandler](Tema%203/3.9%20-%20UncaughtExceptionHandler.md) ✅
-    - [3.10 - ThreadGroup](Tema%203/3.10%20-%20ThreadGroup.md) ✅
-    - [3.11 - ThreadFactory](Tema%203/3.11%20-%20ThreadFactory.md) ✅
-    - [3.12 - ThreadLocal](Tema%203/3.12%20-%20ThreadLocal.md) ✅
-    - [3.E - Ejercicios del Tema 3](Tema%203/Ejercicios/3.E%20-%20Ejercicios%20del%20Tema%203.md) (en curso: ejercicios 3.1–3.4)
-    
-- 4 - Cerrojos
-    - [Intro 4]
-    - [4.1 - Introducción a los sincronizadores]
-    - [4.2 - Volatile]
-    - [4.3 - Cerrojo intrínseco]
-    - [4.4 - Lock striping]
-    - [4.5 - Spin waiting]
-    - [4.6 - Wait notify]
-    - [4.7 - Lock]
-    - [4.8 - Condition]
-    - [4.9 - ReentrantReadWriteLock]
-    - [4.10 - StampedLock]
-    - [4.11 - Semaphore]
-    - [4.12 - Caso de estudio - La cena de los filósofos]
-    
-- 5 - Barreras
-    - [Intro 5]
-    - [5.1 - Barreras de sincronización]
-    - [5.2 - CountDownLatch]
-    - [5.3 - CyclicBarrier]
-    - [5.4 - Phaser]
-    - [5.5 - Exchanger]
-    
+- [1 - Programación concurrente](Tema%201/01%20-%20Programaci%C3%B3n%20concurrente.md) ✅ completo
+	- [1.1 Programa vs. Proceso](Tema%201/01%20-%20Programaci%C3%B3n%20concurrente.md#11-programa-vs-proceso) ✅
+	- [1.2 Computación concurrente](Tema%201/01%20-%20Programaci%C3%B3n%20concurrente.md#12-computación-concurrente) ✅
+	- [1.3 Procesos en el sistema operativo](Tema%201/01%20-%20Programaci%C3%B3n%20concurrente.md#13-procesos-en-el-sistema-operativo) ✅
+	- [1.4 Técnicas de programación concurrente](Tema%201/01%20-%20Programaci%C3%B3n%20concurrente.md#14-técnicas-de-programación-concurrente) ✅
+	- [1.5 Orden de ejecución](Tema%201/01%20-%20Programaci%C3%B3n%20concurrente.md#15-orden-de-ejecución) ✅
+	- [1.6 Sincronización](Tema%201/01%20-%20Programaci%C3%B3n%20concurrente.md#16-sincronización) ✅
+	- [1.7 Comunicación](Tema%201/01%20-%20Programaci%C3%B3n%20concurrente.md#17-comunicación) ✅
+	- [1.8 Corrección en los programas concurrentes](Tema%201/01%20-%20Programaci%C3%B3n%20concurrente.md#18-corrección-en-los-programas-concurrentes) ✅
+	- [1.C - Cuestionario Apartado 1.1](Tema%201/Ejercicios/1.C%20-%20Cuestionario%20Apartado%201.1.md) ✅ 38/40 (auto-test)
+	- [1.R - Preguntas del Tema 1](Tema%201/Ejercicios/1.R%20-%20Preguntas%20del%20Tema%201.md) ✅ (repaso 14 preguntas)
+	- [1.R2 - Preguntas del Tema 1 (II)](Tema%201/Ejercicios/1.R2%20-%20Preguntas%20del%20Tema%201%20%28II%29.md) ✅ (repaso 13 preguntas)
+
+- [2 - Gestión de procesos](Tema%202/02%20-%20Gesti%C3%B3n%20de%20procesos.md) ✅ completo
+	- [2.1 Instalación, ejecución y empaquetado de Java](Tema%202/02%20-%20Gesti%C3%B3n%20de%20procesos.md#21-instalación-ejecución-y-empaquetado-de-java) ✅
+	- [2.2 Gestión de subprocesos](Tema%202/02%20-%20Gesti%C3%B3n%20de%20procesos.md#22-gestión-de-subprocesos) ✅
+	- [2.3 Flujos de comunicación entre procesos](Tema%202/02%20-%20Gesti%C3%B3n%20de%20procesos.md#23-flujos-de-comunicación-entre-procesos) ✅
+	- [2.4 Finalización de subprocesos](Tema%202/02%20-%20Gesti%C3%B3n%20de%20procesos.md#24-finalización-de-subprocesos) ✅
+	- [2.5 Información sobre procesos](Tema%202/02%20-%20Gesti%C3%B3n%20de%20procesos.md#25-información-sobre-procesos) ✅
+	- 2.Repaso - Ejercicio filtro con subproceso ✅
+	- 2.Repaso - Listar archivos con Runtime ✅
+	- [2.E - Ejercicio filtro con subproceso](Tema%202/Ejercicios/2.E%20-%20Ejercicio%20filtro%20con%20subproceso.md) ✅
+	- [2.E2 - Listar archivos con Runtime](Tema%202/Ejercicios/2.E2%20-%20Listar%20archivos%20con%20Runtime.md) ✅
+	- [2.E3 - Diccionario con subprocesos](Tema%202/Ejercicios/2.E3%20-%20Diccionario%20con%20subprocesos.md) ✅
+	- [2.E4 - Invertir líneas con subproceso](Tema%202/Ejercicios/2.E4%20-%20Invertir%20l%C3%ADneas%20con%20subproceso.md) ✅
+
+- [3 - Gestión de hilos](Tema%203/03%20-%20Gesti%C3%B3n%20de%20hilos.md) ✅ completo
+	- [3.1 Introducción a los hilos](Tema%203/03%20-%20Gesti%C3%B3n%20de%20hilos.md#31-introducción-a-los-hilos) ✅
+	- [3.2 La clase Thread](Tema%203/03%20-%20Gesti%C3%B3n%20de%20hilos.md#32-la-clase-thread) ✅
+	- [3.3 La interfaz Runnable](Tema%203/03%20-%20Gesti%C3%B3n%20de%20hilos.md#33-la-interfaz-runnable) ✅
+	- [3.4 Prioridad de los hilos](Tema%203/03%20-%20Gesti%C3%B3n%20de%20hilos.md#34-prioridad-de-los-hilos) ✅
+	- [3.5 Interrumpir un hilo](Tema%203/03%20-%20Gesti%C3%B3n%20de%20hilos.md#35-interrumpir-un-hilo) ✅
+	- [3.6 Dormir un hilo](Tema%203/03%20-%20Gesti%C3%B3n%20de%20hilos.md#36-dormir-un-hilo) ✅
+	- [3.7 Esperar la finalización de un hilo](Tema%203/03%20-%20Gesti%C3%B3n%20de%20hilos.md#37-esperar-la-finalización-de-un-hilo) ✅
+	- [3.8 Hilos daemon](Tema%203/03%20-%20Gesti%C3%B3n%20de%20hilos.md#38-hilos-daemon) ✅
+	- [3.9 UncaughtExceptionHandler](Tema%203/03%20-%20Gesti%C3%B3n%20de%20hilos.md#39-uncaughtexceptionhandler) ✅
+	- [3.10 ThreadGroup](Tema%203/03%20-%20Gesti%C3%B3n%20de%20hilos.md#310-threadgroup) ✅
+	- [3.11 ThreadFactory](Tema%203/03%20-%20Gesti%C3%B3n%20de%20hilos.md#311-threadfactory) ✅
+	- [3.12 ThreadLocal](Tema%203/03%20-%20Gesti%C3%B3n%20de%20hilos.md#312-threadlocal) ✅
+	- [3.E - Ejercicios del Tema 3](Tema%203/Ejercicios/3.E%20-%20Ejercicios%20del%20Tema%203.md) (en curso: ejercicios 3.1–3.9)
+
+- [4 - Cerrojos](Tema%204/04%20-%20Cerrojos.md) ✅ completo
+	- [4.1 Introducción a los sincronizadores](Tema%204/04%20-%20Cerrojos.md#41-introducción-a-los-sincronizadores) ✅
+	- [4.2 Volatile](Tema%204/04%20-%20Cerrojos.md#42-volatile) ✅
+	- [4.3 Cerrojo intrínseco](Tema%204/04%20-%20Cerrojos.md#43-cerrojo-intrínseco) ✅
+	- [4.4 Sincronización independiente (lock striping)](Tema%204/04%20-%20Cerrojos.md#44-sincronización-independiente-lock-striping) ✅
+	- [4.5 Espera activa (spin waiting)](Tema%204/04%20-%20Cerrojos.md#45-espera-activa-spin-waiting) ✅
+	- [4.6 Condiciones y wait/notify](Tema%204/04%20-%20Cerrojos.md#46-condiciones-y-waitnotify) ✅
+	- [4.7 La interfaz Lock](Tema%204/04%20-%20Cerrojos.md#47-la-interfaz-lock) ✅
+	- [4.8 Condition](Tema%204/04%20-%20Cerrojos.md#48-condition) ✅
+	- [4.9 ReentrantReadWriteLock](Tema%204/04%20-%20Cerrojos.md#49-reentrantreadwritelock) ✅
+	- [4.10 StampedLock](Tema%204/04%20-%20Cerrojos.md#410-stampedlock) ✅
+	- [4.11 Semaphore](Tema%204/04%20-%20Cerrojos.md#411-semaphore) ✅
+	- [4.12 La cena de los filósofos](Tema%204/04%20-%20Cerrojos.md#412-la-cena-de-los-filósofos) ✅
+
+- [5 - Barreras](Tema%205/05%20-%20Barreras.md) ✅ completo
+	- [5.1 Barreras de sincronización](Tema%205/05%20-%20Barreras.md#51-barreras-de-sincronización) ✅
+	- [5.2 CountDownLatch](Tema%205/05%20-%20Barreras.md#52-countdownlatch) ✅
+	- [5.3 CyclicBarrier](Tema%205/05%20-%20Barreras.md#53-cyclicbarrier) ✅
+	- [5.4 Phaser](Tema%205/05%20-%20Barreras.md#54-phaser) ✅
+	- [5.5 Exchanger](Tema%205/05%20-%20Barreras.md#55-exchanger) ✅
+
 - 6 - Variables atómicas
     - [Intro 6]
     - [6.1 - Paquete atomic]
