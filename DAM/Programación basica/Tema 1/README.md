@@ -9,7 +9,4 @@
 - [1.2 · Funciones](1.2%20%C2%B7%20Funciones.md) 🕒
 - [1.3 · Iniciación a la programación orientada a objetos](1.3%20Iniciaci%C3%B3n%20a%20la%20Programaci%C3%B3n%20Orientada%20a%20Objetos.md) 🕒
 - [1.4 · Cadenas](1.4%20Cadenas.md) 🕒
-
-## 📎 Otros
-
-- [Introducción](Introducci%C3%B3n.md)
+- [Introducción](Introducci%C3%B3n.md) ✅

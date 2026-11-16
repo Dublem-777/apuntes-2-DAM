@@ -5,9 +5,6 @@
 
 ## 📖 Teoría y apuntes
 
+- [4.1 · Arrays unidimensionales](4.1%20Arrays%20unidimensionales.md) 🕒
 - [4.2 · Arrays multidimensionales](4.2%20Arrays%20multidimensionales.md) 🕒
-
-## 📎 Otros
-
-- [4.1 · Arrays unidimensionales](4.1%20Arrays%20unidimensionales.md)
-- [Arrays](Arrays.md)
+- [Arrays](Arrays.md) ✅

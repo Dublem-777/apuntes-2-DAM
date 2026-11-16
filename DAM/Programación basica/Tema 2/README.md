@@ -7,7 +7,4 @@
 
 - [2.1 · Escritura en pantalla](2.1%20Escritura%20en%20pantalla.md) 🕒
 - [2.2 · Lectura por teclado](2.2%20Lectura%20por%20teclado.md) 🕒
-
-## 📎 Otros
-
-- [Entrada y salida estándar en Java](Entrada%20y%20salida%20est%C3%A1ndar%20en%20Java.md)
+- [Entrada y salida estándar en Java](Entrada%20y%20salida%20est%C3%A1ndar%20en%20Java.md) ✅
