@@ -11,9 +11,9 @@ Apuntes, ejercicios y material de estudio del segundo curso del **Grado Superior
 | [Desarrollo de Interfaces](DAM/Desarrollo_de_Interfaces/README.md) | 6 | 6 |
 | [Inglés](DAM/Ingl%C3%A9s/README.md) | 6 | 16 |
 | [Programación de Servicios y Procesos](DAM/Programacion_de_Servicios_y_Procesos/README.md) | 5 | 13 |
-| [Programacion Multimedia y Dispositivos Moviles](DAM/Programacion_Multimedia_y_Dispositivos_Moviles/README.md) | 2 | 66 |
+| [Programacion Multimedia y Dispositivos Moviles](DAM/Programacion_Multimedia_y_Dispositivos_Moviles/README.md) | 2 | 68 |
 | [Programación básica](DAM/Programaci%C3%B3n%20basica/README.md) | 14 | 25 |
-| [Sistema de Gestión Empresarial](DAM/Sistema_de_Gestion_Empresarial/README.md) | 4 | 22 |
+| [Sistema de Gestión Empresarial](DAM/Sistema_de_Gestion_Empresarial/README.md) | 4 | 23 |
 | Proyecto intermodular · WarrantyKeep | — | [repositorio propio](https://github.com/dmadmer501/WarrantyKeep) |
 
 ## Cómo está organizado

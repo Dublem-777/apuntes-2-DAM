@@ -22,6 +22,7 @@ tags:
 - [[Tema 2/Tareas/DanielMadridMerida-SergioCasadoSanchez - Infraestructura-ERP]] — Tema 2: infraestructura de un ERP (en grupo, en curso)
 - [[DanielMadridMerida-Cloud-y-licencias-ERP]] — Tema 4: cloud computing y licencias de software
 - [[DanielMadridMerida-KPI-y-toma-de-decisiones]] — Tema 5: datos y KPI para tomar decisiones (escenarios 1-3: ayuntamiento, universidad y hospital; en grupo)
+- [[Tema 3/Tareas/Actividad 3.1 - Qué instalación necesita cada empresa]] — Tema 3: modalidad de instalación de Odoo para tres empresas (local, cliente-servidor y nube) · PDF de entrega: [[DanielMadridMerida-Actividad-3.1-Instalacion-ERP.pdf]]
 
 ## Temas
 

@@ -10,7 +10,7 @@
 | [Practica](Practica/README.md) | 1 |
 | [Tema 1](Tema%201/README.md) | 14 |
 | [Tema 2](Tema%202/README.md) | 7 |
-| [Tema 3](Tema%203/README.md) | 0 |
+| [Tema 3](Tema%203/README.md) | 1 |
 
 ---
 
@@ -34,6 +34,7 @@
 - [DanielMadridMerida-SergioCasadoSanchez - Infraestructura-ERP](Tema%202/Tareas/DanielMadridMerida-SergioCasadoSanchez%20-%20Infraestructura-ERP.md) — Tema 2: infraestructura de un ERP (en grupo, en curso)
 - [DanielMadridMerida-Cloud-y-licencias-ERP](Tema%202/Tareas/DanielMadridMerida-Cloud-y-licencias-ERP.md) — Tema 4: cloud computing y licencias de software
 - [DanielMadridMerida-KPI-y-toma-de-decisiones](Tema%202/Tareas/DanielMadridMerida-KPI-y-toma-de-decisiones.md) — Tema 5: datos y KPI para tomar decisiones (escenarios 1-3: ayuntamiento, universidad y hospital; en grupo)
+- [Actividad 3.1 - Qué instalación necesita cada empresa](Tema%203/Tareas/Actividad%203.1%20-%20Qu%C3%A9%20instalaci%C3%B3n%20necesita%20cada%20empresa.md) — Tema 3: modalidad de instalación de Odoo para tres empresas (local, cliente-servidor y nube) · PDF de entrega: [DanielMadridMerida-Actividad-3.1-Instalacion-ERP.pdf](Tema%203/Tareas/DanielMadridMerida-Actividad-3.1-Instalacion-ERP.pdf)
 
 ### Temas
 
