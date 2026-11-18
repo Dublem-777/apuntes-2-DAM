@@ -69,6 +69,9 @@ tags:
 > [!tip] ¿Empiezas con Android?
 > Lee primero [[Guía - Cómo hacer un ejercicio de Android]]: las piezas de una app, la receta de 7 pasos para cualquier ejercicio, una chuleta y los errores típicos.
 
+> [!abstract] Resumen de todo lo dado
+> [[Resumen - Todo Android temas 1-22]]: los temas 1–22 en bloques, con el código mínimo de cada uno, una pantalla completa que lo junta todo y las trampas típicas.
+
 - [[01 - Introducción a la programación para Android]] ✅ completo
 - [[02 - Creación de un proyecto]] ✅ completo
 - [[03 - Recursos]] ✅ completo
@@ -90,6 +93,7 @@ tags:
 - [[13 - Menús]] ✅ completo
 - [[14 - Actividades y tareas]] ✅ completo
 - [[15 - Intents]] ✅ completo
+- [[15.E - Ejercicio de entendimiento Garage]] ⏳ pendiente de resolver (navegación con extras + `LinearLayout`)
 - [[16 - Resultado de una actividad]] ✅ completo
 - [[17 - Cambio de configuración]] ✅ completo
 - [[18 - ViewModel]] ✅ completo

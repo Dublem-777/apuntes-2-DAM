@@ -6,6 +6,7 @@
 ## 📖 Teoría y apuntes
 
 - [Guía · Cómo hacer un ejercicio de Android (desde cero)](Gu%C3%ADa%20-%20C%C3%B3mo%20hacer%20un%20ejercicio%20de%20Android.md) ✅
+- [Resumen · Todo Android hasta ahora (temas 1–22)](Resumen%20-%20Todo%20Android%20temas%201-22.md) ✅
 
 ## 📁 Practicas
 
@@ -116,6 +117,10 @@
 ### 📖 Teoría y apuntes
 
 - [15 · Intents](Tema%2015/15%20-%20Intents.md) ✅
+
+### 💻 Ejercicios y actividades
+
+- [15.E · Ejercicio de entendimiento: navegación entre pantallas (Garage)](Tema%2015/15.E%20-%20Ejercicio%20de%20entendimiento%20Garage.md) ⏳
 
 ## 📁 Tema 16
 

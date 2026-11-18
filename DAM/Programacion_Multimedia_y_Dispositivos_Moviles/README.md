@@ -7,7 +7,7 @@
 
 | Carpeta | Notas |
 | --- | --- |
-| [Android](Android/README.md) | 29 |
+| [Android](Android/README.md) | 31 |
 | [Kotlin](Kotlin/README.md) | 37 |
 
 ---
@@ -82,6 +82,10 @@
 > **¿Empiezas con Android?**
 > Lee primero [Guía - Cómo hacer un ejercicio de Android](Android/Gu%C3%ADa%20-%20C%C3%B3mo%20hacer%20un%20ejercicio%20de%20Android.md): las piezas de una app, la receta de 7 pasos para cualquier ejercicio, una chuleta y los errores típicos.
 
+> [!NOTE]
+> **Resumen de todo lo dado**
+> [Resumen - Todo Android temas 1-22](Android/Resumen%20-%20Todo%20Android%20temas%201-22.md): los temas 1–22 en bloques, con el código mínimo de cada uno, una pantalla completa que lo junta todo y las trampas típicas.
+
 - [01 - Introducción a la programación para Android](Android/Tema%201/01%20-%20Introducci%C3%B3n%20a%20la%20programaci%C3%B3n%20para%20Android.md) ✅ completo
 - [02 - Creación de un proyecto](Android/Tema%202/02%20-%20Creaci%C3%B3n%20de%20un%20proyecto.md) ✅ completo
 - [03 - Recursos](Android/Tema%203/03%20-%20Recursos.md) ✅ completo
@@ -103,6 +107,7 @@
 - [13 - Menús](Android/Tema%2013/13%20-%20Men%C3%BAs.md) ✅ completo
 - [14 - Actividades y tareas](Android/Tema%2014/14%20-%20Actividades%20y%20tareas.md) ✅ completo
 - [15 - Intents](Android/Tema%2015/15%20-%20Intents.md) ✅ completo
+- [15.E - Ejercicio de entendimiento Garage](Android/Tema%2015/15.E%20-%20Ejercicio%20de%20entendimiento%20Garage.md) ⏳ pendiente de resolver (navegación con extras + `LinearLayout`)
 - [16 - Resultado de una actividad](Android/Tema%2016/16%20-%20Resultado%20de%20una%20actividad.md) ✅ completo
 - [17 - Cambio de configuración](Android/Tema%2017/17%20-%20Cambio%20de%20configuraci%C3%B3n.md) ✅ completo
 - [18 - ViewModel](Android/Tema%2018/18%20-%20ViewModel.md) ✅ completo
