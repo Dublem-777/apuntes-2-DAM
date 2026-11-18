@@ -12,7 +12,7 @@ tags:
 # Resumen · Todo Android hasta ahora (temas 1–22)
 
 > [!info] Asignatura
-> **Optativa** · [[DAM/Programacion_Multimedia_y_Dispositivos_Moviles/Indice|temario en Programación Multimedia y Dispositivos Móviles]] · Android con vistas XML, temas 1–22 (hasta Corutinas) · **en clase: 1–13 → 22 → 18** (+ 15 por encima)
+> **Optativa** · [[DAM/Programacion_Multimedia_y_Dispositivos_Moviles/Indice|temario en Programación Multimedia y Dispositivos Móviles]] · Android con vistas XML, temas 1–22 (hasta Corutinas)
 
 > [!tip] Cómo usar este resumen
 > Es el **mapa de todo lo dado**: cada bloque explica la idea, enseña el código mínimo y termina con un `🔗 Fuente` plegado que lleva al apunte completo.
@@ -20,15 +20,6 @@ tags:
 > - Para **repasar**, lee los bloques en orden: cada uno se apoya en el anterior.
 > - Al final tienes una **app completa** que junta todas las piezas (bloque 9) y las **trampas típicas** (bloque 10).
 > - Cada bloque acaba en un **checkpoint ✏️**: ejercicios cortos para comprobar si te has enterado. Hazlos en papel o en Android Studio **antes** de abrir la solución, que está plegada.
-
-> [!important] 🧭 Ruta seguida en clase (a 2026-11-18)
-> El profesor no ha ido en orden: dio los **temas 1–13**, saltó a **22 · Corrutinas** y terminó con **18 · ViewModel**. Ahí se ha quedado por ahora. El **15 · Intents** se vio **por encima**.
->
-> | Estudia ✅ | Sáltate de momento ⏭️ |
-> | --- | --- |
-> | Bloques **0, 1, 2, 3 y 7** · del bloque 5, solo **5.2** y los checkpoints **C5.2** y **C5.4** · del bloque 4, solo **4.2** y el checkpoint **C4.2** (tema 15, visto por encima) · bloque **9** salvo la lista · bloque **10** | **4.1** (14), **4.3** (16), **C4.1** y **C4.3** · **5.1** (17), **5.3** (19) y **5.4** · **C5.1** y **C5.3** · bloque **6** (temas 20–21) |
->
-> Orden recomendado para repasar: 1 → 2 → 3 → **7** → **5.2**, igual que en clase (el ViewModel usa `StateFlow` y corrutinas del tema 22). Lo no dado lleva el aviso **⏭️ No dado en clase todavía**; cuando se dé, quita el aviso.
 
 ## Índice
 
@@ -49,18 +40,18 @@ tags:
 	- [[#3.2 ConstraintLayout]]
 	- [[#3.3 Cards, FAB, app bar y menús]]
 	- [[#Checkpoint 3 · Layouts y Material]] ✏️
-- [[#4. Actividades y navegación · temas 14–16]] (en clase, solo el 15 por encima)
-	- [[#4.1 Ciclo de vida y back stack]] ⏭️ no dado
+- [[#4. Actividades y navegación · temas 14–16]]
+	- [[#4.1 Ciclo de vida y back stack]]
 	- [[#4.2 Intents]]
-	- [[#4.3 Resultado de una actividad]] ⏭️ no dado
+	- [[#4.3 Resultado de una actividad]]
 	- [[#Checkpoint 4 · Actividades y navegación]] ✏️
-- [[#5. Estado y arquitectura · temas 17–19]] (en clase, solo el 18)
-	- [[#5.1 Cambio de configuración]] ⏭️ no dado
+- [[#5. Estado y arquitectura · temas 17–19]]
+	- [[#5.1 Cambio de configuración]]
 	- [[#5.2 ViewModel con StateFlow]]
-	- [[#5.3 ViewModel-SavedState]] ⏭️ no dado
-	- [[#5.4 Los seis escenarios del ciclo de vida]] ⏭️ no dado
+	- [[#5.3 ViewModel-SavedState]]
+	- [[#5.4 Los seis escenarios del ciclo de vida]]
 	- [[#Checkpoint 5 · Estado y arquitectura]] ✏️
-- [[#6. Listas · temas 20–21]] ⏭️ no dado
+- [[#6. Listas · temas 20–21]]
 	- [[#6.1 RecyclerView y ListAdapter]]
 	- [[#6.2 Listas desplegables]]
 	- [[#Checkpoint 6 · Listas]] ✏️
@@ -88,17 +79,15 @@ flowchart TD
     A -->|"Intent / Activity Result"| A2["Otra Activity"]
 ```
 
-| Bloque | Temas | Pregunta que responde | En clase |
-| --- | --- | --- | --- |
-| 1. Fundamentos | 1–3 | ¿Qué es un proyecto Android y dónde va cada cosa? | ✅ |
-| 2. Vistas básicas | 4–8 | ¿Con qué controles hablo con el usuario? | ✅ |
-| 3. Layouts y Material | 9–13 | ¿Cómo coloco las vistas y qué componentes de Material hay? | ✅ |
-| 4. Actividades | 14–16 | ¿Cómo vive una pantalla y cómo paso a otra? | Solo el 15, por encima |
-| 5. Estado | 17–19 | ¿Cómo no pierdo datos al girar el móvil o si Android mata la app? | Solo el 18 (3.º) |
-| 6. Listas | 20–21 | ¿Cómo muestro muchos elementos? | ⏭️ |
-| 7. Corrutinas | 22 | ¿Cómo hago trabajo lento sin congelar la pantalla? | ✅ (2.º) |
-
-Orden en clase: 1–13 → 22 → 18.
+| Bloque | Temas | Pregunta que responde |
+| --- | --- | --- |
+| 1. Fundamentos | 1–3 | ¿Qué es un proyecto Android y dónde va cada cosa? |
+| 2. Vistas básicas | 4–8 | ¿Con qué controles hablo con el usuario? |
+| 3. Layouts y Material | 9–13 | ¿Cómo coloco las vistas y qué componentes de Material hay? |
+| 4. Actividades | 14–16 | ¿Cómo vive una pantalla y cómo paso a otra? |
+| 5. Estado | 17–19 | ¿Cómo no pierdo datos al girar el móvil o si Android mata la app? |
+| 6. Listas | 20–21 | ¿Cómo muestro muchos elementos? |
+| 7. Corrutinas | 22 | ¿Cómo hago trabajo lento sin congelar la pantalla? |
 
 ---
 
@@ -543,13 +532,7 @@ Coloca cada vista con **restricciones** (anclajes) respecto al padre o a sus her
 
 ## 4. Actividades y navegación · temas 14–16
 
-> [!important] En clase, solo el tema 15 (por encima)
-> Estudia **4.2 · Intents** y el checkpoint **C4.2**. El 4.1 (tema 14), el 4.3 (tema 16), el C4.1 y el C4.3 aún no se han dado.
-
 ### 4.1 Ciclo de vida y back stack
-
-> [!warning] ⏭️ No dado en clase todavía
-> Tema 14. Sáltalo de momento.
 
 Android (no tú) crea y destruye las actividades, y avisa de cada cambio llamando a un *hook method*:
 
@@ -620,9 +603,6 @@ startActivity(DetailActivity.newIntent(this, "Ana"))
 
 ### 4.3 Resultado de una actividad
 
-> [!warning] ⏭️ No dado en clase todavía
-> Tema 16. Sáltalo de momento.
-
 Para abrir una pantalla **y recibir algo de vuelta** se usa la **Activity Result API** (`activity-ktx`), en cuatro piezas:
 
 ```kotlin
@@ -650,9 +630,6 @@ finish()
 > [[16 - Resultado de una actividad#2. Registro del callback en la actividad llamadora|16 · Registro del callback]] · [[16 - Resultado de una actividad#3. Realización de la llamada en la actividad llamadora|16 · Llamada]] · [[16 - Resultado de una actividad#5. Preparación del resultado en la actividad llamada|16 · Preparar el resultado]] · [[16 - Resultado de una actividad#7. Contrato personalizado|16 · Contrato personalizado]]
 
 ### Checkpoint 4 · Actividades y navegación
-
-> [!warning] ⏭️ No dado en clase todavía
-> C4.1 es del tema 14: sáltalo y ve directo al C4.2.
 
 > [!question] ✏️ C4.1 · Ordena el ciclo de vida
 > Abres la app, pulsas **Home** y luego vuelves a ella desde recientes. Escribe, en orden, todos los métodos del ciclo de vida que se ejecutan.
@@ -707,9 +684,6 @@ finish()
 >
 > **Revisa:** ¿por qué `hasExtra`? `getLongExtra` devuelve el valor por defecto si falta, y no se distingue un `0` enviado de uno que no llegó.
 
-> [!warning] ⏭️ No dado en clase todavía
-> C4.3 necesita el tema 16: sáltalo.
-
 > [!question] ✏️ C4.3 · Ida y vuelta
 > `MainActivity` abre `EditNameActivity`; el usuario escribe un nombre en `txtName`, pulsa `btnAccept` y `MainActivity` lo muestra en `lblName`. Escribe:
 > 1. El registro del *callback* y la función que lanza la llamada (en `MainActivity`).
@@ -760,13 +734,7 @@ finish()
 
 ## 5. Estado y arquitectura · temas 17–19
 
-> [!important] En clase, solo el tema 18
-> Estudia **5.2** y los checkpoints **C5.2** y **C5.4**. El 5.1, el 5.3, el 5.4, el C5.1 y el C5.3 son de temas aún no dados.
-
 ### 5.1 Cambio de configuración
-
-> [!warning] ⏭️ No dado en clase todavía
-> Tema 17. Sáltalo de momento.
 
 Girar el móvil, cambiar el idioma o conectar un teclado es un **cambio de configuración**: Android **destruye y recrea** la actividad, y todas sus propiedades vuelven al valor inicial.
 
@@ -813,9 +781,6 @@ El código completo de esta pieza está en el [[#9. Juntándolo todo: una pantal
 
 ### 5.3 ViewModel-SavedState
 
-> [!warning] ⏭️ No dado en clase todavía
-> Tema 19. Sáltalo de momento.
-
 El `ViewModel` **no sobrevive si Android mata el proceso** por falta de memoria; el `Bundle` sí. Reparto:
 
 | Dónde | Qué guardar |
@@ -851,9 +816,6 @@ class MainViewModel(
 
 ### 5.4 Los seis escenarios del ciclo de vida
 
-> [!warning] ⏭️ No dado en clase todavía
-> Mezcla los temas 14, 15, 17, 18 y 19. Del 18 basta con saber que el `ViewModel` sobrevive al giro (5.2).
-
 | # | Qué pasa | Consecuencia | ¿Qué sobrevive? |
 | --- | --- | --- | --- |
 | 1 | Back o `finish()` y se vuelve a abrir | Se destruye; al reabrir, `Bundle` = `null` | Nada (empieza de cero) |
@@ -867,9 +829,6 @@ class MainViewModel(
 > [[14 - Actividades y tareas#3. Escenario 1: Se finaliza la actividad y se reinicia|14 · Escenario 1]] · [[14 - Actividades y tareas#4. Escenario 2: El usuario navega fuera de la aplicación|14 · Escenario 2]] · [[15 - Intents#5. Escenario 3: Navegación entre actividades|15 · Escenario 3]] · [[17 - Cambio de configuración#6. Escenario 4: Cambio de configuración con actividad en primer plano|17 · Escenario 4]] · [[18 - ViewModel#3. Escenario 5: Actividad en la back stack y cambio de configuración|18 · Escenario 5]] · [[19 - ViewModel-SavedState#2. Escenario 6: Actividad en la back stack y el proceso de la aplicación es matado|19 · Escenario 6]]
 
 ### Checkpoint 5 · Estado y arquitectura
-
-> [!warning] ⏭️ No dado en clase todavía
-> C5.1 es del tema 17 (`Bundle`): sáltalo y ve directo al C5.2.
 
 > [!question] ✏️ C5.1 · El contador que se pierde al girar
 > En CountingClicks, la actividad tiene `private var times: Int = 0` y lo muestra con `showTimes()`. Al girar el móvil vuelve a 0. Arréglalo **sin ViewModel**, con el `Bundle`.
@@ -967,9 +926,6 @@ class MainViewModel(
 > ```
 > Ya no hace falta `onSaveInstanceState`: al girar, la actividad nueva recibe el mismo *viewmodel* y el `StateFlow` le reemite el último valor.
 
-> [!warning] ⏭️ No dado en clase todavía
-> C5.3 necesita los temas 17 y 19: sáltalo.
-
 > [!question] ✏️ C5.3 · ¿Qué sobrevive?
 > Rellena la tabla con ✅ o ❌:
 >
@@ -1003,9 +959,6 @@ class MainViewModel(
 ---
 
 ## 6. Listas · temas 20–21
-
-> [!warning] ⏭️ No dado en clase todavía
-> Los temas 20–21 aún no se han dado: sáltate este bloque y su checkpoint.
 
 ### 6.1 RecyclerView y ListAdapter
 
@@ -1308,9 +1261,6 @@ Todo va en `app/build.gradle.kts` (`dependencies { implementation("…:X.X.X") }
 
 Una lista de alumnos con contador, usando casi todo lo anterior: **ViewBinding**, **ViewModel** con **StateFlow** y factoría, **corrutinas**, **eventos** de un solo uso, **ListAdapter** y navegación con **`newIntent()`**. Las funciones van en orden de uso, con `setupViews()` y `onCreate()` al final.
 
-> [!warning] ⏭️ Partes no dadas todavía
-> El `MainAdapter` / `ListAdapter` y el `RecyclerView` (tema 20) aún no se han dado: léelos por encima. Lo que sí entra es el **ViewModel**, el **StateFlow**, los **eventos**, las **corrutinas** y la navegación con `newIntent()` (tema 15).
-
 > [!note] Ejemplo didáctico
 > No es un ejercicio de clase: es un ejemplo construido con los fragmentos de los apuntes para ver cómo encajan. `Student`, `Repository` y `DetailActivity` se dan por hechos.
 
@@ -1447,7 +1397,7 @@ class MainActivity : AppCompatActivity() {
 > - **Eventos como estado**: un mensaje guardado en el `StateFlow` se vuelve a mostrar al girar. Los eventos van por `Channel`.
 > - **Recolectar sin `repeatOnLifecycle`**: se sigue recolectando en segundo plano.
 > - **Varios `collect` seguidos** en la misma corrutina: el segundo nunca empieza (`collect` no termina). Un `launch` por flujo.
-> - ⏭️ **El `ArrayAdapter` de un desplegable filtra** lo escrito: usa `NoFilterArrayAdapter` (tema 21, no dado).
+> - **El `ArrayAdapter` de un desplegable filtra** lo escrito: usa `NoFilterArrayAdapter`.
 > - **Imagen de Internet que no carga**: falta el permiso `INTERNET` en el manifiesto.
 
 ---
@@ -1489,10 +1439,10 @@ class MainActivity : AppCompatActivity() {
 - [ ] Distingo `padding` / `margin` y `gravity` / `layout_gravity`.
 - [ ] Sé cuándo usar Toast, Snackbar o diálogo.
 - [ ] Sé colocar vistas con `ConstraintLayout` (anclajes, `0dp`, *bias*, *chains*).
-- [ ] Me sé el orden del ciclo de vida y qué pasa en los seis escenarios. ⏭️ no dado
-- [ ] Sé pasar datos a otra actividad con `newIntent()` (el resultado con la Activity Result API es del tema 16 ⏭️).
-- [ ] Sé explicar por qué el estado va en el ViewModel (el `SavedStateHandle` es del tema 19 ⏭️).
+- [ ] Me sé el orden del ciclo de vida y qué pasa en los seis escenarios.
+- [ ] Sé pasar datos a otra actividad con `newIntent()` y recibir un resultado con la Activity Result API.
+- [ ] Sé explicar por qué el estado va en el ViewModel y qué guardo además en el `SavedStateHandle`.
 - [ ] Sé exponer estado con `StateFlow` y eventos con `Channel`, y recolectarlos con `repeatOnLifecycle`.
-- [ ] Sé montar un `RecyclerView` con `ListAdapter`, `DiffUtil` y clic en los ítems. ⏭️ no dado
+- [ ] Sé montar un `RecyclerView` con `ListAdapter`, `DiffUtil` y clic en los ítems.
 - [ ] Sé lanzar trabajo con `viewModelScope.launch` y `withContext(Dispatchers.IO)`.
 - [ ] Distingo `Flow` (frío), `StateFlow` (estado) y `SharedFlow`/`Channel` (eventos).
