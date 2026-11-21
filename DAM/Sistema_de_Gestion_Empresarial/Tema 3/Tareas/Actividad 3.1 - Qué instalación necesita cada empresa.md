@@ -121,3 +121,5 @@ tags:
 - **Inventario.** Para que el stock que se ve en la web sea el real y para preparar los envíos (integración con empresas de transporte).
 - **Facturación.** Para emitir las facturas de cada pedido y controlar los cobros que llegan de la pasarela de pago.
 - **CRM.** Para seguir a los clientes y sus oportunidades de venta y planificar campañas, útil para una empresa que está creciendo.
+
+
