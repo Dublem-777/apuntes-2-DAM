@@ -8,6 +8,9 @@ tags:
 
 # Programación de Servicios y Procesos — Índice
 
+> [!tip] Preparación de examen RA2 (Temas 3, 4 y 5)
+> - 💻 [[3.1 Examen RA2 resuelto paso a paso (T3-T5)]] — el examen RA2 del año pasado (alumnos y profesor, parking «Baldomero») resuelto desde cero: `CountDownLatch`, `CyclicBarrier`, `Semaphore` + `ReentrantLock`. Proyecto en `ExamenRA2/`.
+
 > [!tip] Preparación de examen (Temas 1 y 2)
 > - 🐣 [[1.1 Explicacion desde cero (T1-T2)|Explicación desde cero]] — empieza aquí: Tema 1 y Tema 2 con analogías y palabras de los huecos (test del jueves), Tema 2 paso a paso y recetario para completar funciones.
 > - 📝 [[3.2 Simulacro examen practico (T2)]] — simulacro del práctico (1 h, 24 huecos + 12 líneas completas) · [[3.3 Simulacro examen practico (T2) - Soluciones|soluciones]]
@@ -70,7 +73,7 @@ tags:
 	- [[03 - Gestión de hilos#3.10 ThreadGroup|3.10 ThreadGroup]] ✅
 	- [[03 - Gestión de hilos#3.11 ThreadFactory|3.11 ThreadFactory]] ✅
 	- [[03 - Gestión de hilos#3.12 ThreadLocal|3.12 ThreadLocal]] ✅
-	- [[3.E - Ejercicios del Tema 3]] (en curso: ejercicios 3.1–3.9)
+	- [[3.E - Ejercicios del Tema 3]] (en curso: ejercicios 3.1–3.4)
 
 - [[04 - Cerrojos|4 - Cerrojos]] ✅ completo
 	- [[04 - Cerrojos#4.1 Introducción a los sincronizadores|4.1 Introducción a los sincronizadores]] ✅
@@ -85,6 +88,7 @@ tags:
 	- [[04 - Cerrojos#4.10 StampedLock|4.10 StampedLock]] ✅
 	- [[04 - Cerrojos#4.11 Semaphore|4.11 Semaphore]] ✅
 	- [[04 - Cerrojos#4.12 La cena de los filósofos|4.12 La cena de los filósofos]] ✅
+	- [[04 - Ejercicios del Tema 4]] ✅ (ejercicios 4.1–4.7: marcador, Friegaplatos, banco, logística, Friegaplatos con `Condition`, supermercado y Marco/Polo con semáforos)
 
 - [[05 - Barreras|5 - Barreras]] ✅ completo
 	- [[05 - Barreras#5.1 Barreras de sincronización|5.1 Barreras de sincronización]] ✅
@@ -92,6 +96,7 @@ tags:
 	- [[05 - Barreras#5.3 CyclicBarrier|5.3 CyclicBarrier]] ✅
 	- [[05 - Barreras#5.4 Phaser|5.4 Phaser]] ✅
 	- [[05 - Barreras#5.5 Exchanger|5.5 Exchanger]] ✅
+	- [[05 - Ejercicios del Tema 5]] ✅ (ejercicios 5.1–5.3: regalo para la maestra con `CountDownLatch` y etapa ciclista con `CyclicBarrier` y con `Phaser`)
 
 - 6 - Variables atómicas
     - [Intro 6]

@@ -6,3 +6,9 @@
 ## 📖 Teoría y apuntes
 
 - [4 · Cerrojos](04%20-%20Cerrojos.md) ✅
+
+## 📁 Ejercicios
+
+### 💻 Ejercicios y actividades
+
+- [04 · Ejercicios del Tema 4: Cerrojos](Ejercicios/04%20-%20Ejercicios%20del%20Tema%204.md) ✅

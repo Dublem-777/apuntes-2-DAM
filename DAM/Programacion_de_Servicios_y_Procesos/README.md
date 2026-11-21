@@ -7,11 +7,12 @@
 
 | Carpeta | Notas |
 | --- | --- |
+| [Preparación examen temas 3 a 5](Preparaci%C3%B3n%20examen%20temas%203%20a%205/README.md) | 1 |
 | [Tema 1](Tema%201/README.md) | 4 |
 | [Tema 2](Tema%202/README.md) | 5 |
 | [Tema 3](Tema%203/README.md) | 2 |
-| [Tema 4](Tema%204/README.md) | 1 |
-| [Tema 5](Tema%205/README.md) | 1 |
+| [Tema 4](Tema%204/README.md) | 2 |
+| [Tema 5](Tema%205/README.md) | 2 |
 
 ---
 
@@ -20,6 +21,10 @@
 > Copia del `Indice.md` de Obsidian con los enlaces adaptados a GitHub.
 
 ## Programación de Servicios y Procesos — Índice
+
+> [!TIP]
+> **Preparación de examen RA2 (Temas 3, 4 y 5)**
+> - 💻 [3.1 Examen RA2 resuelto paso a paso (T3-T5)](Preparaci%C3%B3n%20examen%20temas%203%20a%205/3%20-%20Practico/3.1%20Examen%20RA2%20resuelto%20paso%20a%20paso%20%28T3-T5%29.md) — el examen RA2 del año pasado (alumnos y profesor, parking «Baldomero») resuelto desde cero: `CountDownLatch`, `CyclicBarrier`, `Semaphore` + `ReentrantLock`. Proyecto en `ExamenRA2/`.
 
 > [!TIP]
 > **Preparación de examen (Temas 1 y 2)**
@@ -85,7 +90,7 @@
 	- [3.10 ThreadGroup](Tema%203/03%20-%20Gesti%C3%B3n%20de%20hilos.md#310-threadgroup) ✅
 	- [3.11 ThreadFactory](Tema%203/03%20-%20Gesti%C3%B3n%20de%20hilos.md#311-threadfactory) ✅
 	- [3.12 ThreadLocal](Tema%203/03%20-%20Gesti%C3%B3n%20de%20hilos.md#312-threadlocal) ✅
-	- [3.E - Ejercicios del Tema 3](Tema%203/Ejercicios/3.E%20-%20Ejercicios%20del%20Tema%203.md) (en curso: ejercicios 3.1–3.9)
+	- [3.E - Ejercicios del Tema 3](Tema%203/Ejercicios/3.E%20-%20Ejercicios%20del%20Tema%203.md) (en curso: ejercicios 3.1–3.4)
 
 - [4 - Cerrojos](Tema%204/04%20-%20Cerrojos.md) ✅ completo
 	- [4.1 Introducción a los sincronizadores](Tema%204/04%20-%20Cerrojos.md#41-introducción-a-los-sincronizadores) ✅
@@ -100,6 +105,7 @@
 	- [4.10 StampedLock](Tema%204/04%20-%20Cerrojos.md#410-stampedlock) ✅
 	- [4.11 Semaphore](Tema%204/04%20-%20Cerrojos.md#411-semaphore) ✅
 	- [4.12 La cena de los filósofos](Tema%204/04%20-%20Cerrojos.md#412-la-cena-de-los-filósofos) ✅
+	- [04 - Ejercicios del Tema 4](Tema%204/Ejercicios/04%20-%20Ejercicios%20del%20Tema%204.md) ✅ (ejercicios 4.1–4.7: marcador, Friegaplatos, banco, logística, Friegaplatos con `Condition`, supermercado y Marco/Polo con semáforos)
 
 - [5 - Barreras](Tema%205/05%20-%20Barreras.md) ✅ completo
 	- [5.1 Barreras de sincronización](Tema%205/05%20-%20Barreras.md#51-barreras-de-sincronización) ✅
@@ -107,6 +113,7 @@
 	- [5.3 CyclicBarrier](Tema%205/05%20-%20Barreras.md#53-cyclicbarrier) ✅
 	- [5.4 Phaser](Tema%205/05%20-%20Barreras.md#54-phaser) ✅
 	- [5.5 Exchanger](Tema%205/05%20-%20Barreras.md#55-exchanger) ✅
+	- [05 - Ejercicios del Tema 5](Tema%205/Ejercicios/05%20-%20Ejercicios%20del%20Tema%205.md) ✅ (ejercicios 5.1–5.3: regalo para la maestra con `CountDownLatch` y etapa ciclista con `CyclicBarrier` y con `Phaser`)
 
 - 6 - Variables atómicas
     - [Intro 6]
