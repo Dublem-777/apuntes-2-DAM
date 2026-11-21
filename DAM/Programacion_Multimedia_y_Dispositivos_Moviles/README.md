@@ -7,7 +7,7 @@
 
 | Carpeta | Notas |
 | --- | --- |
-| [Android](Android/README.md) | 31 |
+| [Android](Android/README.md) | 35 |
 | [Kotlin](Kotlin/README.md) | 37 |
 
 ---
@@ -115,7 +115,9 @@
 - [20 - Listas](Android/Tema%2020/20%20-%20Listas.md) ✅ completo
 - [21 - Listas desplegables](Android/Tema%2021/21%20-%20Listas%20desplegables.md) ✅ completo
 - [22 - Corutinas](Android/Tema%2022/22%20-%20Corutinas.md) ✅ completo
-- [23 - Room]
+- [23 - Room](Android/Tema%2023/23%20-%20Room.md) ✅ completo
+- [Práctica 3 - Tasks](Android/Practicas/Pr%C3%A1ctica%203%20-%20Tasks.md) ✅ completa (Room + ViewModel + repositorio · enunciado: [Task](Android/Ejercicios/Task.md)) · 🎯 muy parecida al examen
+	- [Guía - Tutorial Tasks paso a paso](Android/Practicas/Gu%C3%ADa%20-%20Tutorial%20Tasks%20paso%20a%20paso.md) ✅ tutorial desde cero (archivo a archivo, pruebas, errores típicos y plan de examen)
 - [24 - Preferencias]
 - [25 - Fragmentos]
 - [26 - Vistas de navegación]

@@ -41,6 +41,12 @@ resources/*
 !resources/android-practica2-error.png
 !resources/android-practica2-logged-in.png
 !resources/android-practica2-not-found.png
+!resources/android-practica3-completada.png
+!resources/android-practica3-creada.png
+!resources/android-practica3-dialogo.png
+!resources/android-practica3-menu.png
+!resources/android-practica3-snackbar.png
+!resources/android-practica3-vacia.png
 !resources/distribuida.jpg
 !resources/estados_proceso.png
 !resources/gantt_concurrent.svg

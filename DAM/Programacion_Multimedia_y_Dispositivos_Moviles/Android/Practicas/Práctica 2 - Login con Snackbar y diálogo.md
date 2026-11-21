@@ -14,7 +14,7 @@ tags:
 
 > [!info] Origen
 > **Optativa** · [[DAM/Programacion_Multimedia_y_Dispositivos_Moviles/Indice|temario en Programación Multimedia y Dispositivos Móviles]] · Práctica evaluable de Android (vistas)  
-> Práctica anterior: [[Práctica 1 - BMI]]
+> Práctica anterior: [[Práctica 1 - BMI]] · Práctica siguiente: [[Práctica 3 - Tasks]]
 
 > [!note] Sobre la solución
 > Solución desarrollada con lo visto en los temas de Android hasta la fecha de la práctica, siguiendo el estilo del proyecto `HelloWorld` de los apuntes: paquete `es.iessaladillo.pedrojoya.<app>`, *layout* `main_activity.xml`, ViewBinding con `by lazy`, `setupViews()` y recursos con prefijo `main_`. Compilada (AGP 9.5, `compileSdk = 37`, `minSdk = 27`) y probada en el emulador *Medium Phone* con Android 13 (API 33).

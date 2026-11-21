@@ -8,13 +8,25 @@
 - [Guía · Cómo hacer un ejercicio de Android (desde cero)](Gu%C3%ADa%20-%20C%C3%B3mo%20hacer%20un%20ejercicio%20de%20Android.md) ✅
 - [Resumen · Todo Android hasta ahora (temas 1–22)](Resumen%20-%20Todo%20Android%20temas%201-22.md) ✅
 
+## 📁 Ejercicios
+
+### 📎 Otros
+
+- [Task](Ejercicios/Task.md)
+- 📎 [Tasks.pdf](Ejercicios/Tasks.pdf)
+
 ## 📁 Practicas
+
+### 📖 Teoría y apuntes
+
+- [Guía · Tutorial de Tasks paso a paso (desde cero)](Practicas/Gu%C3%ADa%20-%20Tutorial%20Tasks%20paso%20a%20paso.md) ✅
 
 ### 💻 Ejercicios y actividades
 
 - [Práctica 0 · Marco Polo](Practicas/Pr%C3%A1ctica%200%20-%20Marco%20Polo.md) ✅
 - [Práctica 1 · BMI](Practicas/Pr%C3%A1ctica%201%20-%20BMI.md) ✅
 - [Práctica 2 · Login con Snackbar y diálogo](Practicas/Pr%C3%A1ctica%202%20-%20Login%20con%20Snackbar%20y%20di%C3%A1logo.md) ✅
+- [Práctica 3 · Tasks](Practicas/Pr%C3%A1ctica%203%20-%20Tasks.md) ✅
 
 ## 📁 Tema 1
 
@@ -163,3 +175,9 @@
 ### 📖 Teoría y apuntes
 
 - [22 · Corutinas](Tema%2022/22%20-%20Corutinas.md) ✅
+
+## 📁 Tema 23
+
+### 📖 Teoría y apuntes
+
+- [23 · Room](Tema%2023/23%20-%20Room.md) ✅

@@ -101,7 +101,9 @@ tags:
 - [[20 - Listas]] ✅ completo
 - [[21 - Listas desplegables]] ✅ completo
 - [[22 - Corutinas]] ✅ completo
-- [23 - Room]
+- [[23 - Room]] ✅ completo
+- [[Práctica 3 - Tasks]] ✅ completa (Room + ViewModel + repositorio · enunciado: [[Task]]) · 🎯 muy parecida al examen
+	- [[Guía - Tutorial Tasks paso a paso]] ✅ tutorial desde cero (archivo a archivo, pruebas, errores típicos y plan de examen)
 - [24 - Preferencias]
 - [25 - Fragmentos]
 - [26 - Vistas de navegación]

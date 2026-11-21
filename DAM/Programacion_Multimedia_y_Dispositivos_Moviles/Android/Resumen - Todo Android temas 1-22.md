@@ -12,7 +12,7 @@ tags:
 # Resumen · Todo Android hasta ahora (temas 1–22)
 
 > [!info] Asignatura
-> **Optativa** · [[DAM/Programacion_Multimedia_y_Dispositivos_Moviles/Indice|temario en Programación Multimedia y Dispositivos Móviles]] · Android con vistas XML, temas 1–22 (hasta Corutinas)
+> **Optativa** · [[DAM/Programacion_Multimedia_y_Dispositivos_Moviles/Indice|temario en Programación Multimedia y Dispositivos Móviles]] · Android con vistas XML, temas 1–22 (hasta Corutinas) · **en clase: 1–13, 17, 18, 20 y 22**
 
 > [!tip] Cómo usar este resumen
 > Es el **mapa de todo lo dado**: cada bloque explica la idea, enseña el código mínimo y termina con un `🔗 Fuente` plegado que lleva al apunte completo.
@@ -20,6 +20,17 @@ tags:
 > - Para **repasar**, lee los bloques en orden: cada uno se apoya en el anterior.
 > - Al final tienes una **app completa** que junta todas las piezas (bloque 9) y las **trampas típicas** (bloque 10).
 > - Cada bloque acaba en un **checkpoint ✏️**: ejercicios cortos para comprobar si te has enterado. Hazlos en papel o en Android Studio **antes** de abrir la solución, que está plegada.
+
+> [!important] 🧭 Lo dado en clase (según los vídeos del tutor, a 2026-11-18)
+> **Dado ✅:** temas **1–13** · **17** (cambio de orientación) · **18** (ViewModel y repositorio, StateFlow y recolección) · **20** (RecyclerView y ListAdapter) · **22** (intro a corrutinas y StateFlow).
+> **Dado, fuera de este resumen 📌:** **23** (Room, entero, el 2026-11-18) · apuntes en [[23 - Room]].
+> **Aún no ⏭️:** **14–16** (actividades, intents y resultado) · **19** (ViewModel-SavedState) · **21** (listas desplegables).
+>
+> | Estudia ✅ | Sáltate de momento ⏭️ |
+> | --- | --- |
+> | Bloques **0, 1, 2, 3 y 7** · bloque **5** salvo 5.3 · **6.1** y los checkpoints **C6.1** y **C6.2** · bloque **9** salvo la navegación · bloque **10** | Bloque **4** entero · **5.3** · **6.2** y **C6.3** |
+>
+> Lo no dado lleva el aviso **⏭️ No dado en clase todavía**. Cuando se dé, quita su aviso.
 
 ## Índice
 
@@ -40,7 +51,7 @@ tags:
 	- [[#3.2 ConstraintLayout]]
 	- [[#3.3 Cards, FAB, app bar y menús]]
 	- [[#Checkpoint 3 · Layouts y Material]] ✏️
-- [[#4. Actividades y navegación · temas 14–16]]
+- [[#4. Actividades y navegación · temas 14–16]] ⏭️ no dado
 	- [[#4.1 Ciclo de vida y back stack]]
 	- [[#4.2 Intents]]
 	- [[#4.3 Resultado de una actividad]]
@@ -48,12 +59,12 @@ tags:
 - [[#5. Estado y arquitectura · temas 17–19]]
 	- [[#5.1 Cambio de configuración]]
 	- [[#5.2 ViewModel con StateFlow]]
-	- [[#5.3 ViewModel-SavedState]]
-	- [[#5.4 Los seis escenarios del ciclo de vida]]
+	- [[#5.3 ViewModel-SavedState]] ⏭️ no dado
+	- [[#5.4 Los seis escenarios del ciclo de vida]] (solo los escenarios 4 y 5)
 	- [[#Checkpoint 5 · Estado y arquitectura]] ✏️
 - [[#6. Listas · temas 20–21]]
 	- [[#6.1 RecyclerView y ListAdapter]]
-	- [[#6.2 Listas desplegables]]
+	- [[#6.2 Listas desplegables]] ⏭️ no dado
 	- [[#Checkpoint 6 · Listas]] ✏️
 - [[#7. Corrutinas y Flow · tema 22]]
 	- [[#7.1 Corrutinas]]
@@ -79,15 +90,15 @@ flowchart TD
     A -->|"Intent / Activity Result"| A2["Otra Activity"]
 ```
 
-| Bloque | Temas | Pregunta que responde |
-| --- | --- | --- |
-| 1. Fundamentos | 1–3 | ¿Qué es un proyecto Android y dónde va cada cosa? |
-| 2. Vistas básicas | 4–8 | ¿Con qué controles hablo con el usuario? |
-| 3. Layouts y Material | 9–13 | ¿Cómo coloco las vistas y qué componentes de Material hay? |
-| 4. Actividades | 14–16 | ¿Cómo vive una pantalla y cómo paso a otra? |
-| 5. Estado | 17–19 | ¿Cómo no pierdo datos al girar el móvil o si Android mata la app? |
-| 6. Listas | 20–21 | ¿Cómo muestro muchos elementos? |
-| 7. Corrutinas | 22 | ¿Cómo hago trabajo lento sin congelar la pantalla? |
+| Bloque | Temas | Pregunta que responde | En clase |
+| --- | --- | --- | --- |
+| 1. Fundamentos | 1–3 | ¿Qué es un proyecto Android y dónde va cada cosa? | ✅ |
+| 2. Vistas básicas | 4–8 | ¿Con qué controles hablo con el usuario? | ✅ |
+| 3. Layouts y Material | 9–13 | ¿Cómo coloco las vistas y qué componentes de Material hay? | ✅ |
+| 4. Actividades | 14–16 | ¿Cómo vive una pantalla y cómo paso a otra? | ⏭️ |
+| 5. Estado | 17–19 | ¿Cómo no pierdo datos al girar el móvil o si Android mata la app? | 17 y 18 ✅ · 19 ⏭️ |
+| 6. Listas | 20–21 | ¿Cómo muestro muchos elementos? | 20 ✅ · 21 ⏭️ |
+| 7. Corrutinas | 22 | ¿Cómo hago trabajo lento sin congelar la pantalla? | ✅ |
 
 ---
 
@@ -532,6 +543,9 @@ Coloca cada vista con **restricciones** (anclajes) respecto al padre o a sus her
 
 ## 4. Actividades y navegación · temas 14–16
 
+> [!warning] ⏭️ No dado en clase todavía
+> Los temas 14–16 aún no se han dado: sáltate este bloque y su checkpoint.
+
 ### 4.1 Ciclo de vida y back stack
 
 Android (no tú) crea y destruye las actividades, y avisa de cada cambio llamando a un *hook method*:
@@ -781,6 +795,9 @@ El código completo de esta pieza está en el [[#9. Juntándolo todo: una pantal
 
 ### 5.3 ViewModel-SavedState
 
+> [!warning] ⏭️ No dado en clase todavía
+> Tema 19. Sáltalo de momento.
+
 El `ViewModel` **no sobrevive si Android mata el proceso** por falta de memoria; el `Bundle` sí. Reparto:
 
 | Dónde | Qué guardar |
@@ -815,6 +832,9 @@ class MainViewModel(
 > [[19 - ViewModel-SavedState#1. ViewModel vs. onSaveInstanceState(bundle)|19 · ViewModel vs Bundle]] · [[19 - ViewModel-SavedState#3. ViewModel-SavedState|19 · SavedStateHandle]]
 
 ### 5.4 Los seis escenarios del ciclo de vida
+
+> [!warning] ⏭️ Solo en parte
+> De momento entran los escenarios **4** (tema 17) y **5** (tema 18). El 1 y el 2 son del tema 14, el 3 del 15 y el 6 del 19, que aún no se han dado.
 
 | # | Qué pasa | Consecuencia | ¿Qué sobrevive? |
 | --- | --- | --- | --- |
@@ -926,6 +946,9 @@ class MainViewModel(
 > ```
 > Ya no hace falta `onSaveInstanceState`: al girar, la actividad nueva recibe el mismo *viewmodel* y el `StateFlow` le reemite el último valor.
 
+> [!warning] ⏭️ Solo en parte
+> La fila del `SavedStateHandle` es del tema 19: déjala para cuando se dé.
+
 > [!question] ✏️ C5.3 · ¿Qué sobrevive?
 > Rellena la tabla con ✅ o ❌:
 >
@@ -1022,6 +1045,9 @@ En la actividad: `binding.lstStudents.adapter = adapter`, `layoutManager = Linea
 
 ### 6.2 Listas desplegables
 
+> [!warning] ⏭️ No dado en clase todavía
+> Tema 21. Sáltalo de momento, y también el checkpoint C6.3.
+
 El *combo box* de Material es un **`AutoCompleteTextView` dentro de un `TextInputLayout`** con estilo `…ExposedDropdownMenu` e `android:inputType="none"` (para elegir, no escribir).
 
 - Se rellena con un **`ArrayAdapter`** (¡no es el de `RecyclerView`!). Como `ArrayAdapter` filtra por lo escrito, el curso usa un **`NoFilterArrayAdapter`** que anula el filtro.
@@ -1068,6 +1094,9 @@ El *combo box* de Material es un **`AutoCompleteTextView` dentro de un `TextInpu
 > 2. Se borra en la fuente de datos (el repositorio o el estado del *viewmodel*, en **`MainViewModel.kt`**) y la actividad pasa la lista nueva con `submitList(nuevaLista)`. El `ListAdapter` trabaja con listas completas y calcula él solo las diferencias.
 > 3. Porque el ítem puede estar desapareciendo o animándose y no tener ya una posición válida en el adaptador.
 > 4. Para acceder a `currentList` y a la lambda `onItemClick` del adaptador que lo contiene.
+
+> [!warning] ⏭️ No dado en clase todavía
+> C6.3 es del tema 21: sáltalo.
 
 > [!question] ✏️ C6.3 · Desplegable de colores
 > Tienes un desplegable `cboColor` (un `AutoCompleteTextView` dentro de un `TextInputLayout`) y un `string-array` `main_colors`. Rellénalo y, al elegir un color, llama a `showColor(color: String)`.
@@ -1251,7 +1280,7 @@ Todo va en `app/build.gradle.kts` (`dependencies { implementation("…:X.X.X") }
 | `@Parcelize` | Plugin `kotlin-parcelize` | 17 |
 | ViewModel | `androidx.lifecycle:lifecycle-viewmodel-ktx` | 18 |
 | `lifecycleScope` y `repeatOnLifecycle` | `androidx.lifecycle:lifecycle-runtime-ktx` | 18, 22 |
-| `SavedStateHandle` | `androidx.lifecycle:lifecycle-viewmodel-savedstate` | 19 |
+| `SavedStateHandle` | `androidx.lifecycle:lifecycle-viewmodel-savedstate` | 19 ⏭️ |
 | RecyclerView | `androidx.recyclerview:recyclerview` | 20 |
 | Corrutinas | `kotlinx-coroutines-core` + `kotlinx-coroutines-android` | 22 |
 
@@ -1260,6 +1289,9 @@ Todo va en `app/build.gradle.kts` (`dependencies { implementation("…:X.X.X") }
 ## 9. Juntándolo todo: una pantalla completa
 
 Una lista de alumnos con contador, usando casi todo lo anterior: **ViewBinding**, **ViewModel** con **StateFlow** y factoría, **corrutinas**, **eventos** de un solo uso, **ListAdapter** y navegación con **`newIntent()`**. Las funciones van en orden de uso, con `setupViews()` y `onCreate()` al final.
+
+> [!warning] ⏭️ Parte no dada todavía
+> La navegación con `newIntent()` (`NavigateToDetail` y `DetailActivity`) es del tema 15, que aún no se ha dado: léela por encima. Todo lo demás sí entra.
 
 > [!note] Ejemplo didáctico
 > No es un ejercicio de clase: es un ejemplo construido con los fragmentos de los apuntes para ver cómo encajan. `Student`, `Repository` y `DetailActivity` se dan por hechos.
@@ -1397,7 +1429,7 @@ class MainActivity : AppCompatActivity() {
 > - **Eventos como estado**: un mensaje guardado en el `StateFlow` se vuelve a mostrar al girar. Los eventos van por `Channel`.
 > - **Recolectar sin `repeatOnLifecycle`**: se sigue recolectando en segundo plano.
 > - **Varios `collect` seguidos** en la misma corrutina: el segundo nunca empieza (`collect` no termina). Un `launch` por flujo.
-> - **El `ArrayAdapter` de un desplegable filtra** lo escrito: usa `NoFilterArrayAdapter`.
+> - ⏭️ **El `ArrayAdapter` de un desplegable filtra** lo escrito: usa `NoFilterArrayAdapter` (tema 21, no dado).
 > - **Imagen de Internet que no carga**: falta el permiso `INTERNET` en el manifiesto.
 
 ---
@@ -1414,14 +1446,14 @@ class MainActivity : AppCompatActivity() {
 | ConstraintLayout | `layout_constraintX_toYOf` · `0dp` | *Layouts* planos con restricciones |
 | Menú | `res/menu/*.xml` · `setOnMenuItemClickListener` | App bar y *popup* |
 | Ciclo de vida | `onCreate` → `onStart` → `onResume` → `onPause` → `onStop` → `onDestroy` | Lo llama Android, no tú |
-| Intent explícito | `DetailActivity.newIntent(this, …)` | Extras en el `companion object` |
-| Resultado | `registerForActivityResult` · `launch` · `setResult` + `finish` | Ida y vuelta entre pantallas |
+| Intent explícito ⏭️ | `DetailActivity.newIntent(this, …)` | Extras en el `companion object` |
+| Resultado ⏭️ | `registerForActivityResult` · `launch` · `setResult` + `finish` | Ida y vuelta entre pantallas |
 | Estado mínimo | `onSaveInstanceState` · `SavedStateHandle` | Sobrevive incluso a la muerte del proceso |
 | ViewModel | `by viewModels { Factory }` | Sobrevive al giro; nunca referencia la actividad |
 | Estado observable | `MutableStateFlow` + `update { it.copy() }` | La actividad lo recolecta y pinta |
 | Eventos | `Channel(BUFFERED)` + `receiveAsFlow()` | Se consumen una vez |
 | Lista | `ListAdapter` + `DiffUtil.ItemCallback` + `submitList` | Calcula los cambios solo |
-| Desplegable | `AutoCompleteTextView` + `NoFilterArrayAdapter` | *Combo box* de Material |
+| Desplegable ⏭️ | `AutoCompleteTextView` + `NoFilterArrayAdapter` | *Combo box* de Material |
 | Corrutina | `viewModelScope.launch { withContext(IO) { } }` | Trabajo lento sin congelar la UI |
 | Recolección segura | `repeatOnLifecycle(STARTED) { launch { collect } }` | Solo con la pantalla visible |
 
@@ -1439,9 +1471,9 @@ class MainActivity : AppCompatActivity() {
 - [ ] Distingo `padding` / `margin` y `gravity` / `layout_gravity`.
 - [ ] Sé cuándo usar Toast, Snackbar o diálogo.
 - [ ] Sé colocar vistas con `ConstraintLayout` (anclajes, `0dp`, *bias*, *chains*).
-- [ ] Me sé el orden del ciclo de vida y qué pasa en los seis escenarios.
-- [ ] Sé pasar datos a otra actividad con `newIntent()` y recibir un resultado con la Activity Result API.
-- [ ] Sé explicar por qué el estado va en el ViewModel y qué guardo además en el `SavedStateHandle`.
+- [ ] Me sé el orden del ciclo de vida y qué pasa en los escenarios 4 y 5 (el resto es de temas no dados ⏭️).
+- [ ] Sé pasar datos a otra actividad con `newIntent()` y recibir un resultado con la Activity Result API. ⏭️ no dado
+- [ ] Sé explicar por qué el estado va en el ViewModel (el `SavedStateHandle` es del tema 19 ⏭️).
 - [ ] Sé exponer estado con `StateFlow` y eventos con `Channel`, y recolectarlos con `repeatOnLifecycle`.
 - [ ] Sé montar un `RecyclerView` con `ListAdapter`, `DiffUtil` y clic en los ítems.
 - [ ] Sé lanzar trabajo con `viewModelScope.launch` y `withContext(Dispatchers.IO)`.
