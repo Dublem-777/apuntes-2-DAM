@@ -8,6 +8,12 @@ tags:
 
 # Desarrollo de Interfaces — Índice
 
+> [!tip] Preparación de examen (Temas 1–6)
+> - 🧠 [[Guia examen DI temas 1-6|Guía y chuleta]]: lo esencial de cada tema, comparativas, cómo resolver un wireframe y las cifras clave.
+> - ✅ [[Test de repaso DI temas 1-6]]: 60 preguntas tipo test (10 por tema) con la solución razonada.
+> - ✏️ [[Practicos DI temas 1-6]]: 8 problemas para dibujar o arreglar wireframes, flujos de usuario y contraste WCAG.
+> - 🎯 [[Tests de prueba DI temas 1-6]]: los dos tests de prueba de clase resueltos (60 + 25 preguntas); el examen serán estas, refinadas.
+
 ## Temas
 
 - [[01 - Planificación de interfaces gráficas]] ✅ completo

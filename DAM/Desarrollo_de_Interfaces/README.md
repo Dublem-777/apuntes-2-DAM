@@ -7,6 +7,7 @@
 
 | Carpeta | Notas |
 | --- | --- |
+| [Preparación examen temas 1-6](Preparaci%C3%B3n%20examen%20temas%201-6/README.md) | 5 |
 | [Tema 1](Tema%201/README.md) | 1 |
 | [Tema 2](Tema%202/README.md) | 1 |
 | [Tema 3](Tema%203/README.md) | 1 |
@@ -21,6 +22,13 @@
 > Copia del `Indice.md` de Obsidian con los enlaces adaptados a GitHub.
 
 ## Desarrollo de Interfaces — Índice
+
+> [!TIP]
+> **Preparación de examen (Temas 1–6)**
+> - 🧠 [Guía y chuleta](Preparaci%C3%B3n%20examen%20temas%201-6/Guia%20examen%20DI%20temas%201-6.md): lo esencial de cada tema, comparativas, cómo resolver un wireframe y las cifras clave.
+> - ✅ [Test de repaso DI temas 1-6](Preparaci%C3%B3n%20examen%20temas%201-6/Test%20de%20repaso%20DI%20temas%201-6.md): 60 preguntas tipo test (10 por tema) con la solución razonada.
+> - ✏️ [Practicos DI temas 1-6](Preparaci%C3%B3n%20examen%20temas%201-6/Practicos%20DI%20temas%201-6.md): 8 problemas para dibujar o arreglar wireframes, flujos de usuario y contraste WCAG.
+> - 🎯 [Tests de prueba DI temas 1-6](Preparaci%C3%B3n%20examen%20temas%201-6/Tests%20de%20prueba%20DI%20temas%201-6.md): los dos tests de prueba de clase resueltos (60 + 25 preguntas); el examen serán estas, refinadas.
 
 ### Temas
 
