@@ -14,6 +14,7 @@ tags:
 > **1.er trimestre**
 > - 🧪 [[Examen 2025-26 - Kotlin RA1 (1T)]] — Kotlin (ejercicios 1, 2, 3 y 5) · sin enunciado.
 > - 🧪 [[Examen 2025-26 - Android StockKeeper RA1-RA2 (1T)]] — Android con vistas, `RecyclerView` y Room · enunciado en fotos.
+>	- ✅ [[Examen 2025-26 - StockKeeper resuelto paso a paso]] — resuelto con el estilo de Tasks, los 18 requisitos y un tutorial desde cero.
 >
 > **2.º trimestre**
 > - 🧪 [[Examen 2025-26 - Compose CallApp RA3 (2T)]] — Jetpack Compose, navegación y Room · enunciado completo en fotos.
@@ -104,6 +105,7 @@ tags:
 - [[23 - Room]] ✅ completo
 - [[Práctica 3 - Tasks]] ✅ completa (Room + ViewModel + repositorio · enunciado: [[Task]]) · 🎯 muy parecida al examen
 	- [[Guía - Tutorial Tasks paso a paso]] ✅ tutorial desde cero (archivo a archivo, pruebas, errores típicos y plan de examen)
+- [[Examen 2025-26 - StockKeeper resuelto paso a paso]] ✅ examen del curso pasado resuelto con el estilo de Tasks (18 requisitos, tutorial desde cero y fallos típicos sin internet)
 - [24 - Preferencias]
 - [25 - Fragmentos]
 - [26 - Vistas de navegación]

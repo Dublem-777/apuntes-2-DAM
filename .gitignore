@@ -34,6 +34,11 @@ DAM/Sistema_de_Gestion_Empresarial/Practica/1-1-b-ListadoClientes.xlsx
 
 # >>> resources usados (generado)
 resources/*
+!resources/android-examen-stockkeeper-dialogo.png
+!resources/android-examen-stockkeeper-filtro.png
+!resources/android-examen-stockkeeper-lista.png
+!resources/android-examen-stockkeeper-snackbar.png
+!resources/android-examen-stockkeeper-vacia.png
 !resources/android-practica1-bmi-error.png
 !resources/android-practica1-bmi.png
 !resources/android-practica2-default.png
