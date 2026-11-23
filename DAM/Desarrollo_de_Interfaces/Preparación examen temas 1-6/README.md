@@ -3,10 +3,6 @@
 
 [⬅️ Volver a Desarrollo de Interfaces](../README.md) · [🏠 Inicio](../../../README.md)
 
-## 📖 Teoría y apuntes
-
-- [Guía de examen · DI temas 1-6](Guia%20examen%20DI%20temas%201-6.md) ✅
-
 ## 💻 Ejercicios y actividades
 
 - [Prácticos · DI temas 1-6](Practicos%20DI%20temas%201-6.md) ✅
