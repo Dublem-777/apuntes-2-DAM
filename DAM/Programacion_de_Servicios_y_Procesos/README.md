@@ -13,6 +13,7 @@
 | [Tema 3](Tema%203/README.md) | 2 |
 | [Tema 4](Tema%204/README.md) | 2 |
 | [Tema 5](Tema%205/README.md) | 2 |
+| [Tema 8](Tema%208/README.md) | 2 |
 
 ---
 
@@ -133,27 +134,27 @@
     - [7.7 - Concurrent-aware collections que usan cerrojos]
     - [7.8 - Lock-free concurrent-aware collections]
     
-- 8 - Executor framework
-    - [Intro 8]
-    - [8.1 - Introducción al executor framework]
-    - [8.2 - Executor]
-    - [8.3 - ThreadPoolExecutor]
-    - [8.4 - Terminación de un ejecutor]
-    - [8.5 - CachedThreadPool]
-    - [8.6 - FixedThreadPool]
-    - [8.7 - Callable]
-    - [8.8 - Future]
-    - [8.9 - Métodos de envío de tareas en la interfaz ExecutorService]
-    - [8.10 - invokeAll()]
-    - [8.11 - invokeAny()]
-    - [8.12 - ThreadFactory]
-    - [8.13 - RejectedExecutionHandler]
-    - [8.14 - ScheduledThreadPoolExecutor]
-    - [8.15 - Planificación del inicio de ejecución de una tarea]
-    - [8.16 - Ejecutar una tarea de manera periódica]
-    - [8.17 - Cancelación de tareas y terminación del ScheduledThreadPoolExecutor]
-    - [8.18 - FutureTask]
-    - [8.19 - ExecutorCompletionService]
+- [8 - Executor framework](Tema%208/08%20-%20Executor%20framework.md) ✅ completo
+    - [8.1 Introducción al executor framework](Tema%208/08%20-%20Executor%20framework.md#81-introducción-al-executor-framework) ✅
+    - [8.2 Executor](Tema%208/08%20-%20Executor%20framework.md#82-executor) ✅
+    - [8.3 ThreadPoolExecutor](Tema%208/08%20-%20Executor%20framework.md#83-threadpoolexecutor) ✅
+    - [8.4 Terminación de un ejecutor](Tema%208/08%20-%20Executor%20framework.md#84-terminación-de-un-ejecutor) ✅
+    - [8.5 CachedThreadPool](Tema%208/08%20-%20Executor%20framework.md#85-cachedthreadpool) ✅
+    - [8.6 FixedThreadPool](Tema%208/08%20-%20Executor%20framework.md#86-fixedthreadpool) ✅
+    - [8.7 Callable](Tema%208/08%20-%20Executor%20framework.md#87-callable) ✅
+    - [8.8 Future](Tema%208/08%20-%20Executor%20framework.md#88-future) ✅
+    - [8.9 Métodos de envío de tareas en la interfaz ExecutorService](Tema%208/08%20-%20Executor%20framework.md#89-métodos-de-envío-de-tareas-en-la-interfaz-executorservice) ✅
+    - [8.10 invokeAll()](Tema%208/08%20-%20Executor%20framework.md#810-invokeall) ✅
+    - [8.11 invokeAny()](Tema%208/08%20-%20Executor%20framework.md#811-invokeany) ✅
+    - [8.12 ThreadFactory](Tema%208/08%20-%20Executor%20framework.md#812-threadfactory) ✅
+    - [8.13 RejectedExecutionHandler](Tema%208/08%20-%20Executor%20framework.md#813-rejectedexecutionhandler) ✅
+    - [8.14 ScheduledThreadPoolExecutor](Tema%208/08%20-%20Executor%20framework.md#814-scheduledthreadpoolexecutor) ✅
+    - [8.15 Planificación del inicio de ejecución de una tarea](Tema%208/08%20-%20Executor%20framework.md#815-planificación-del-inicio-de-ejecución-de-una-tarea) ✅
+    - [8.16 Ejecutar una tarea de manera periódica](Tema%208/08%20-%20Executor%20framework.md#816-ejecutar-una-tarea-de-manera-periódica) ✅
+    - [8.17 Cancelación de tareas y terminación del ScheduledThreadPoolExecutor](Tema%208/08%20-%20Executor%20framework.md#817-cancelación-de-tareas-y-terminación-del-scheduledthreadpoolexecutor) ✅
+    - [8.18 FutureTask](Tema%208/08%20-%20Executor%20framework.md#818-futuretask) ✅
+    - [8.19 ExecutorCompletionService](Tema%208/08%20-%20Executor%20framework.md#819-executorcompletionservice) ✅
+    - [08 - Ejercicios del Tema 8](Tema%208/Ejercicios/08%20-%20Ejercicios%20del%20Tema%208.md) (en curso: ejercicios 8.1–8.3, tablas de potencias con `CachedThreadPool` y `FixedThreadPool`, suma de una matriz con `submit` e `invokeAll` y búsqueda en una matriz con `invokeAny`)
     
 - 9 - Fork-Join framework
     - [Intro 9]
