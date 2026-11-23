@@ -10,16 +10,22 @@
 
 ## 📁 Ejercicios
 
+### 📖 Teoría y apuntes
+
+- [Guía · Tutorial de Tasks paso a paso (desde cero)](Ejercicios/Gu%C3%ADa%20-%20Tutorial%20Tasks%20paso%20a%20paso.md) ✅
+
 ### 📎 Otros
 
 - [Task](Ejercicios/Task.md)
 - 📎 [Tasks.pdf](Ejercicios/Tasks.pdf)
 
+## 📁 Examenes
+
+### 💻 Ejercicios y actividades
+
+- [Examen 2025-26 · StockKeeper resuelto paso a paso](Examenes/Examen%202025-26%20-%20StockKeeper%20resuelto%20paso%20a%20paso.md) ✅
+
 ## 📁 Practicas
-
-### 📖 Teoría y apuntes
-
-- [Guía · Tutorial de Tasks paso a paso (desde cero)](Practicas/Gu%C3%ADa%20-%20Tutorial%20Tasks%20paso%20a%20paso.md) ✅
 
 ### 💻 Ejercicios y actividades
 

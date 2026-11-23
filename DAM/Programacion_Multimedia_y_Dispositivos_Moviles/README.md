@@ -7,7 +7,7 @@
 
 | Carpeta | Notas |
 | --- | --- |
-| [Android](Android/README.md) | 35 |
+| [Android](Android/README.md) | 36 |
 | [Kotlin](Kotlin/README.md) | 37 |
 
 ---
@@ -25,6 +25,7 @@
 > **1.er trimestre**
 > - 🧪 Examen 2025-26 - Kotlin RA1 (1T) — Kotlin (ejercicios 1, 2, 3 y 5) · sin enunciado.
 > - 🧪 Examen 2025-26 - Android StockKeeper RA1-RA2 (1T) — Android con vistas, `RecyclerView` y Room · enunciado en fotos.
+>	- ✅ [Examen 2025-26 - StockKeeper resuelto paso a paso](Android/Examenes/Examen%202025-26%20-%20StockKeeper%20resuelto%20paso%20a%20paso.md) — resuelto con el estilo de Tasks, los 18 requisitos y un tutorial desde cero.
 >
 > **2.º trimestre**
 > - 🧪 Examen 2025-26 - Compose CallApp RA3 (2T) — Jetpack Compose, navegación y Room · enunciado completo en fotos.
@@ -117,7 +118,8 @@
 - [22 - Corutinas](Android/Tema%2022/22%20-%20Corutinas.md) ✅ completo
 - [23 - Room](Android/Tema%2023/23%20-%20Room.md) ✅ completo
 - [Práctica 3 - Tasks](Android/Practicas/Pr%C3%A1ctica%203%20-%20Tasks.md) ✅ completa (Room + ViewModel + repositorio · enunciado: [Task](Android/Ejercicios/Task.md)) · 🎯 muy parecida al examen
-	- [Guía - Tutorial Tasks paso a paso](Android/Practicas/Gu%C3%ADa%20-%20Tutorial%20Tasks%20paso%20a%20paso.md) ✅ tutorial desde cero (archivo a archivo, pruebas, errores típicos y plan de examen)
+	- [Guía - Tutorial Tasks paso a paso](Android/Ejercicios/Gu%C3%ADa%20-%20Tutorial%20Tasks%20paso%20a%20paso.md) ✅ tutorial desde cero (archivo a archivo, pruebas, errores típicos y plan de examen)
+- [Examen 2025-26 - StockKeeper resuelto paso a paso](Android/Examenes/Examen%202025-26%20-%20StockKeeper%20resuelto%20paso%20a%20paso.md) ✅ examen del curso pasado resuelto con el estilo de Tasks (18 requisitos, tutorial desde cero y fallos típicos sin internet)
 - [24 - Preferencias]
 - [25 - Fragmentos]
 - [26 - Vistas de navegación]
