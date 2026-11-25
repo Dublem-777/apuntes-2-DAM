@@ -954,7 +954,7 @@ Las tres opciones permiten hacer las mismas pruebas.
 > En los apuntes la variable se crea como `baseURL` pero la tabla la usa como `{{baseUrl}}`. Usa **el mismo nombre** en los dos sitios; si no coinciden, Bruno no sustituye la variable.
 
 > [!example] Ejercicios
-> Boletín *Probar la API* — _(pendiente: su enunciado no venía en el volcado)_.
+> [[02.5 - Ejercicios 2 Probar la API]] — recorrido CRUD con Bruno, errores provocados y operaciones idempotentes (colección `api-tests`).
 
 ---
 

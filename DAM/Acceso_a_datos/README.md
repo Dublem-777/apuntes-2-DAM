@@ -8,7 +8,7 @@
 | Carpeta | Notas |
 | --- | --- |
 | [Tema 1](Tema%201/README.md) | 7 |
-| [Tema 2](Tema%202/README.md) | 6 |
+| [Tema 2](Tema%202/README.md) | 8 |
 
 ## 📄 Notas generales
 
@@ -95,8 +95,13 @@
 - [02.2 - Ejercicios 2 Primeros controladores](Tema%202/Ejercicios/02.2%20-%20Ejercicios%202%20Primeros%20controladores.md) ✅ boletín 2 (ejercicios 1–4)
 - [02.3 - Ejercicios 2 CRUD en memoria](Tema%202/Ejercicios/02.3%20-%20Ejercicios%202%20CRUD%20en%20memoria.md) ✅ boletín 2 (ejercicios 1–4)
 - [02.4 - Ejercicios 2 Validación y errores](Tema%202/Ejercicios/02.4%20-%20Ejercicios%202%20Validaci%C3%B3n%20y%20errores.md) ✅ boletín 2 (ejercicios 1–6)
-- 02.5 - Ejercicios 2 Probar la API _(pendiente: falta el enunciado)_
+- [02.5 - Ejercicios 2 Probar la API](Tema%202/Ejercicios/02.5%20-%20Ejercicios%202%20Probar%20la%20API.md) ✅ boletín 2 (ejercicios 1–3)
 - [02.6 - Ejercicios 2 Proyecto final del tema](Tema%202/Ejercicios/02.6%20-%20Ejercicios%202%20Proyecto%20final%20del%20tema.md) ✅ boletín 2 (ejercicios 1–5 y ampliación)
+
+> [!TIP]
+> **Guía del Tema 2 desde cero**
+> 📘 [Guía - Tema 2 API REST desde cero](Tema%202/Gu%C3%ADa%20-%20Tema%202%20API%20REST%20desde%20cero.md) — todo el tema en orden, con una sola analogía (la biblioteca), el código real de cada boletín y preguntas para comprobar.
+
 - 03 - Bases de datos relacionales _(pendiente)_
 
 ### Exámenes del curso pasado (2025-26)

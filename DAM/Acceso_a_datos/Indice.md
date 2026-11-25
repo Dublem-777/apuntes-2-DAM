@@ -79,8 +79,12 @@ tags:
 - [[02.2 - Ejercicios 2 Primeros controladores]] ✅ boletín 2 (ejercicios 1–4)
 - [[02.3 - Ejercicios 2 CRUD en memoria]] ✅ boletín 2 (ejercicios 1–4)
 - [[02.4 - Ejercicios 2 Validación y errores]] ✅ boletín 2 (ejercicios 1–6)
-- 02.5 - Ejercicios 2 Probar la API _(pendiente: falta el enunciado)_
+- [[02.5 - Ejercicios 2 Probar la API]] ✅ boletín 2 (ejercicios 1–3)
 - [[02.6 - Ejercicios 2 Proyecto final del tema]] ✅ boletín 2 (ejercicios 1–5 y ampliación)
+
+> [!tip] Guía del Tema 2 desde cero
+> 📘 [[Guía - Tema 2 API REST desde cero]] — todo el tema en orden, con una sola analogía (la biblioteca), el código real de cada boletín y preguntas para comprobar.
+
 - 03 - Bases de datos relacionales _(pendiente)_
 
 ## Exámenes del curso pasado (2025-26)
