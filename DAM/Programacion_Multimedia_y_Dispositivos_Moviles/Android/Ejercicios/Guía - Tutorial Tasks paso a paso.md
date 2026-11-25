@@ -18,7 +18,7 @@ tags:
 > Apuntes: [[23 - Room]] · [[18 - ViewModel]] · [[20 - Listas]] · [[22 - Corutinas]] · Receta general: [[Guía - Cómo hacer un ejercicio de Android]]
 
 > [!tip] Cómo usar esta guía
-> Es la práctica Tasks contada **como si la hicieras tú desde un proyecto vacío**: en cada paso tienes el **archivo completo** que hay que escribir, qué hace cada parte dicho en palabras sencillas, **cómo comprobar** que va bien y los **errores** que suelen salir ahí. El código es exactamente el del proyecto `Practica03_Tasks`, compilado y probado.
+> Es la práctica Tasks contada **como si la hicieras tú desde un proyecto vacío**: en cada paso tienes el **archivo completo** que hay que escribir, qué hace cada parte dicho en palabras sencillas, **cómo comprobar** que va bien y los **errores** que suelen salir ahí. El código es el del proyecto `Practica03_Tasks`, compilado y probado, salvo un cambio posterior (2026-11-24, por indicación del profesor): el `MainViewModel` ya no recibe el `Application`, y su factoría recibe el repositorio desde la actividad y no usa `extras`.
 > - **Primera vez:** léela entera siguiendo el orden y escribiendo tú el código (no copiando y pegando).
 > - **Para el examen:** vuelve a hacerla mirando solo los títulos de los pasos y la [[#Chuleta final|chuleta final]]; consulta el código solo cuando te atasques.
 >
@@ -742,7 +742,7 @@ class App : Application() {
             .build()
     }
 
-    // Un único repositorio para toda la app; la factoría del ViewModel lo recoge de aquí
+    // Un único repositorio para toda la app; la actividad lo recoge de aquí para la factoría
     val repository: Repository by lazy { DefaultRepository(db.taskDao) }
 }
 ```
@@ -751,7 +751,7 @@ class App : Application() {
 - **`by lazy`**: la base de datos se construye la primera vez que se usa, y nunca más. Construirla es lento, y si la construyeras en la actividad, **cada giro** crearía otra. [[23 - Room#7.1 Anotación @Database|Ver 23 · 7.1]]
 - `Room.databaseBuilder(contexto, clase, "tasks.db")`: `"tasks.db"` es el nombre del archivo en el móvil.
 - `.setDriver(BundledSQLiteDriver())`: el SQLite de `sqlite-bundled` (ver el aviso del [[#2. Crear el proyecto y configurar Gradle|paso 2]] si usas `sqlite-framework`).
-- `repository`: público, para que la factoría del ViewModel lo recoja.
+- `repository`: público, para que la actividad lo recoja y se lo pase a la factoría del ViewModel.
 
 ### 6.3 `AndroidManifest.xml`
 
@@ -780,7 +780,7 @@ class App : Application() {
 ```
 
 Dos cambios respecto al de siempre:
-- **`android:name=".App"`** en `<application>`: sin esto Android **no** usa tu clase `App` y la factoría fallará con `ClassCastException`.
+- **`android:name=".App"`** en `<application>`: sin esto Android **no** usa tu clase `App` y el `application as App` de la actividad fallará con `ClassCastException`.
 - **`android:name=".ui.MainActivity"`**: la actividad se ha movido al paquete `ui` (muévela con *Refactor → Move* para que Android Studio cambie todo solo).
 
 > [!success] ✅ Comprueba
@@ -820,28 +820,28 @@ package es.iessaladillo.pedrojoya.tasks.ui
 
 // Eventos de un solo uso del ViewModel a la actividad (no son estado)
 sealed interface MainUiEvent {
+    // message y actionText son ids de strings.xml (R.string.x es un Int), no el texto:
+    // la actividad hace el getString, así el ViewModel no necesita el Application.
+    // messageArg es el dato que va en el hueco %1$s del mensaje (si lo tiene)
     data class ShowMessage(
-        val message: String,
-        val actionText: String? = null,
+        val message: Int,
+        val messageArg: String? = null,
+        val actionText: Int? = null,
         val action: (() -> Unit)? = null,
     ) : MainUiEvent
 }
 ```
 
-El Snackbar **no** es estado: si lo guardaras en `MainState`, volvería a salir al girar el móvil. Por eso va como evento: se manda una vez y se consume una vez. Lleva el texto, el texto de la acción («UNDO») y la acción (una lambda). [[18 - ViewModel#6. Envío de mensajes desde el ViewModel a la UI|Ver 18 · 6]]
+El Snackbar **no** es estado: si lo guardaras en `MainState`, volvería a salir al girar el móvil. Por eso va como evento: se manda una vez y se consume una vez. Lleva el id del texto y el dato de su hueco, el id del texto de la acción («UNDO») y la acción (una lambda). Son ids (`R.string.…`) y no textos para que el ViewModel no necesite el `Application`: el `getString` lo hace la actividad. [[18 - ViewModel#6. Envío de mensajes desde el ViewModel a la UI|Ver 18 · 6]]
 
 ### 7.3 `MainViewModel.kt`: el cerebro de la pantalla
 
 ```kotlin
 package es.iessaladillo.pedrojoya.tasks.ui
 
-import android.app.Application
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
-import androidx.lifecycle.ViewModelProvider.AndroidViewModelFactory.Companion.APPLICATION_KEY
 import androidx.lifecycle.viewModelScope
-import androidx.lifecycle.viewmodel.CreationExtras
-import es.iessaladillo.pedrojoya.tasks.App
 import es.iessaladillo.pedrojoya.tasks.R
 import es.iessaladillo.pedrojoya.tasks.data.Repository
 import es.iessaladillo.pedrojoya.tasks.data.Task
@@ -854,7 +854,6 @@ import kotlinx.coroutines.launch
 
 class MainViewModel(
     private val repository: Repository,
-    private val application: Application,
 ) : ViewModel() {
 
     // Estado de la pantalla: privado y mutable dentro, de solo lectura fuera
@@ -925,25 +924,24 @@ class MainViewModel(
             repository.deleteTask(task)
             _events.send(
                 MainUiEvent.ShowMessage(
-                    message = application.getString(R.string.main_task_deleted, task.description),
-                    actionText = application.getString(R.string.main_undo),
+                    message = R.string.main_task_deleted,
+                    messageArg = task.description,
+                    actionText = R.string.main_undo,
                     action = { undoDeleteTask(task) },
                 )
             )
         }
     }
 
-    companion object {
-        // Factoría: saca el App de los extras y le pasa al ViewModel su repositorio
-        val Factory: ViewModelProvider.Factory = object : ViewModelProvider.Factory {
-            @Suppress("UNCHECKED_CAST")
-            override fun <T : ViewModel> create(modelClass: Class<T>, extras: CreationExtras): T {
-                val app = extras[APPLICATION_KEY] as App
-                if (modelClass.isAssignableFrom(MainViewModel::class.java)) {
-                    return MainViewModel(app.repository, app) as T
-                }
-                throw IllegalArgumentException("Must provide MainViewModel class")
+    // Factoría: recibe el repositorio (se lo da la actividad) y se lo pasa al ViewModel.
+    // Clase anidada: se crea con MainViewModel.Factory(...) y create() no necesita los extras
+    class Factory(private val repository: Repository) : ViewModelProvider.Factory {
+        @Suppress("UNCHECKED_CAST")
+        override fun <T : ViewModel> create(modelClass: Class<T>): T {
+            if (modelClass.isAssignableFrom(MainViewModel::class.java)) {
+                return MainViewModel(repository) as T
             }
+            throw IllegalArgumentException("Must provide MainViewModel class")
         }
     }
 }
@@ -951,7 +949,7 @@ class MainViewModel(
 
 Por partes, de arriba abajo:
 
-1. **Constructor**: recibe el `Repository` (para los datos) y la `Application` (para sacar textos de `strings.xml` con `getString`).
+1. **Constructor**: recibe solo el `Repository` (para los datos). Los textos del Snackbar los manda como ids y la actividad hace el `getString`, así que no necesita el `Application`.
 2. **`_state` / `state`**: el estado, privado y modificable dentro (`MutableStateFlow`), público y de solo lectura fuera (`StateFlow`). [[18 - ViewModel#4. Uso de StateFlow para contener el estado de la actividad en el ViewModel|Ver 18 · 4]]
 3. **`_events` / `events`**: un `Channel` con *buffer* (si llega un evento mientras la actividad no escucha, se guarda) expuesto como `Flow` con `receiveAsFlow()`.
 4. **`init`**: lo más importante. Se suscribe **una vez** al `Flow` de Room y mete cada lista que llega en el estado con `_state.update { it.copy(tasks = tasks) }`. Desde aquí, la lista se mantiene sola.
@@ -960,7 +958,7 @@ Por partes, de arriba abajo:
 7. **`onCompleteTask(task)`**: `task.copy(completedAt = ahora)` y `updateTask` (R8). La copia tiene el mismo `id`, así que Room actualiza esa fila.
 8. **`undoDeleteTask(task)`**: vuelve a insertar la tarea como pendiente y creada «ahora»: `copy(createdAt = ahora, completedAt = null)` (R10).
 9. **`onDeleteTask(task)`**: borra y **después** manda el evento del Snackbar, con la acción `{ undoDeleteTask(task) }` (R9). Va dentro del mismo `launch` para que el Snackbar salga cuando el borrado ya está hecho.
-10. **`Factory`** en el `companion object`: el ViewModel tiene parámetros, así que Android no sabe crearlo solo. La factoría saca el `App` de `extras[APPLICATION_KEY]` y le pasa `app.repository`. [[18 - ViewModel#2. Factoría de viewmodels|Ver 18 · 2]]
+10. **`Factory`**, clase anidada que recibe el repositorio: el ViewModel tiene parámetros, así que Android no sabe crearlo solo. La actividad llega al `App` con su propiedad `application` y le pasa `app.repository`, así que `create(modelClass)` no necesita los `extras`. [[23 - Room#7.1 Anotación @Database|Ver 23 · 7.1]] · [[18 - ViewModel#2. Factoría de viewmodels|Ver 18 · 2]]
 
 > [!note] Fíjate en lo que NO hace el ViewModel
 > En ningún sitio hace `tasks + nuevaTarea` ni `tasks - tarea`. Solo escribe en la base de datos; la lista nueva llega por el `init`.
@@ -1131,6 +1129,7 @@ import androidx.recyclerview.widget.DividerItemDecoration
 import androidx.recyclerview.widget.LinearLayoutManager
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import com.google.android.material.snackbar.Snackbar
+import es.iessaladillo.pedrojoya.tasks.App
 import es.iessaladillo.pedrojoya.tasks.R
 import es.iessaladillo.pedrojoya.tasks.data.Task
 import es.iessaladillo.pedrojoya.tasks.databinding.MainActivityBinding
@@ -1143,7 +1142,10 @@ class MainActivity : AppCompatActivity() {
         MainActivityBinding.inflate(layoutInflater)
     }
 
-    private val viewModel: MainViewModel by viewModels { MainViewModel.Factory }
+    // application as App: el objeto App que Android creó al arrancar; de él sale el repositorio
+    private val viewModel: MainViewModel by viewModels {
+        MainViewModel.Factory((application as App).repository)
+    }
 
     // Completar va directo al ViewModel; eliminar pasa antes por el diálogo
     private val adapter: MainAdapter = MainAdapter(
@@ -1161,9 +1163,15 @@ class MainActivity : AppCompatActivity() {
             .show()
     }
 
-    // Snackbar con acción opcional (aquí, UNDO)
+    // Snackbar con acción opcional (aquí, UNDO).
+    // El evento trae ids de strings.xml: aquí se convierten en texto con getString
     private fun showMessage(event: MainUiEvent.ShowMessage) {
-        Snackbar.make(binding.root, event.message, Snackbar.LENGTH_LONG).apply {
+        val message = if (event.messageArg != null) {
+            getString(event.message, event.messageArg)
+        } else {
+            getString(event.message)
+        }
+        Snackbar.make(binding.root, message, Snackbar.LENGTH_LONG).apply {
             if (event.actionText != null && event.action != null) {
                 setAction(event.actionText) { event.action.invoke() }
             }
@@ -1355,7 +1363,7 @@ Repasa la lista del [[#1. Leer el enunciado y sacar la lista de requisitos|paso 
 - El Dao con la regla `Flow` sin `suspend`.
 - `@Database(entities = [...], version = 1) abstract class AppDatabase : RoomDatabase()`.
 - `Room.databaseBuilder(applicationContext, AppDatabase::class.java, "nombre.db").build()` dentro de `App` con `by lazy`, y `android:name=".App"`.
-- La factoría con `extras[APPLICATION_KEY]`.
+- La factoría `class Factory(private val repository: Repository)` y `by viewModels { MainViewModel.Factory((application as App).repository) }`.
 - `init { viewModelScope.launch { repository.queryAll().collect { … } } }`.
 - `repeatOnLifecycle(Lifecycle.State.STARTED)` con dos `launch`.
 
@@ -1375,7 +1383,7 @@ Repasa la lista del [[#1. Leer el enunciado y sacar la lista de requisitos|paso 
 | La base de datos | `@Database(entities = [Task::class], version = 1) abstract class AppDatabase : RoomDatabase()` | `data/AppDatabase.kt` |
 | Construirla una vez | `Room.databaseBuilder(…).build()` con `by lazy` en `App` | `App.kt` + manifiesto |
 | Repositorio | `interface Repository` + `class DefaultRepository(taskDao)` | `data/` |
-| Pasar el repositorio al ViewModel | `val app = extras[APPLICATION_KEY] as App` | `MainViewModel.Factory` |
+| Pasar el repositorio al ViewModel | `MainViewModel.Factory((application as App).repository)` | `MainActivity` + `MainViewModel.Factory` |
 | Escuchar la BD | `init { viewModelScope.launch { repository.queryAllTasks().collect { … } } }` | `MainViewModel` |
 | Cambiar el estado | `_state.update { it.copy(…) }` | `MainViewModel` |
 | Snackbar desde el ViewModel | `_events.send(MainUiEvent.ShowMessage(…))` | `MainViewModel` |
@@ -1391,7 +1399,7 @@ Repasa la lista del [[#1. Leer el enunciado y sacar la lista de requisitos|paso 
 > - [ ] Plugin `ksp` y las dependencias de Room, ViewModel y lifecycle.
 > - [ ] `@Query` con nombres de **tabla**; `Flow` sin `suspend`, lo demás con `suspend`.
 > - [ ] `App` con `by lazy` y `android:name=".App"` en el manifiesto.
-> - [ ] Factoría con `APPLICATION_KEY` y `by viewModels { MainViewModel.Factory }`.
+> - [ ] Factoría con el repositorio y `by viewModels { MainViewModel.Factory((application as App).repository) }`.
 > - [ ] `init` del ViewModel recolectando el `Flow` de Room.
 > - [ ] `bind()` fija las dos visibilidades de los botones.
 > - [ ] Diálogo antes de borrar, Snackbar con UNDO después.

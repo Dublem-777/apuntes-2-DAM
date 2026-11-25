@@ -60,6 +60,10 @@ tags:
 - [[Ejercicios Bloque 14]] ✅ ejercicios 1–9 (*sealed* · *value class* · `fun interface` · `inline` · genéricos · `hacerCon` con receptor)
 - [[Ejercicios Bloque 15]] ✅ ejercicios 1–6 (crear y convertir colecciones · operadores · métodos de listas · `filter`/`sortedBy` · secuencias)
 
+> [!tip] Preparación de examen (Kotlin, 03/12)
+> - 🧪 [[Cuestionarios Kotlin temas 1-11]] ✅ los 11 cuestionarios del aula (529 preguntas) con la respuesta plegada, el porqué y el enlace al apunte.
+> - [[Tests Android]]: el volcado original de esos cuestionarios, sin respuestas.
+
 ---
 
 # Android

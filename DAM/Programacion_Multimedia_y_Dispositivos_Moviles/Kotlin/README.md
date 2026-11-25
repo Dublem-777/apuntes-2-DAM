@@ -3,6 +3,14 @@
 
 [⬅️ Volver a Programacion Multimedia y Dispositivos Moviles](../README.md) · [🏠 Inicio](../../../README.md)
 
+## ✅ Cuestionarios y exámenes
+
+- [Cuestionarios de Kotlin · Temas 1-11](Cuestionarios%20Kotlin%20temas%201-11.md) ✅
+
+## 📎 Otros
+
+- [# Cuestionario de Kotlin 01 - Introducción a Kotlin](Tests%20Android.md)
+
 ## 📁 Bloques
 
 ### 💻 Ejercicios y actividades

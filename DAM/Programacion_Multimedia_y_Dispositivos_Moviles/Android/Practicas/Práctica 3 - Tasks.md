@@ -23,12 +23,14 @@ tags:
 > [!note] Sobre la solución
 > Solución desarrollada para esta nota (no viene de clase), con lo visto hasta el [[23 - Room|tema 23]] y el estilo del proyecto `HelloWorld` de los apuntes: paquete `es.iessaladillo.pedrojoya.<app>`, *layout* `main_activity.xml`, ViewBinding con `by lazy`, `setupViews()` y recursos con prefijo `main_`. Usa **Room 3.0.3** con el driver `sqlite-bundled`, como en los apuntes del tema 23. Compilada (AGP 9.5, KSP 2.3.14, `compileSdk = 37`, `minSdk = 27`) y probada en el emulador *Medium Phone* con API 37: agregar con el botón y con la tecla enviar, cambiar de categoría, completar, borrar con diálogo, deshacer, ocultar la zona de agregar y cerrar y abrir la app sin perder las tareas.
 >
-> El Kotlin lleva la explicación en comentarios y las funciones en orden de uso (primero las que se usan y después las que las llaman; `onCreate()` cierra la actividad). Es el mismo código que el proyecto.
+> El Kotlin lleva la explicación en comentarios y las funciones en orden de uso (primero las que se usan y después las que las llaman; `onCreate()` cierra la actividad). Es el mismo código que el proyecto, salvo un cambio.
+>
+> **Cambio respecto al proyecto (2026-11-24):** por indicación del profesor, `MainViewModel` solo recibe el `Repository` (ya no el `Application`) y su `Factory` es una clase anidada que recibe el repositorio y sobrescribe `create(modelClass)` **sin** `extras: CreationExtras`; la actividad se lo da con `(application as App).repository`. `MainUiEvent.ShowMessage` lleva los ids `R.string.…` y el dato del hueco (`messageArg`), y la actividad hace el `getString`. El proyecto de `Programas_clase/` sigue con la versión anterior.
 
 > [!important] ¿Entra en el examen?
 > Muy probablemente se parezca mucho. El examen del 1.er trimestre del curso pasado, [[Examen 2025-26 - Android StockKeeper RA1-RA2 (1T)]], es **el mismo esqueleto** con otro tema: lista con `RecyclerView`, base de datos con Room, diálogo de confirmación al borrar y `Snackbar` con deshacer. Si dominas esta práctica, el examen solo cambia la entidad y los campos. Lo que más pesa:
 > 1. **Room de punta a punta**: entidad → Dao (`Flow` sin `suspend`, el resto `suspend`) → `AppDatabase` → `App` con `by lazy`.
-> 2. **Repositorio + ViewModel + factoría** con `extras[APPLICATION_KEY]`.
+> 2. **Repositorio + ViewModel + factoría** que recibe el repositorio (la actividad lo saca con `application as App`).
 > 3. **`ListAdapter`** con dos botones por fila y su lambda.
 > 4. **Diálogo → borrar → Snackbar con UNDO** mediante un `Channel` de eventos.
 >
@@ -81,7 +83,7 @@ tags:
 - **Room 3**: `@Entity`, `@PrimaryKey(autoGenerate = true)`, `@ColumnInfo`, `@Dao`, `@Insert(onConflict = …)`, `@Update`, `@Delete`, `@Query`, `@Database` y `Room.databaseBuilder(…).setDriver(BundledSQLiteDriver()).build()`.
 - `Flow<List<Task>>` devuelto por el Dao: la lista se vuelve a emitir sola cada vez que cambia la tabla.
 - Clase `App : Application()` registrada con `android:name=".App"`: un único objeto base de datos y un único repositorio para toda la app.
-- `ViewModel` con `MutableStateFlow<MainState>`, `Channel<MainUiEvent>` y factoría con `extras[APPLICATION_KEY]`.
+- `ViewModel` con `MutableStateFlow<MainState>`, `Channel<MainUiEvent>` y factoría `MainViewModel.Factory(repository)`, sin *extras*.
 - `ListAdapter` + `DiffUtil.ItemCallback` con **dos** lambdas (completar y eliminar).
 - `TextInputLayout` con `app:startIconDrawable` y `setStartIconOnClickListener { … }`.
 - `MaterialButton` con estilo de botón icónico (`Widget.Material3.Button.IconButton…`).
@@ -742,28 +744,28 @@ package es.iessaladillo.pedrojoya.tasks.ui
 
 // Eventos de un solo uso del ViewModel a la actividad (no son estado)
 sealed interface MainUiEvent {
+    // message y actionText son ids de strings.xml (R.string.x es un Int), no el texto:
+    // la actividad hace el getString, así el ViewModel no necesita el Application.
+    // messageArg es el dato que va en el hueco %1$s del mensaje (si lo tiene)
     data class ShowMessage(
-        val message: String,
-        val actionText: String? = null,
+        val message: Int,
+        val messageArg: String? = null,
+        val actionText: Int? = null,
         val action: (() -> Unit)? = null,
     ) : MainUiEvent
 }
 ```
 
-Después el ViewModel. Recibe el repositorio y la `Application`; en `init` **recolecta el `Flow` de Room** y mete cada lista en el estado. Las funciones de acción van en orden de uso, y `onDeleteTask()` borra y **después** manda el evento del Snackbar con la acción de deshacer. La factoría va en el `companion object`:
+Después el ViewModel. Recibe solo el repositorio; en `init` **recolecta el `Flow` de Room** y mete cada lista en el estado. Las funciones de acción van en orden de uso, y `onDeleteTask()` borra y **después** manda el evento del Snackbar con la acción de deshacer. La factoría es una clase anidada que recibe el repositorio:
 
 `ui/MainViewModel.kt`:
 
 ```kotlin
 package es.iessaladillo.pedrojoya.tasks.ui
 
-import android.app.Application
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
-import androidx.lifecycle.ViewModelProvider.AndroidViewModelFactory.Companion.APPLICATION_KEY
 import androidx.lifecycle.viewModelScope
-import androidx.lifecycle.viewmodel.CreationExtras
-import es.iessaladillo.pedrojoya.tasks.App
 import es.iessaladillo.pedrojoya.tasks.R
 import es.iessaladillo.pedrojoya.tasks.data.Repository
 import es.iessaladillo.pedrojoya.tasks.data.Task
@@ -776,7 +778,6 @@ import kotlinx.coroutines.launch
 
 class MainViewModel(
     private val repository: Repository,
-    private val application: Application,
 ) : ViewModel() {
 
     // Estado de la pantalla: privado y mutable dentro, de solo lectura fuera
@@ -847,25 +848,24 @@ class MainViewModel(
             repository.deleteTask(task)
             _events.send(
                 MainUiEvent.ShowMessage(
-                    message = application.getString(R.string.main_task_deleted, task.description),
-                    actionText = application.getString(R.string.main_undo),
+                    message = R.string.main_task_deleted,
+                    messageArg = task.description,
+                    actionText = R.string.main_undo,
                     action = { undoDeleteTask(task) },
                 )
             )
         }
     }
 
-    companion object {
-        // Factoría: saca el App de los extras y le pasa al ViewModel su repositorio
-        val Factory: ViewModelProvider.Factory = object : ViewModelProvider.Factory {
-            @Suppress("UNCHECKED_CAST")
-            override fun <T : ViewModel> create(modelClass: Class<T>, extras: CreationExtras): T {
-                val app = extras[APPLICATION_KEY] as App
-                if (modelClass.isAssignableFrom(MainViewModel::class.java)) {
-                    return MainViewModel(app.repository, app) as T
-                }
-                throw IllegalArgumentException("Must provide MainViewModel class")
+    // Factoría: recibe el repositorio (se lo da la actividad) y se lo pasa al ViewModel.
+    // Clase anidada: se crea con MainViewModel.Factory(...) y create() no necesita los extras
+    class Factory(private val repository: Repository) : ViewModelProvider.Factory {
+        @Suppress("UNCHECKED_CAST")
+        override fun <T : ViewModel> create(modelClass: Class<T>): T {
+            if (modelClass.isAssignableFrom(MainViewModel::class.java)) {
+                return MainViewModel(repository) as T
             }
+            throw IllegalArgumentException("Must provide MainViewModel class")
         }
     }
 }
@@ -874,8 +874,8 @@ class MainViewModel(
 > [!abstract] 🆕 El `Flow` de Room dentro del estado
 > El ViewModel se suscribe **una vez** y desde entonces cualquier cambio en la tabla (agregar, completar, borrar, deshacer) llega solo como una lista nueva. Las funciones de acción (`onAddTask()`, `onCompleteTask()`…) **solo escriben** en la base de datos y no tocan `tasks` del estado. [[22 - Corutinas#11. Flujos asíncronos con Flow|Ver 22 · 11. Flow]]
 
-> [!abstract] 🆕 La factoría con `APPLICATION_KEY`
-> `MainViewModel` tiene parámetros en el constructor, así que Android no sabe crearlo solo: la factoría lo construye. `extras[APPLICATION_KEY]` es el objeto `App`, y de él se saca el repositorio. [[18 - ViewModel#2. Factoría de viewmodels|Ver 18 · 2]]
+> [!abstract] 🆕 La factoría que recibe el repositorio
+> `MainViewModel` tiene parámetros en el constructor, así que Android no sabe crearlo solo: la factoría lo construye. La actividad llega al objeto `App` con su propiedad `application` ([[23 - Room#7.1 Anotación @Database|Ver 23 · 7.1]]) y le pasa `app.repository` a `MainViewModel.Factory(…)`; por eso `create()` no necesita los `extras`. [[18 - ViewModel#2. Factoría de viewmodels|Ver 18 · 2]]
 
 > [!success] ✅ Comprueba
 > Compila. Aún no se ve nada nuevo: la actividad todavía no mira al ViewModel.
@@ -1098,6 +1098,7 @@ import androidx.recyclerview.widget.DividerItemDecoration
 import androidx.recyclerview.widget.LinearLayoutManager
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import com.google.android.material.snackbar.Snackbar
+import es.iessaladillo.pedrojoya.tasks.App
 import es.iessaladillo.pedrojoya.tasks.R
 import es.iessaladillo.pedrojoya.tasks.data.Task
 import es.iessaladillo.pedrojoya.tasks.databinding.MainActivityBinding
@@ -1118,7 +1119,10 @@ La clase empieza con tres propiedades: `binding`, el `viewModel` creado con la f
         MainActivityBinding.inflate(layoutInflater)
     }
 
-    private val viewModel: MainViewModel by viewModels { MainViewModel.Factory }
+    // application as App: el objeto App que Android creó al arrancar; de él sale el repositorio
+    private val viewModel: MainViewModel by viewModels {
+        MainViewModel.Factory((application as App).repository)
+    }
 
     // Completar va directo al ViewModel; eliminar pasa antes por el diálogo
     private val adapter: MainAdapter = MainAdapter(
@@ -1130,9 +1134,15 @@ La clase empieza con tres propiedades: `binding`, el `viewModel` creado con la f
 Debajo, el Snackbar de los eventos y la función que pinta **todo** a partir del estado:
 
 ```kotlin
-    // Snackbar con acción opcional (aquí, UNDO)
+    // Snackbar con acción opcional (aquí, UNDO).
+    // El evento trae ids de strings.xml: aquí se convierten en texto con getString
     private fun showMessage(event: MainUiEvent.ShowMessage) {
-        Snackbar.make(binding.root, event.message, Snackbar.LENGTH_LONG).apply {
+        val message = if (event.messageArg != null) {
+            getString(event.message, event.messageArg)
+        } else {
+            getString(event.message)
+        }
+        Snackbar.make(binding.root, message, Snackbar.LENGTH_LONG).apply {
             if (event.actionText != null && event.action != null) {
                 setAction(event.actionText) { event.action.invoke() }
             }

@@ -27,6 +27,8 @@ tags:
 > Compilada **sin conexión** (`./gradlew --offline assembleDebug`, reutilizando las librerías que ya descargó Tasks) y probada en el emulador *Medium Phone* (API 33) en inglés y en español: guardar con el botón y con la tecla ✓ (Done) del teclado, cambiar la prioridad, descatalogar, filtrar, borrar con el diálogo (cancelar y aceptar), deshacer con el Snackbar y cerrar y abrir la app sin perder datos.
 >
 > El Kotlin lleva la explicación en comentarios y las funciones en orden de uso (primero las que se usan y después las que las llaman; `onCreate()` cierra la actividad). El código de esta nota hace **lo mismo** que el del proyecto, pero lleva **muchos más comentarios** (línea a línea en lo nuevo) y en el tutorial **cada archivo se explica en el mismo orden**: qué es y con qué archivos se relaciona, después una **🧠 analogía** y al final el código. El proyecto de `Programas_clase/` no se ha tocado.
+>
+> **Cambio respecto al proyecto (2026-11-24):** por indicación del profesor, `MainViewModel` ya no recibe el `Application` en el constructor, solo el `Repository`, y su `Factory` es una clase anidada que recibe el repositorio y sobrescribe `create(modelClass)` **sin** `extras: CreationExtras` (la actividad saca el repositorio con `(application as App).repository`). `MainUiEvent.ShowMessage` lleva los ids `R.string.…` (`Int`) en vez del texto, y la actividad se los pasa tal cual a `Snackbar.make()` y `setAction()`, que hacen el `getString`. El proyecto de `Programas_clase/` sigue con la versión anterior.
 
 > [!info] Proyecto
 > **Proyecto:** `StockKeeper`  
@@ -271,7 +273,7 @@ Cada término de la solución, con el sitio de tus apuntes donde se explica. Si 
 | Término | Se usa en | Dónde se explica |
 | --- | --- | --- |
 | `ViewModel` y `by viewModels` | `MainViewModel` | [[18 - ViewModel#1. La clase ViewModel\|ViewModel → 1]] |
-| Factoría con `APPLICATION_KEY` y `Application` en el ViewModel | `MainViewModel.Factory` | [[18 - ViewModel#2. Factoría de viewmodels\|ViewModel → 2]] |
+| Factoría (`ViewModelProvider.Factory`) | `MainViewModel.Factory` | [[18 - ViewModel#2. Factoría de viewmodels\|ViewModel → 2]] |
 | `MutableStateFlow`, `StateFlow`, `update { it.copy() }` | Estado | [[18 - ViewModel#4. Uso de StateFlow para contener el estado de la actividad en el ViewModel\|ViewModel → 4]] |
 | `lifecycleScope` + `repeatOnLifecycle` | `observeViewModel()` | [[18 - ViewModel#5. Recolección del estado desde la actividad\|ViewModel → 5]] · [[22 - Corutinas#21. Recolección de flujos desde actividad (o fragmento)\|Corrutinas → 21]] |
 | `Channel`, `receiveAsFlow()`, `sealed interface MainUiEvent` | Diálogo y Snackbar | [[18 - ViewModel#6. Envío de mensajes desde el ViewModel a la UI\|ViewModel → 6]] |
@@ -301,7 +303,7 @@ Cada término de la solución, con el sitio de tus apuntes donde se explica. Si 
 | `sealed interface` | `MainUiEvent` | [[07 - POO II#Sealed interfaces\|Kotlin 7 → Sealed interfaces]] |
 | Propiedad calculada (`get() =`) | `MainState.products` | [[06 - POO I#7. Propiedades calculadas\|Kotlin 6 → 7]] |
 | `inner class` | `ViewHolder` | [[06 - POO I#14. Clases internas\|Kotlin 6 → 14]] |
-| `companion object` | `Factory` | [[06 - POO I#17. Objetos compañeros\|Kotlin 6 → 17]] |
+| Clase anidada | `MainViewModel.Factory` | [[06 - POO I#13. Clases anidadas\|Kotlin 6 → 13]] |
 | Propiedades de extensión | `colorResId`, `labelResId` | [[08 - POO III#6. Extension properties\|Kotlin 8 → 6]] |
 | `when` con sujeto | `colorResId`, `onMenuItemClick()` | [[04 - Estructuras básicas#3. `when` con sujeto\|Kotlin 4 → 3]] |
 | `filter { }` | Filtro (req. 14) | [[11 - Colecciones#7. Procesamiento funcional de listas\|Kotlin 11 → 7]] |
@@ -416,7 +418,7 @@ flowchart TD
     REPO -->|implementa| IREPO[Repository.kt]
     DAO --> P[Product.kt]
     ACT -->|by viewModels + Factory| VM[MainViewModel.kt]
-    VM -->|la Factory saca el repositorio de| APP
+    ACT -->|saca el repositorio de| APP
     VM --> IREPO
     VM --> ST[MainState.kt]
     VM --> EV[MainUiEvent.kt]
@@ -809,7 +811,7 @@ Se escriben **antes que los *layouts*** porque los *layouts* los usan: si escrib
 **Qué es:** todos los textos que se ven en la app. La carpeta `values/` (sin sufijo) es el idioma **por defecto**: el que se usa si el móvil está en un idioma que no tienes traducido.
 **Se relaciona con:**
 - ➡️ Los *layouts* (`android:text="@string/…"`, `android:hint`), el menú (`android:title`) y el manifiesto (`android:label="@string/app_name"`).
-- ➡️ En Kotlin: `MainActivity` (diálogo y contador), `MainAdapter` (texto de la fila), `MainViewModel` (Snackbar, con `application.getString()`) y `ProductPriorityUi.kt` (Baja/Media/Alta).
+- ➡️ En Kotlin: `MainActivity` (diálogo y contador), `MainAdapter` (texto de la fila), `MainViewModel` (Snackbar: manda los ids `R.string.…` y la actividad los convierte en texto) y `ProductPriorityUi.kt` (Baja/Media/Alta).
 - ↔️ `values-es/strings.xml` tiene **las mismas claves** (`name`) con el texto en español.
 
 > [!abstract] 🆕 Cadenas con huecos y plurales
@@ -866,7 +868,7 @@ Se escriben **antes que los *layouts*** porque los *layouts* los usan: si escrib
 > Android busca cada texto en la carpeta que coincide con el idioma del móvil (`values-es/` para español) y, si no la hay, usa `values/`. Por eso `values/` debe tener **todas** las claves: si falta una en `values-es/` sale en inglés, pero si falta en `values/` la app se cierra en un móvil en francés.
 >
 > - El nombre de la app solo está en `values/`: como no hay versión en español, se usa ese en los dos idiomas.
-> - La regla de oro es que **ningún texto visible se escribe en el código**: ni en el *layout* (`android:text="@string/…"`) ni en Kotlin (`getString(R.string.…)`). El Snackbar se genera en el ViewModel, así que usa `application.getString(…)`.
+> - La regla de oro es que **ningún texto visible se escribe en el código**: ni en el *layout* (`android:text="@string/…"`) ni en Kotlin (`getString(R.string.…)`). El Snackbar lo pide el ViewModel, pero solo manda los ids (`R.string.main_product_deleted`): el texto lo saca la actividad, que ya es un contexto. Así el ViewModel no necesita el `Application`.
 > - Para probar el español sin cambiar el idioma del móvil entero: *Ajustes → Sistema → Idiomas → Idiomas de las aplicaciones → StockKeeper*.
 >
 > Ver [[17 - Cambio de configuración#3. Recursos específicos para configuraciones|Cambio de configuración → 3. Recursos específicos para configuraciones]] (los sufijos como `-es` se llaman *calificadores*) y [[03.1 - Ejercicios 3 Recursos]].
@@ -1528,7 +1530,7 @@ class DefaultRepository(private val productDao: ProductDao) : Repository {
 **Se relaciona con:**
 - ⬅️ construye `AppDatabase` y `DefaultRepository` (con el `productDao` de la base de datos).
 - ➡️ el manifiesto la registra con `android:name=".App"`.
-- ➡️ la `Factory` de `MainViewModel` la recoge (`extras[APPLICATION_KEY] as App`) y le pasa al ViewModel `app.repository`.
+- ➡️ `MainActivity` la recoge (`application as App`) y le pasa `app.repository` a la `Factory` de `MainViewModel`.
 
 ```kotlin
 package es.iessaladillo.pedrojoya.stockkeeper
@@ -1569,8 +1571,8 @@ class App : Application() {
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <!-- android:name=".App": el sistema crea un objeto App al iniciar la aplicación.
-         Si falta, Android crea un Application normal (sin repository) y la factoría
-         del ViewModel revienta al hacer "as App" -->
+         Si falta, Android crea un Application normal (sin repository) y la actividad
+         revienta al hacer "application as App" -->
     <application
         android:name=".App"
         android:allowBackup="true"
@@ -1727,10 +1729,12 @@ sealed interface MainUiEvent {
 
     // Mensaje para el Snackbar. actionText y action son opcionales (? y null por defecto):
     // un Snackbar puede no tener botón. action es una FUNCIÓN guardada en una variable
-    // (() -> Unit = "algo que se puede ejecutar y no devuelve nada"): aquí, deshacer
+    // (() -> Unit = "algo que se puede ejecutar y no devuelve nada"): aquí, deshacer.
+    // message y actionText son ids de strings.xml (R.string.x es un Int), no el texto:
+    // la actividad los convierte en texto, así el ViewModel no necesita un contexto
     data class ShowMessage(
-        val message: String,
-        val actionText: String? = null,
+        val message: Int,
+        val actionText: Int? = null,
         val action: (() -> Unit)? = null,
     ) : MainUiEvent
 }
@@ -1741,8 +1745,8 @@ sealed interface MainUiEvent {
 **Qué es:** la clase con **toda la lógica** de la pantalla (req. 16). Guarda el estado, recibe cada acción del usuario con una función `onX()`, decide qué hacer y llama al repositorio. Ver [[18 - ViewModel#2. Factoría de viewmodels|factoría]] · [[18 - ViewModel#6. Envío de mensajes desde el ViewModel a la UI|eventos]] · [[22 - Corutinas#5. Coroutine scope|`viewModelScope`]].
 
 **Se relaciona con:**
-- ⬅️ usa `Repository` (los datos), `MainState` (el estado), `MainUiEvent` (los avisos), `Product`, `strings.xml` (texto del Snackbar) y `App` (en la `Factory`, para sacar el repositorio).
-- ➡️ `MainActivity` lo obtiene con `by viewModels { MainViewModel.Factory }`, recolecta `state` y `events`, y llama a sus funciones desde los *listeners*:
+- ⬅️ usa `Repository` (los datos), `MainState` (el estado), `MainUiEvent` (los avisos), `Product`, `strings.xml` (texto del Snackbar).
+- ➡️ `MainActivity` lo obtiene con `by viewModels { MainViewModel.Factory((application as App).repository) }`, recolecta `state` y `events`, y llama a sus funciones desde los *listeners*:
 
 | Función | Quién la llama en `MainActivity` | Qué cambia |
 | --- | --- | --- |
@@ -1757,18 +1761,14 @@ sealed interface MainUiEvent {
 Fíjate en que **ninguna función añade ni quita productos de `allProducts` a mano**: el ViewModel cambia la base de datos, Room emite la lista nueva por el `Flow` y el `collect` del `init` la mete en el estado.
 
 > [!example] 🧠 Analogía
-> Es **el jefe de tienda**: tiene la pizarra (`_state`), el buzón (`_events`) y el teléfono del encargado (`repository`). La `Factory` es **la agencia de contratación**: Android no sabe contratar a un jefe que necesita un encargado, así que la agencia lo busca en el edificio (`App`) y se lo presenta.
+> Es **el jefe de tienda**: tiene la pizarra (`_state`), el buzón (`_events`) y el teléfono del encargado (`repository`). La `Factory` es **la agencia de contratación**: Android no sabe contratar a un jefe que necesita un encargado, así que el dependiente (la actividad) busca al encargado en el edificio (`App`) y se lo da a la agencia, que monta al jefe con él.
 
 ```kotlin
 package es.iessaladillo.pedrojoya.stockkeeper.ui
 
-import android.app.Application
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
-import androidx.lifecycle.ViewModelProvider.AndroidViewModelFactory.Companion.APPLICATION_KEY
 import androidx.lifecycle.viewModelScope
-import androidx.lifecycle.viewmodel.CreationExtras
-import es.iessaladillo.pedrojoya.stockkeeper.App
 import es.iessaladillo.pedrojoya.stockkeeper.R
 import es.iessaladillo.pedrojoya.stockkeeper.data.Product
 import es.iessaladillo.pedrojoya.stockkeeper.data.Repository
@@ -1782,11 +1782,11 @@ import java.time.LocalDateTime
 import java.time.format.DateTimeFormatter
 
 // Req. 16: toda la lógica de UI está aquí; la actividad solo avisa de los clics y dibuja.
-// Recibe el repositorio por el constructor (se lo pasa la factoría de abajo) y la
-// Application para poder leer textos de strings.xml (getString) sin tener una actividad
+// Recibe solo el repositorio por el constructor (se lo pasa la factoría de abajo).
+// No necesita el Application: los textos del Snackbar los manda como ids (R.string.x)
+// y la actividad hace el getString
 class MainViewModel(
     private val repository: Repository,
-    private val application: Application,
 ) : ViewModel() {
 
     // Estado de la pantalla: privado y mutable dentro, de solo lectura fuera.
@@ -1903,12 +1903,12 @@ class MainViewModel(
         viewModelScope.launch {
             // 1.º se borra de la base de datos (el Flow emitirá la lista sin él)
             repository.deleteProduct(product)
-            // 2.º se manda la nota del Snackbar. Los textos salen de strings.xml
-            // con application.getString para que estén en el idioma del móvil (req. 15)
+            // 2.º se manda la nota del Snackbar. Van los ids de strings.xml, no el texto:
+            // la actividad los traduce al idioma del móvil al mostrarlo (req. 15)
             _events.send(
                 MainUiEvent.ShowMessage(
-                    message = application.getString(R.string.main_product_deleted),
-                    actionText = application.getString(R.string.main_undo),
+                    message = R.string.main_product_deleted,
+                    actionText = R.string.main_undo,
                     // Lambda: NO se ejecuta ahora; se guarda y se ejecuta
                     // solo si el usuario pulsa DESHACER
                     action = { undoDeleteProduct(product) },
@@ -1917,27 +1917,23 @@ class MainViewModel(
         }
     }
 
-    // companion object: lo que pertenece a la CLASE, no a cada objeto.
-    // Así se escribe MainViewModel.Factory sin tener todavía ningún MainViewModel
-    companion object {
-        // Factoría: saca el App de los extras y le pasa al ViewModel su repositorio.
-        // ¿Por qué hace falta? Android crea los ViewModel él solo, y por defecto solo sabe
-        // usar constructores SIN parámetros. Nuestro ViewModel necesita repositorio y
-        // Application, así que le damos a Android "las instrucciones de montaje"
-        val Factory: ViewModelProvider.Factory = object : ViewModelProvider.Factory {
-            @Suppress("UNCHECKED_CAST")
-            override fun <T : ViewModel> create(modelClass: Class<T>, extras: CreationExtras): T {
-                // extras es una "mochila" que Android le pasa a la factoría;
-                // con APPLICATION_KEY sacamos el objeto App (el edificio) que creó al arrancar
-                val app = extras[APPLICATION_KEY] as App
-                // Comprueba que nos piden un MainViewModel (y no otro ViewModel)
-                if (modelClass.isAssignableFrom(MainViewModel::class.java)) {
-                    // as T: el compilador no puede saber que T es MainViewModel,
-                    // por eso el @Suppress de arriba quita el aviso
-                    return MainViewModel(app.repository, app) as T
-                }
-                throw IllegalArgumentException("Must provide MainViewModel class")
+    // Factoría: recibe el repositorio por su constructor y se lo pasa al ViewModel.
+    // ¿Por qué hace falta? Android crea los ViewModel él solo, y por defecto solo sabe
+    // usar constructores SIN parámetros. Nuestro ViewModel necesita el repositorio,
+    // así que le damos a Android "las instrucciones de montaje".
+    // Es una clase anidada (sin inner): se escribe MainViewModel.Factory(...) sin tener
+    // todavía ningún MainViewModel. El repositorio se lo da la actividad, que llega al App
+    // con su propiedad application: por eso create() no necesita los extras
+    class Factory(private val repository: Repository) : ViewModelProvider.Factory {
+        @Suppress("UNCHECKED_CAST")
+        override fun <T : ViewModel> create(modelClass: Class<T>): T {
+            // Comprueba que nos piden un MainViewModel (y no otro ViewModel)
+            if (modelClass.isAssignableFrom(MainViewModel::class.java)) {
+                // as T: el compilador no puede saber que T es MainViewModel,
+                // por eso el @Suppress de arriba quita el aviso
+                return MainViewModel(repository) as T
             }
+            throw IllegalArgumentException("Must provide MainViewModel class")
         }
     }
 }
@@ -2145,6 +2141,7 @@ import androidx.recyclerview.widget.DividerItemDecoration
 import androidx.recyclerview.widget.LinearLayoutManager
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import com.google.android.material.snackbar.Snackbar
+import es.iessaladillo.pedrojoya.stockkeeper.App
 import es.iessaladillo.pedrojoya.stockkeeper.R
 import es.iessaladillo.pedrojoya.stockkeeper.data.Product
 import es.iessaladillo.pedrojoya.stockkeeper.databinding.MainActivityBinding
@@ -2160,8 +2157,11 @@ class MainActivity : AppCompatActivity() {
     }
 
     // by viewModels: "dame el ViewModel de esta pantalla". La primera vez lo crea con la Factory;
-    // si la actividad se recrea (al girar), devuelve EL MISMO, con su estado intacto
-    private val viewModel: MainViewModel by viewModels { MainViewModel.Factory }
+    // si la actividad se recrea (al girar), devuelve EL MISMO, con su estado intacto.
+    // application as App: el objeto App que Android creó al arrancar; de él sale el repositorio
+    private val viewModel: MainViewModel by viewModels {
+        MainViewModel.Factory((application as App).repository)
+    }
 
     // El icono de borrar va siempre al ViewModel: él decide si descatalogar o preguntar.
     // Aquí "conectamos el timbre": cuando el adaptador avise, llamamos al ViewModel
@@ -2184,7 +2184,8 @@ class MainActivity : AppCompatActivity() {
     }
 
     // Req. 12: Snackbar con acción opcional (aquí, DESHACER).
-    // binding.root: la vista en la que se "apoya" el Snackbar (aparece abajo de ella)
+    // binding.root: la vista en la que se "apoya" el Snackbar (aparece abajo de ella).
+    // make y setAction aceptan directamente el id R.string.x: hacen ellos el getString
     private fun showMessage(event: MainUiEvent.ShowMessage) {
         Snackbar.make(binding.root, event.message, Snackbar.LENGTH_LONG).apply {
             // Solo se pone el botón si el evento trae texto Y función
@@ -2352,7 +2353,7 @@ La explicación de cada línea está **en los comentarios del código**. Aquí s
 **1. Al abrir la app**
 1. Android lee `AndroidManifest.xml`, crea el objeto `App` y abre `MainActivity`.
 2. `MainActivity.onCreate()` infla `main_activity.xml` (por el `binding`), pone los *listeners* (`setupViews()`) y empieza a escuchar (`observeViewModel()`).
-3. El primer uso de `viewModel` llama a `MainViewModel.Factory`, que saca `App` de los *extras* y crea el ViewModel con `app.repository`. Al pedir el repositorio por primera vez, el `by lazy` de `App` construye la `AppDatabase` y el `DefaultRepository`.
+3. El primer uso de `viewModel` saca el repositorio de `App` (`application as App`), se lo pasa a `MainViewModel.Factory` y la factoría crea el ViewModel con él. Al pedir el repositorio por primera vez, el `by lazy` de `App` construye la `AppDatabase` y el `DefaultRepository`.
 4. El `init` del ViewModel recolecta `repository.queryAllProducts()` → `ProductDao` → tabla `products`. Room emite la lista y el ViewModel la guarda en `MainState.allProducts`.
 5. `MainActivity` recibe el estado nuevo y `render()` pinta: lista, contador, *emptyview*, tarjeta de prioridad y botón.
 
@@ -2386,7 +2387,7 @@ Lo que **no** te salva el autocompletado, por orden de importancia:
 1. **El orden de las capas**: entidad → Dao → `AppDatabase` → `Repository`/`DefaultRepository` → `App` → manifiesto → `MainState`/`MainUiEvent` → `MainViewModel` + `Factory` → `DiffCallback` → `MainAdapter` → `MainActivity`.
 2. **Las anotaciones de Room** y la regla del Dao: `Flow` sin `suspend`, lo demás con `suspend`. `@Insert(onConflict = OnConflictStrategy.REPLACE)` para poder deshacer.
 3. **`App`**: `Room.databaseBuilder(applicationContext, AppDatabase::class.java, "x.db").build()` dentro de un `by lazy`, y `android:name=".App"`.
-4. **La factoría**: `extras[APPLICATION_KEY] as App` y `MainViewModel(app.repository, app)`.
+4. **La factoría**: `class Factory(private val repository: Repository)` con `create(modelClass)` (sin *extras*), y en la actividad `by viewModels { MainViewModel.Factory((application as App).repository) }`.
 5. **El ViewModel**: `MutableStateFlow` + `StateFlow`, `Channel(Channel.BUFFERED)` + `receiveAsFlow()`, `init { viewModelScope.launch { …collect { _state.update { it.copy(…) } } } }`.
 6. **La actividad**: `lifecycleScope.launch { repeatOnLifecycle(Lifecycle.State.STARTED) { launch { state.collect } ; launch { events.collect } } }`.
 7. **El adaptador**: `ListAdapter<Product, MainAdapter.ViewHolder>(ProductDiffCallback)`, `inner class ViewHolder`, el `bindingAdapterPosition` con `NO_POSITION` y `submitList()`.

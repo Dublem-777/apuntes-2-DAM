@@ -8,7 +8,7 @@
 | Carpeta | Notas |
 | --- | --- |
 | [Android](Android/README.md) | 36 |
-| [Kotlin](Kotlin/README.md) | 37 |
+| [Kotlin](Kotlin/README.md) | 39 |
 
 ---
 
@@ -70,6 +70,11 @@
 - [Ejercicios Bloque 13](Kotlin/Bloques/Ejercicios%20Bloque%2013.md) ✅ ejercicios 1–3 (sobrecarga de `+` · `by lazy` · singleton perezoso)
 - [Ejercicios Bloque 14](Kotlin/Bloques/Ejercicios%20Bloque%2014.md) ✅ ejercicios 1–9 (*sealed* · *value class* · `fun interface` · `inline` · genéricos · `hacerCon` con receptor)
 - [Ejercicios Bloque 15](Kotlin/Bloques/Ejercicios%20Bloque%2015.md) ✅ ejercicios 1–6 (crear y convertir colecciones · operadores · métodos de listas · `filter`/`sortedBy` · secuencias)
+
+> [!TIP]
+> **Preparación de examen (Kotlin, 03/12)**
+> - 🧪 [Cuestionarios Kotlin temas 1-11](Kotlin/Cuestionarios%20Kotlin%20temas%201-11.md) ✅ los 11 cuestionarios del aula (529 preguntas) con la respuesta plegada, el porqué y el enlace al apunte.
+> - [Tests Android](Kotlin/Tests%20Android.md): el volcado original de esos cuestionarios, sin respuestas.
 
 ---
 
