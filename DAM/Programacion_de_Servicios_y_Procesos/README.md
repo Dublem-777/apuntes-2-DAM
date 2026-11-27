@@ -7,7 +7,7 @@
 
 | Carpeta | Notas |
 | --- | --- |
-| [Preparación examen temas 3 a 5](Preparaci%C3%B3n%20examen%20temas%203%20a%205/README.md) | 1 |
+| [Preparación_examen_temas_3_a_5](Preparaci%C3%B3n_examen_temas_3_a_5/README.md) | 5 |
 | [Tema 1](Tema%201/README.md) | 4 |
 | [Tema 2](Tema%202/README.md) | 5 |
 | [Tema 3](Tema%203/README.md) | 2 |
@@ -25,7 +25,11 @@
 
 > [!TIP]
 > **Preparación de examen RA2 (Temas 3, 4 y 5)**
-> - 💻 [3.1 Examen RA2 resuelto paso a paso (T3-T5)](Preparaci%C3%B3n%20examen%20temas%203%20a%205/3%20-%20Practico/3.1%20Examen%20RA2%20resuelto%20paso%20a%20paso%20%28T3-T5%29.md) — el examen RA2 del año pasado (alumnos y profesor, parking «Baldomero») resuelto desde cero: `CountDownLatch`, `CyclicBarrier`, `Semaphore` + `ReentrantLock`. Proyecto en `ExamenRA2/`.
+> - 🐣 [Explicación desde cero](Preparaci%C3%B3n_examen_temas_3_a_5/1%20-%20Teoria/1.1%20Explicacion%20desde%20cero%20%28T3-T5%29.md) — empieza aquí: solo lo que sale en los tests (hilos, cerrojos, semáforos, barreras, variables atómicas y ejecutores) con analogías, avisos de test, qué sincronizador toca según el enunciado, plantilla del práctico y chuleta.
+> - 🧭 [Guía práctica desde cero](Preparaci%C3%B3n_examen_temas_3_a_5/3%20-%20Practico/3.0%20Guia%20practica%20desde%20cero%20%28T3-T8%29.md) — para el práctico: cómo reconocer la herramienta en una historia (el profe no la dirá) y un ejemplo ejecutado de cada una, todos en la cocina del friegaplatos: hilos, `interrupt`/`join`, `synchronized`, `volatile`, `wait`/`notifyAll`, `Lock` + `Condition`, `Semaphore`, las cuatro barreras, atómicas (T6) y ejecutores (T8). Proyecto en `GuiaPractica/`.
+> - 🏋️ [3.2 Ejercicios con TODO (T3-T8)](Preparaci%C3%B3n_examen_temas_3_a_5/3%20-%20Practico/3.2%20Ejercicios%20con%20TODO%20%28T3-T8%29.md) — 15 historias para adivinar la herramienta y 6 ejercicios con `// TODO` (dos simulacros de dos ejercicios + dos extra), con solución plegada y salida real. Proyecto en `EjerciciosTODO/`.
+> - 💻 [3.1 Examen RA2 resuelto paso a paso (T3-T5)](Preparaci%C3%B3n_examen_temas_3_a_5/3%20-%20Practico/3.1%20Examen%20RA2%20resuelto%20paso%20a%20paso%20%28T3-T5%29.md) — el examen RA2 del año pasado (alumnos y profesor, parking «Baldomero») resuelto desde cero: `CountDownLatch`, `CyclicBarrier`, `Semaphore` + `ReentrantLock`. Proyecto en `ExamenRA2/`.
+> - ✅ [Cuestionarios Moodle (T3–T8)](Preparaci%C3%B3n_examen_temas_3_a_5/1%20-%20Teoria/PSP%20-%20Cuestionarios%20Temas%203-8.md) — las 824 preguntas de los cuestionarios 3-1 … 8-19, una sección por apartado, con la respuesta plegada, el porqué y el enlace al apunte.
 
 > [!TIP]
 > **Preparación de examen (Temas 1 y 2)**

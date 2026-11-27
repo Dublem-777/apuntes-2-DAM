@@ -9,7 +9,11 @@ tags:
 # Programación de Servicios y Procesos — Índice
 
 > [!tip] Preparación de examen RA2 (Temas 3, 4 y 5)
+> - 🐣 [[1.1 Explicacion desde cero (T3-T5)|Explicación desde cero]] — empieza aquí: solo lo que sale en los tests (hilos, cerrojos, semáforos, barreras, variables atómicas y ejecutores) con analogías, avisos de test, qué sincronizador toca según el enunciado, plantilla del práctico y chuleta.
+> - 🧭 [[3.0 Guia practica desde cero (T3-T8)|Guía práctica desde cero]] — para el práctico: cómo reconocer la herramienta en una historia (el profe no la dirá) y un ejemplo ejecutado de cada una, todos en la cocina del friegaplatos: hilos, `interrupt`/`join`, `synchronized`, `volatile`, `wait`/`notifyAll`, `Lock` + `Condition`, `Semaphore`, las cuatro barreras, atómicas (T6) y ejecutores (T8). Proyecto en `GuiaPractica/`.
+> - 🏋️ [[3.2 Ejercicios con TODO (T3-T8)]] — 15 historias para adivinar la herramienta y 6 ejercicios con `// TODO` (dos simulacros de dos ejercicios + dos extra), con solución plegada y salida real. Proyecto en `EjerciciosTODO/`.
 > - 💻 [[3.1 Examen RA2 resuelto paso a paso (T3-T5)]] — el examen RA2 del año pasado (alumnos y profesor, parking «Baldomero») resuelto desde cero: `CountDownLatch`, `CyclicBarrier`, `Semaphore` + `ReentrantLock`. Proyecto en `ExamenRA2/`.
+> - ✅ [[PSP - Cuestionarios Temas 3-8|Cuestionarios Moodle (T3–T8)]] — las 824 preguntas de los cuestionarios 3-1 … 8-19, una sección por apartado, con la respuesta plegada, el porqué y el enlace al apunte.
 
 > [!tip] Preparación de examen (Temas 1 y 2)
 > - 🐣 [[1.1 Explicacion desde cero (T1-T2)|Explicación desde cero]] — empieza aquí: Tema 1 y Tema 2 con analogías y palabras de los huecos (test del jueves), Tema 2 paso a paso y recetario para completar funciones.

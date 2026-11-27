@@ -1,0 +1,79 @@
+<!-- generado por scripts/generar_readmes.py: no editar a mano -->
+# Programación de Servicios y Procesos · Preparación_examen_temas_3_a_5
+
+[⬅️ Volver a Programación de Servicios y Procesos](../README.md) · [🏠 Inicio](../../../README.md)
+
+## 📁 1 - Teoria
+
+### 📖 Teoría y apuntes
+
+- [1.1 · Explicación desde cero (Temas 3, 4, 5, 6 y 8)](1%20-%20Teoria/1.1%20Explicacion%20desde%20cero%20%28T3-T5%29.md) ✅
+
+### ✅ Cuestionarios y exámenes
+
+- [Cuestionarios Moodle · Temas 3–8](1%20-%20Teoria/PSP%20-%20Cuestionarios%20Temas%203-8.md) ✅
+
+## 📁 3 - Practico
+
+### 📖 Teoría y apuntes
+
+- [3.0 · Guía práctica desde cero (Temas 3 a 8)](3%20-%20Practico/3.0%20Guia%20practica%20desde%20cero%20%28T3-T8%29.md) ✅
+
+### 💻 Ejercicios y actividades
+
+- [3.1 · Examen RA2 (Hilos) resuelto paso a paso](3%20-%20Practico/3.1%20Examen%20RA2%20resuelto%20paso%20a%20paso%20%28T3-T5%29.md) ✅
+- [3.2 · Ejercicios con TODO (Temas 3 a 8)](3%20-%20Practico/3.2%20Ejercicios%20con%20TODO%20%28T3-T8%29.md) ✅
+
+## 📁 3 - Practico/EjerciciosTODO
+
+## 🧩 Proyecto de código: [A1_Lavavajillas](3%20-%20Practico/EjerciciosTODO/A1_Lavavajillas)
+
+## 🧩 Proyecto de código: [A2_Cafeteria](3%20-%20Practico/EjerciciosTODO/A2_Cafeteria)
+
+## 🧩 Proyecto de código: [B1_Hamburgueseria](3%20-%20Practico/EjerciciosTODO/B1_Hamburgueseria)
+
+## 🧩 Proyecto de código: [B2_Senderistas](3%20-%20Practico/EjerciciosTODO/B2_Senderistas)
+
+## 🧩 Proyecto de código: [X1_BarEjecutor](3%20-%20Practico/EjerciciosTODO/X1_BarEjecutor)
+
+## 🧩 Proyecto de código: [X2_Cartas](3%20-%20Practico/EjerciciosTODO/X2_Cartas)
+
+## 📁 3 - Practico/ExamenRA2
+
+## 🧩 Proyecto de código: [Ejercicio1](3%20-%20Practico/ExamenRA2/Ejercicio1)
+
+## 🧩 Proyecto de código: [Ejercicio2](3%20-%20Practico/ExamenRA2/Ejercicio2)
+
+## 📁 3 - Practico/GuiaPractica
+
+## 🧩 Proyecto de código: [01_Esqueleto](3%20-%20Practico/GuiaPractica/01_Esqueleto)
+
+## 🧩 Proyecto de código: [02_Interrupcion](3%20-%20Practico/GuiaPractica/02_Interrupcion)
+
+## 🧩 Proyecto de código: [03_Synchronized](3%20-%20Practico/GuiaPractica/03_Synchronized)
+
+## 🧩 Proyecto de código: [04_Volatile](3%20-%20Practico/GuiaPractica/04_Volatile)
+
+## 🧩 Proyecto de código: [05_WaitNotify](3%20-%20Practico/GuiaPractica/05_WaitNotify)
+
+## 🧩 Proyecto de código: [06_LockCondition](3%20-%20Practico/GuiaPractica/06_LockCondition)
+
+## 🧩 Proyecto de código: [07_Semaphore](3%20-%20Practico/GuiaPractica/07_Semaphore)
+
+## 🧩 Proyecto de código: [08_CountDownLatch](3%20-%20Practico/GuiaPractica/08_CountDownLatch)
+
+## 🧩 Proyecto de código: [09_CyclicBarrier](3%20-%20Practico/GuiaPractica/09_CyclicBarrier)
+
+## 🧩 Proyecto de código: [10_Phaser](3%20-%20Practico/GuiaPractica/10_Phaser)
+
+## 🧩 Proyecto de código: [11_Exchanger](3%20-%20Practico/GuiaPractica/11_Exchanger)
+
+## 🧩 Proyecto de código: [12_Atomic](3%20-%20Practico/GuiaPractica/12_Atomic)
+
+## 🧩 Proyecto de código: [13_Executor](3%20-%20Practico/GuiaPractica/13_Executor)
+
+## 🧩 Proyecto de código: [14_CallableInvokeAll](3%20-%20Practico/GuiaPractica/14_CallableInvokeAll)
+
+## 🧩 Proyecto de código: [15_InvokeAny](3%20-%20Practico/GuiaPractica/15_InvokeAny)
+
+## 🧩 Proyecto de código: [16_CompletionService](3%20-%20Practico/GuiaPractica/16_CompletionService)
