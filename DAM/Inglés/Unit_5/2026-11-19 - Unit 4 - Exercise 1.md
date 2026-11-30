@@ -40,7 +40,7 @@ Daniel Madrid Mérida - 2ºDAM
 1. b
 2. b
 3. a
-4. b
+4. a
 5. b
 
 ## 5. Replace the words
@@ -48,3 +48,18 @@ Daniel Madrid Mérida - 2ºDAM
 2. store
 3. developers
 4. multi-task
+
+1e, 2c, 3f, 4b, 5a, 6d
+
+5 pre, crash, bios, bit, prerequisite
+
+6, patch screen distor, desktop segm, kernel, infra, deskpenvi
+
+
+# 2
+1. usb - in the hard drive
+2. online installer - 20 gb
+3. hard drive - x64 computer
+4. cloud storage - pressing f10
+5. reboot
+
