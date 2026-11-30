@@ -23,6 +23,9 @@
 
 - [3.1 · Examen RA2 (Hilos) resuelto paso a paso](3%20-%20Practico/3.1%20Examen%20RA2%20resuelto%20paso%20a%20paso%20%28T3-T5%29.md) ✅
 - [3.2 · Ejercicios con TODO (Temas 3 a 8)](3%20-%20Practico/3.2%20Ejercicios%20con%20TODO%20%28T3-T8%29.md) ✅
+- [3.3 · Ejercicio completo: una noche en el restaurante (Temas 3 a 8)](3%20-%20Practico/3.3%20Ejercicio%20completo%20resuelto%20%28T3-T8%29.md) ✅
+
+## 🧩 Proyecto de código: [EjercicioCompleto](3%20-%20Practico/EjercicioCompleto)
 
 ## 📁 3 - Practico/EjerciciosTODO
 
