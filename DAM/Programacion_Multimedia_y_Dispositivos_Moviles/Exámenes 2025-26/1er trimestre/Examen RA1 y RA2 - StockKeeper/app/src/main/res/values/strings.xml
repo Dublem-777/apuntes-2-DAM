@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">StockKeeper</string>
+    <string name="stockkeeper">StockKeeper</string>
+    <string name="nombre_del_producto">Nombre del producto</string>
+    <string name="prioridad">PRIORIDAD</string>
+    <string name="guardar">Guardar</string>
+    <string name="media">Media</string>
+    <string name="inventario_reciente">INVENTARIO RECIENTE</string>
+    <string name="nombre">Nombre</string>
+    <string name="fecha">Fecha</string>
+    <string name="prioridad_y_fecha">Prioridad y fecha</string>
+    <string name="items">items</string>
+    <string name="no_hay_productos_registrados">No hay productos registrados.</string>
+    <string name="tu_almac_n_est_vac_o">Tu almacén está vacío</string>
+    <string name="filtro">Filtro</string>
+</resources>

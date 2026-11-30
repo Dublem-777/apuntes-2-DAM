@@ -1,0 +1,46 @@
+Public class MainAnalyzer {
+	String cadena = ["Hola", "Adios", "Buenas noches"]
+	
+	String rutaEjecutable = System.getProperty("Java.home");
+	Stirng classpath = System.getProperty("java.class.path");
+	String class = CharacterCounter.class.getName();
+
+	Stirng directorioTrabajo = System.
+	
+
+	ProcessBuilder pbV = new ProcessBuilder ("Java", "-cp", classpath, class, "vowels");
+
+	pbV.redirectError(ProcessBuilder.Redirect.INHERIT);
+
+	
+	ProcessBuilder pbC = new ProcessBuilder ()
+
+
+	Process process = pbv.Start();
+	Procees rocessC = pbC.Start();
+	
+	
+	try(BufferReader reader = new BufferReader(New OutputStreamWriter(process.getOutputStream())))){
+	String line
+
+		while((line = reader.readLine()) != null) {
+						
+		}
+
+	} catch(IOException e) { 
+		System.err.println(e.getMessage())
+	}
+
+	try(BufferReader reader = new BufferReader(New OutputStreamWriter(processC.getOutputStream())))){
+		String line
+
+			while((line = reader.readLine()) != null) {
+						
+			}
+
+		} catch(IOException e) { 
+			System.err.println(e.getMessage())
+		}
+
+}
+

@@ -1,0 +1,50 @@
+Public Class CharacterCounter {
+
+	Public static void main(String [] args){
+		
+		if(args.lengt != 1 || !args[0].contains.tolowercase("vowels) || 1args[0].contains.tolowercase("consonants")){
+			System.err.println(Error: Invalid mode)
+			System.exit(1)
+		}
+
+		String mode = args[0].tolowercase()
+			
+		String debugMode = System.getEnv("DEBUG_MODE");
+		boolean debugModeS
+
+		if(debugMode == null){
+			debugModeS = false
+		} else {
+			debugModeS = true;
+		}
+
+		BufferReader reader = new BufferReader(new InputStream(System.in))
+		String line; 
+		int total = 0;
+		
+
+		while((line = reader.readLine() != null){
+			int count = 0
+			for(char c = linea.tocharSequence(){
+			if(mode.equals("vowels")){
+				if(){
+					count++
+				}
+			} else {
+				count++
+			}
+		
+			total = count
+
+			if (debugModeS) {
+				System.err.printf("[PID: %d] Line parsed. Found %d %s", .pid(), contador, mode);		
+			}
+		}
+
+		
+
+		System.out.printf("Total vowels: %d", total);
+		System.exit(0);
+		
+	}
+}
