@@ -12,7 +12,7 @@ tags:
 > El año pasado los módulos estaban cruzados: Kotlin se examinaba en la Optativa y Android con vistas en PMDMO. Aquí van colocados por contenido.
 >
 > **1.er trimestre**
-> - 🧪 [[Examen 2025-26 - Kotlin RA1 (1T)]] — Kotlin (ejercicios 1, 2, 3 y 5) · sin enunciado.
+> - 🧪 [[Examen 2025-26 - Kotlin RA1 (1T)]] ✅ — Kotlin (ejercicios 1, 2, 3 y 5) · enunciados intuidos, explicación desde cero y solución probada.
 > - 🧪 [[Examen 2025-26 - Android StockKeeper RA1-RA2 (1T)]] — Android con vistas, `RecyclerView` y Room · enunciado en fotos.
 >	- ✅ [[Examen 2025-26 - StockKeeper resuelto paso a paso]] — resuelto con el estilo de Tasks, los 18 requisitos y un tutorial desde cero.
 >
@@ -61,6 +61,7 @@ tags:
 - [[Ejercicios Bloque 15]] ✅ ejercicios 1–6 (crear y convertir colecciones · operadores · métodos de listas · `filter`/`sortedBy` · secuencias)
 
 > [!tip] Preparación de examen (Kotlin, 03/12)
+> - 📘 [[Resumen test Kotlin temas 1-11]] ✅ resumen de la teoría para el test: ideas clave, trampas del test y chuleta final de los 11 temas.
 > - 🧪 [[Cuestionarios Kotlin temas 1-11]] ✅ los 11 cuestionarios del aula (529 preguntas) con la respuesta plegada, el porqué y el enlace al apunte.
 > - [[Tests Android]]: el volcado original de esos cuestionarios, sin respuestas.
 
