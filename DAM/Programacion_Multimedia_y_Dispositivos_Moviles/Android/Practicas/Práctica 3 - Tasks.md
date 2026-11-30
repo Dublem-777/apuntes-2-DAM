@@ -28,7 +28,7 @@ tags:
 > **Cambio respecto al proyecto (2026-11-24):** por indicación del profesor, `MainViewModel` solo recibe el `Repository` (ya no el `Application`) y su `Factory` es una clase anidada que recibe el repositorio y sobrescribe `create(modelClass)` **sin** `extras: CreationExtras`; la actividad se lo da con `(application as App).repository`. `MainUiEvent.ShowMessage` lleva los ids `R.string.…` y el dato del hueco (`messageArg`), y la actividad hace el `getString`. El proyecto de `Programas_clase/` sigue con la versión anterior.
 
 > [!important] ¿Entra en el examen?
-> Muy probablemente se parezca mucho. El examen del 1.er trimestre del curso pasado, [[Examen 2025-26 - Android StockKeeper RA1-RA2 (1T)]], es **el mismo esqueleto** con otro tema: lista con `RecyclerView`, base de datos con Room, diálogo de confirmación al borrar y `Snackbar` con deshacer. Si dominas esta práctica, el examen solo cambia la entidad y los campos. Lo que más pesa:
+> Muy probablemente se parezca mucho. El examen del 1.er trimestre del curso pasado, [[Examen_2025-26_-_Android_StockKeeper_RA1-RA2_(1T)]], es **el mismo esqueleto** con otro tema: lista con `RecyclerView`, base de datos con Room, diálogo de confirmación al borrar y `Snackbar` con deshacer. Si dominas esta práctica, el examen solo cambia la entidad y los campos. Lo que más pesa:
 > 1. **Room de punta a punta**: entidad → Dao (`Flow` sin `suspend`, el resto `suspend`) → `AppDatabase` → `App` con `by lazy`.
 > 2. **Repositorio + ViewModel + factoría** que recibe el repositorio (la actividad lo saca con `application as App`).
 > 3. **`ListAdapter`** con dos botones por fila y su lambda.

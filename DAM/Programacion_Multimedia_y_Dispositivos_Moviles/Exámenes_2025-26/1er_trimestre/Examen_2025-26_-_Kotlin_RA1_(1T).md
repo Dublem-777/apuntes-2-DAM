@@ -30,7 +30,7 @@ tags:
 - [[#Ejercicio 1 · Point con operador menos y extensión toPoint]]
 - [[#Ejercicio 2 · NotificacionBuilder con lambda con receptor]]
 - [[#Ejercicio 3 · Sumar una lista nullable de nullables]]
-- [[#Ejercicio 4 · Sin entregar]]
+- [[#Ejercicio 4 · Propuesta: resultado genérico con sealed class]] ⚠️ inventado, no es el real
 - [[#Ejercicio 5 · Jerarquía de vehículos]]
 
 ---
@@ -380,10 +380,152 @@ fun main() {
 4. `?: 0`: si toda la cadena dio `null` (la lista no existía), el resultado es `0`. Es como una caja que puede no estar y que puede tener huecos vacíos: si no está, la suma es 0; si está, se suman solo los huecos con número.
 
 ---
-## Ejercicio 4 · Sin entregar
+## Ejercicio 4 · Propuesta: resultado genérico con sealed class
 
-> [!warning] Ejercicio sin datos
-> La carpeta `Ejercicio-4/` solo tiene el `.gitignore`: no se entregó y no queda ningún código del que deducir el enunciado. Por los temas que no aparecen en los otros cuatro ejercicios, podría ser de **sealed classes / interfaces**, **genéricos** o **delegación**, pero es solo una suposición; no se inventa un enunciado.
+> [!danger] ⚠️ Esto es solo una idea: NO es el ejercicio 4 real
+> La carpeta `Ejercicio-4/` solo tiene el `.gitignore`: **no se entregó y no queda ningún código ni enunciado**. Lo que sigue **no se ha sacado de ninguna fuente**: es un ejercicio **inventado** que podría caer en el examen, y **en ningún caso es fiable** que sea lo que se pidió ni lo que se vaya a pedir.
+> Es **solo una suposición**, basada en una única pista: los ejercicios 1, 2, 3 y 5 tocan operadores, _extension functions_, lambdas con receptor, nullables y herencia, así que los temas que **no salen** son _sealed classes_ (Tema 7) y **genéricos** (Tema 9). Igual de bien podría haber sido de delegación (`by`, `lazy`), interfaces, colecciones o cualquier otra cosa.
+> Úsalo como **práctica extra**, no como predicción.
+
+> [!question] Enunciado (inventado)
+> 1. Crea una _sealed class_ genérica `OperationResult<out T>` que represente el resultado de una operación, con tres casos posibles:
+>    - `Success`: guarda el dato obtenido (`data`), del tipo que sea.
+>    - `Error`: guarda un mensaje de error (`message`).
+>    - `Loading`: la operación aún no ha terminado (no guarda nada).
+> 2. Crea una _extension function_ genérica `describe()` sobre `OperationResult<T>` que devuelva un texto según el caso, usando un `when` **sin rama `else`**.
+> 3. Crea una función `divide(a, b)` que devuelva un `OperationResult<Int>`: un `Error` si `b` es 0 y un `Success` con el cociente en otro caso.
+> 4. Crea una función genérica `getOrDefault(default)` que devuelva el dato si es un éxito o el valor por defecto si no lo es.
+> 5. Demuéstralo en `main` con una lista que mezcle resultados de distintos tipos.
+
+### Clases y métodos introducidos
+- `sealed class`: clase abstracta cuyas subclases directas están **cerradas** y se conocen al compilar.
+- `<out T>`: parámetro de tipo **covariante**; un `OperationResult<Int>` se puede usar donde se espera un `OperationResult<Any>`.
+- `Nothing`: tipo que es subtipo de **todos** los tipos; lo usan `Error` y `Loading`, que no llevan dato.
+- `data object`: un único objeto (_singleton_) con un `toString()` legible.
+- `fun <T> OperationResult<T>.describe()`: _extension function_ **genérica**.
+- `when` exhaustivo + _smart cast_: con una _sealed class_ no hace falta `else` y, dentro de cada rama, `this` ya es del subtipo.
+
+> **Términos explicados:** [[07 - POO II#Sealed classes|Sealed classes]] · [[07 - POO II#Data object declarations|Data object declarations]] · [[09 - Genéricos#2. Funciones parametrizadas|2. Funciones parametrizadas]] · [[09 - Genéricos#3. Clases e interfaces parametrizadas|3. Clases parametrizadas]] · [[09 - Genéricos#9. Varianza (invarianza, covarianza y contravarianza)|9. Varianza]] · [[08 - POO III#5. Extension functions|5. Extension functions]]
+
+### Explicación desde cero
+
+#### ¿Qué es una _sealed class_?
+Con `open class Vehiculo` (ejercicio 5) **cualquiera** puede crear más hijas: mañana alguien añade `Camion` y nadie se entera. Una `sealed class` es como un **menú cerrado de un restaurante**: solo hay los platos que vienen escritos y no se pueden pedir otros. Las hijas se declaran (normalmente dentro de la propia clase) y no puede haber más.
+
+```kotlin
+sealed class Light {
+    data object Red : Light()
+    data object Green : Light()
+}
+```
+
+La gran ventaja aparece en el `when`: como el compilador **sabe** que solo existen esas hijas, si las cubres todas no te pide `else`, y si mañana añades una hija nueva, el `when` deja de compilar hasta que la trates. Es un aviso gratis.
+
+> [!note] _Sealed class_ vs `enum`
+> En un `enum` todos los valores son del **mismo tipo** y con los mismos datos. En una _sealed class_ cada hija es un **tipo distinto** y puede llevar datos distintos: `Success` lleva un dato, `Error` un mensaje y `Loading` nada. Por eso aquí no sirve un `enum`.
+
+#### Genéricos: una caja que vale para cualquier cosa
+`Success` debe poder guardar un `Int` (resultado de una división), un `String` (un nombre de usuario)… En lugar de crear `SuccessInt`, `SuccessString`, etc., se usa un **parámetro de tipo** `T`: «aquí irá un tipo que decidirá quien lo use». Es como una **caja con etiqueta en blanco**: al usarla escribes en la etiqueta qué guarda.
+
+```kotlin
+val a: OperationResult<Int> = OperationResult.Success(5)          // T = Int
+val b: OperationResult<String> = OperationResult.Success("Hola")  // T = String
+```
+
+#### ¿Y qué `T` usan `Error` y `Loading`? `Nothing` + `out`
+`Error` y `Loading` **no llevan dato**, así que no tienen un `T` que poner. Se usa `Nothing`, un tipo especial que es **hijo de todos los tipos** (no tiene ningún valor).
+
+Para que un `Error` (que es `OperationResult<Nothing>`) se pueda devolver donde se espera un `OperationResult<Int>`, el `T` se marca como `out` (**covariante**). Con la analogía de los apuntes: si pides una bolsa de **frutas** para **sacar** cosas, te vale una bolsa de manzanas. `out` significa «de aquí solo se **saca** `T`, nunca se mete», y entonces:
+
+- `Nothing` es hijo de `Int` → `OperationResult<Nothing>` vale como `OperationResult<Int>`.
+- `Int` es hijo de `Any` → `OperationResult<Int>` vale como `OperationResult<Any>` (por eso la lista de `main` puede mezclar tipos).
+
+> [!warning] Trampa típica
+> Sin el `out`, `divide()` no compila: el compilador dice que `Error` no es un `OperationResult<Int>`. Si te sale un _type mismatch_ con genéricos, mira si falta `out`.
+
+#### Extension function genérica
+Igual que `fun Double.toPoint()` en el ejercicio 1, pero con un `<T>` delante para que valga para cualquier `OperationResult<T>`:
+
+```kotlin
+fun <T> OperationResult<T>.describe(): String = …
+```
+
+Dentro, `this` es el resultado; en cada rama del `when`, gracias al _smart cast_, ya puedes usar `data` o `message` directamente.
+
+> [!tip] Cómo atacarlo en el examen
+> 1. Escribe la `sealed class` con sus tres hijas (las que no llevan dato, con `Nothing`).
+> 2. Pon `out` en el `<T>`.
+> 3. En el `when`, una rama por hija: `is` para las clases y el nombre a secas para el `object`. Nada de `else`.
+
+### Código fuente (propuesta, `Main.kt`)
+
+```kotlin
+// Jerarquía restringida: solo existen estos tres resultados posibles.
+// out T → covariante: un OperationResult<Int> vale donde se espera un OperationResult<Any>
+sealed class OperationResult<out T> {
+    // Éxito: guarda el dato, del tipo que sea
+    data class Success<T>(val data: T) : OperationResult<T>()
+
+    // Error: no lleva dato, así que usa Nothing (subtipo de todos los tipos)
+    data class Error(val message: String) : OperationResult<Nothing>()
+
+    // Cargando: no tiene datos, basta con un único objeto
+    data object Loading : OperationResult<Nothing>()
+}
+
+// Extension function genérica: sirve para cualquier OperationResult<T>
+// El when no lleva else: el compilador sabe que solo hay tres subtipos
+fun <T> OperationResult<T>.describe(): String = when (this) {
+    is OperationResult.Success -> "Éxito: $data"          // smart cast: aquí this es Success
+    is OperationResult.Error -> "Error: $message"
+    OperationResult.Loading -> "Cargando..."               // es un object: se compara sin is
+}
+
+// Devuelve Error en lugar de lanzar una excepción al dividir entre 0
+fun divide(a: Int, b: Int): OperationResult<Int> =
+    if (b == 0) OperationResult.Error("No se puede dividir entre 0")
+    else OperationResult.Success(a / b)
+
+// Función genérica: el dato del éxito o un valor por defecto
+fun <T> OperationResult<T>.getOrDefault(default: T): T =
+    if (this is OperationResult.Success) data else default
+
+fun main() {
+    val results: List<OperationResult<Any>> = listOf(
+        divide(10, 2),
+        divide(5, 0),
+        OperationResult.Success("Usuario Daniel"),
+        OperationResult.Loading
+    )
+
+    results.forEach { println(it.describe()) }
+
+    println("Con valor por defecto: ${divide(5, 0).getOrDefault(-1)}")
+    println("Éxitos: ${results.count { it is OperationResult.Success }}")
+}
+```
+
+> [!tip] Salida por consola
+> ```text
+> Éxito: 5
+> Error: No se puede dividir entre 0
+> Éxito: Usuario Daniel
+> Cargando...
+> Con valor por defecto: -1
+> Éxitos: 2
+> ```
+
+> [!note] ¿Por qué `OperationResult` y no `Result`?
+> Kotlin ya trae una clase `kotlin.Result`. Llamar igual a la tuya funciona, pero se presta a confusiones al leer el código o al importar; con otro nombre se evita.
+
+### Explicación paso a paso
+1. **`sealed class OperationResult<out T>`**: define el «menú cerrado» de resultados. El `out` hace que los resultados sean covariantes.
+2. **`Success<T>(val data: T)`**: la única hija con dato; hereda de `OperationResult<T>` con el mismo `T`.
+3. **`Error` y `Loading`** heredan de `OperationResult<Nothing>`. Gracias a `out`, sirven como resultado de cualquier tipo. `Loading` es un `data object` porque no tiene datos y basta con uno.
+4. **`describe()`**: `when (this)` con una rama por hija y **sin `else`**. En cada rama el _smart cast_ deja usar `data` o `message`.
+5. **`divide()`**: en vez de lanzar una excepción al dividir entre 0, devuelve un `Error`. Quien la llama está obligado a mirar qué ha salido.
+6. **`getOrDefault()`**: si es `Success`, devuelve `data`; si no, el valor por defecto.
+7. **`main`**: la lista es de `OperationResult<Any>` y mezcla un `Int`, un `String`, un `Error` y `Loading`; todo encaja por la covarianza. `count { it is … }` cuenta los éxitos.
 
 ---
 ## Ejercicio 5 · Jerarquía de vehículos
@@ -703,12 +845,14 @@ fun main() {
 | Herencia | `open class` · `open fun` · `override fun` | Todo es `final` por defecto |
 | Llamar al padre | `super.calcularPrecioFinal()` | Reutiliza el cálculo y se añade lo propio |
 | Comprobación de tipo | `is Coche` | Comprueba el tipo real en tiempo de ejecución |
+| _Sealed class_ (ej. 4, propuesta) | `sealed class OperationResult<out T>` | Hijas cerradas: `when` sin `else` |
+| Covarianza + `Nothing` (ej. 4, propuesta) | `<out T>` · `OperationResult<Nothing>` | `Error` vale como resultado de cualquier tipo |
 
 ## Relaciones
 
 - [[03 - Funciones]] · [[04 - Estructuras básicas]] · [[05 - Operaciones con tipos nullables]] · [[10 - Programación funcional]] · [[11 - Colecciones]]
 - [[06 - POO I]] · [[07 - POO II]] · [[08 - POO III]]
-- Otros exámenes de 2025-26: [[Examen 2025-26 - Android StockKeeper RA1-RA2 (1T)]] · [[Examen 2025-26 - Compose CallApp RA3 (2T)]] · [[Examen 2025-26 - Compose API REST RA3-RA4 (2T)]]
+- Otros exámenes de 2025-26: [[Examen_2025-26_-_Android_StockKeeper_RA1-RA2_(1T)]] · [[Examen_2025-26_-_Compose_CallApp_RA3_(2T)]] · [[Examen_2025-26_-_Compose_API_REST_RA3-RA4_(2T)]]
 
 ## Para repasar
 
@@ -719,3 +863,4 @@ fun main() {
 - [ ] Sé ver que un `when` cuyo resultado no se guarda **no cambia nada** (el aviso `expression is unused` lo delata).
 - [ ] Sé validar parámetros del constructor antes de guardarlos en propiedades.
 - [ ] Sé usar `open`, `override` y `super` en una jerarquía de clases.
+- [ ] (Propuesta del ej. 4) Sé escribir una _sealed class_ genérica con `out T` y recorrerla con un `when` sin `else`.

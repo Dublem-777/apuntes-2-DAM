@@ -15,7 +15,7 @@ tags:
 
 > [!info] Origen
 > **Optativa** · [[DAM/Programacion_Multimedia_y_Dispositivos_Moviles/Indice|temario en Programación Multimedia y Dispositivos Móviles]] · Examen del 1.er trimestre del curso pasado (RA1 y RA2)  
-> Enunciado original, fotos y solución del compañero: [[Examen 2025-26 - Android StockKeeper RA1-RA2 (1T)]]  
+> Enunciado original, fotos y solución del compañero: [[Examen_2025-26_-_Android_StockKeeper_RA1-RA2_(1T)]]  
 > Modelo en el que se calca: [[Práctica 3 - Tasks]] · [[Guía - Tutorial Tasks paso a paso]]  
 > Apuntes en los que se apoya: [[23 - Room]] · [[18 - ViewModel]] · [[20 - Listas]] · [[03 - Recursos]] · [[13 - Menús]] · todos los términos, en [[#Dónde se explica cada término]]
 
@@ -165,7 +165,7 @@ Todo lo demás (Gradle, `AppDatabase`, `App`, repositorio, factoría, `Channel`,
 
 ## Fallos de la solución del compañero
 
-La solución de [[Examen 2025-26 - Android StockKeeper RA1-RA2 (1T)]] funciona en lo básico, pero se deja requisitos. Te sirve para ver **qué mira el profe**:
+La solución de [[Examen_2025-26_-_Android_StockKeeper_RA1-RA2_(1T)]] funciona en lo básico, pero se deja requisitos. Te sirve para ver **qué mira el profe**:
 
 > [!warning] Lo que incumple
 > - **Req. 14 (filtro):** usa `switchMap` con **dos consultas** (`getAll()` y `getDiscontinued()`), justo lo que el enunciado dice que no hace falta. Aquí el filtro es un `filter` sobre la lista que ya llegó.
@@ -2444,7 +2444,7 @@ Los demás errores de Room y del ViewModel, que son los mismos de Tasks, están 
 
 ## Relaciones
 
-- [[Examen 2025-26 - Android StockKeeper RA1-RA2 (1T)]] · el enunciado original con las fotos y la solución del compañero.
+- [[Examen_2025-26_-_Android_StockKeeper_RA1-RA2_(1T)]] · el enunciado original con las fotos y la solución del compañero.
 - [[Práctica 3 - Tasks]] · [[Guía - Tutorial Tasks paso a paso]] · el mismo esqueleto, explicado archivo a archivo.
 - [[Guía - Cómo hacer un ejercicio de Android]] · la receta general.
 - [[23 - Room]] · [[18 - ViewModel]] · [[20 - Listas]] · [[22 - Corutinas]] · [[03 - Recursos]] · [[07 - Mensajes emergentes]] · [[13 - Menús]] · la teoría de cada pieza (enlaces a cada apartado en [[#Dónde se explica cada término]]).

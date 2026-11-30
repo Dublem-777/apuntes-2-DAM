@@ -342,4 +342,4 @@ class ThronesViewModel : ViewModel() {
 
 ## Relaciones
 
-- Otros exámenes de 2025-26: [[Examen 2025-26 - Kotlin RA1 (1T)]] · [[Examen 2025-26 - Android StockKeeper RA1-RA2 (1T)]] · [[Examen 2025-26 - Compose CallApp RA3 (2T)]]
+- Otros exámenes de 2025-26: [[Examen_2025-26_-_Kotlin_RA1_(1T)]] · [[Examen_2025-26_-_Android_StockKeeper_RA1-RA2_(1T)]] · [[Examen_2025-26_-_Compose_CallApp_RA3_(2T)]]

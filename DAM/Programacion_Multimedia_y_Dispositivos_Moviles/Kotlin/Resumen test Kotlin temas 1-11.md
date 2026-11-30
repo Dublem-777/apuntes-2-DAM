@@ -432,7 +432,7 @@ fun show(r: Response) = when (r) {       // sin else: exhaustivo
 ## Relaciones
 
 - [[Cuestionarios Kotlin temas 1-11]]: las 529 preguntas del aula para practicar con este resumen.
-- [[Examen 2025-26 - Kotlin RA1 (1T)]]: la parte práctica (código con TODO) del examen del año pasado.
+- [[Examen_2025-26_-_Kotlin_RA1_(1T)]]: la parte práctica (código con TODO) del examen del año pasado.
 - Apuntes: [[01 - Introduccion a Kotlin]] · [[02 - Jerarquia de tipos]] · [[03 - Funciones]] · [[04 - Estructuras básicas]] · [[05 - Operaciones con tipos nullables]] · [[06 - POO I]] · [[07 - POO II]] · [[08 - POO III]] · [[09 - Genéricos]] · [[10 - Programación funcional]] · [[11 - Colecciones]]
 
 ## Para repasar

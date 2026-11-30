@@ -715,4 +715,4 @@ class StockViewModel(application: Application) : AndroidViewModel(application) {
 - Resuelto y explicado desde cero: [[Examen 2025-26 - StockKeeper resuelto paso a paso]]
 - [[07 - Mensajes emergentes]] · [[08 - Gestión de la entrada de texto]]
 - [[Práctica 2 - Login con Snackbar y diálogo]]
-- Otros exámenes de 2025-26: [[Examen 2025-26 - Kotlin RA1 (1T)]] · [[Examen 2025-26 - Compose CallApp RA3 (2T)]] · [[Examen 2025-26 - Compose API REST RA3-RA4 (2T)]]
+- Otros exámenes de 2025-26: [[Examen_2025-26_-_Kotlin_RA1_(1T)]] · [[Examen_2025-26_-_Compose_CallApp_RA3_(2T)]] · [[Examen_2025-26_-_Compose_API_REST_RA3-RA4_(2T)]]

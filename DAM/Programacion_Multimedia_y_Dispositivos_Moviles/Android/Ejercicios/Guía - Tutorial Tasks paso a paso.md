@@ -1410,4 +1410,4 @@ Repasa la lista del [[#1. Leer el enunciado y sacar la lista de requisitos|paso 
 - [[Práctica 3 - Tasks]] · el enunciado con las capturas, la solución y su esquema.
 - [[Guía - Cómo hacer un ejercicio de Android]] · la receta general de 7 pasos.
 - [[23 - Room]] · [[18 - ViewModel]] · [[20 - Listas]] · [[22 - Corutinas]] · la teoría de cada capa.
-- [[Examen 2025-26 - Android StockKeeper RA1-RA2 (1T)]] · el examen del curso pasado con el mismo esqueleto: después de esta guía, intenta hacerlo.
+- [[Examen_2025-26_-_Android_StockKeeper_RA1-RA2_(1T)]] · el examen del curso pasado con el mismo esqueleto: después de esta guía, intenta hacerlo.

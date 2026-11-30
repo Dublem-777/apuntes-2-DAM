@@ -12,13 +12,13 @@ tags:
 > El año pasado los módulos estaban cruzados: Kotlin se examinaba en la Optativa y Android con vistas en PMDMO. Aquí van colocados por contenido.
 >
 > **1.er trimestre**
-> - 🧪 [[Examen 2025-26 - Kotlin RA1 (1T)]] ✅ — Kotlin (ejercicios 1, 2, 3 y 5) · enunciados intuidos, explicación desde cero y solución probada.
-> - 🧪 [[Examen 2025-26 - Android StockKeeper RA1-RA2 (1T)]] — Android con vistas, `RecyclerView` y Room · enunciado en fotos.
+> - 🧪 [[Examen_2025-26_-_Kotlin_RA1_(1T)]] ✅ — Kotlin (ejercicios 1, 2, 3 y 5) · enunciados intuidos, explicación desde cero y solución probada.
+> - 🧪 [[Examen_2025-26_-_Android_StockKeeper_RA1-RA2_(1T)]] — Android con vistas, `RecyclerView` y Room · enunciado en fotos.
 >	- ✅ [[Examen 2025-26 - StockKeeper resuelto paso a paso]] — resuelto con el estilo de Tasks, los 18 requisitos y un tutorial desde cero.
 >
 > **2.º trimestre**
-> - 🧪 [[Examen 2025-26 - Compose CallApp RA3 (2T)]] — Jetpack Compose, navegación y Room · enunciado completo en fotos.
-> - 🧪 [[Examen 2025-26 - Compose API REST RA3-RA4 (2T)]] — Jetpack Compose y Retrofit · sin enunciado.
+> - 🧪 [[Examen_2025-26_-_Compose_CallApp_RA3_(2T)]] — Jetpack Compose, navegación y Room · enunciado completo en fotos.
+> - 🧪 [[Examen_2025-26_-_Compose_API_REST_RA3-RA4_(2T)]] — Jetpack Compose y Retrofit · sin enunciado.
 
 # Kotlin
 
