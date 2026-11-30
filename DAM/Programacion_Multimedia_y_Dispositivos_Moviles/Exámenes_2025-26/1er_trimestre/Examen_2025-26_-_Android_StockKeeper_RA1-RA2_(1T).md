@@ -15,7 +15,7 @@ tags:
 > [[DAM/Programacion_Multimedia_y_Dispositivos_Moviles/Indice|PMDM]] · Examen real del curso **2025-26** · **1.er trimestre** · RA1 y RA2
 > **Módulo del año pasado:** PMDMO (el año pasado Android con vistas se daba ahí; este curso está en la Optativa)
 > **Fecha:** 12/12/2025 (fecha de las fotos)
-> **Archivos:** `Exámenes 2025-26/1er trimestre/Examen RA1 y RA2 - StockKeeper/`
+> **Archivos:** `Exámenes_2025-26/1er_trimestre/Examen_RA1_y_RA2_-_StockKeeper/`
 
 > [!warning] Solución de un compañero, sin corregir
 > El código es lo que entregó un compañero del curso pasado, **no** la corrección del profesor: puede tener fallos o estar incompleto. Se guarda tal cual, sin retocar.

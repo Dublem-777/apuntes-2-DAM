@@ -15,7 +15,7 @@ tags:
 > [[DAM/Programacion_Multimedia_y_Dispositivos_Moviles/Indice|PMDM]] · Examen real del curso **2025-26** · **2.º trimestre** · RA3
 > **Módulo del año pasado:** PMDMO
 > **Fecha:** 30/01/2026 (impresa en el enunciado)
-> **Archivos:** `Exámenes 2025-26/2º trimestre/Examen RA3 - CallApp/`
+> **Archivos:** `Exámenes_2025-26/2º_trimestre/Examen_RA3_-_CallApp/`
 
 > [!warning] Solución de un compañero, sin corregir
 > El código es lo que entregó un compañero del curso pasado, **no** la corrección del profesor: puede tener fallos o estar incompleto. Se guarda tal cual, sin retocar.

@@ -15,7 +15,7 @@ tags:
 > [[DAM/Programacion_Multimedia_y_Dispositivos_Moviles/Indice|PMDM]] · Examen real del curso **2025-26** · **2.º trimestre** · RA3 y RA4
 > **Módulo del año pasado:** Optativa
 > **Fecha:** hacia el 02/02/2026 (fecha de los archivos)
-> **Archivos:** `Exámenes 2025-26/2º trimestre/Examen RA3 y RA4 - API REST/`
+> **Archivos:** `Exámenes_2025-26/2º_trimestre/Examen_RA3_y_RA4_-_API_REST/`
 
 > [!warning] Solución de un compañero, sin corregir
 > El código es lo que entregó un compañero del curso pasado, **no** la corrección del profesor: puede tener fallos o estar incompleto. Se guarda tal cual, sin retocar.

@@ -17,7 +17,7 @@ tags:
 > [[DAM/Programacion_Multimedia_y_Dispositivos_Moviles/Indice|PMDM]] · Examen real del curso **2025-26** · **1.er trimestre** · RA1
 > **Módulo del año pasado:** Optativa (el año pasado Kotlin se daba ahí; este curso está en PMDM)
 > **Fecha:** hacia el 09/12/2025 (fecha de los archivos)
-> **Archivos:** `Exámenes 2025-26/1er trimestre/Examen RA1 - Kotlin/`
+> **Archivos:** `Exámenes_2025-26/1er_trimestre/Examen_RA1_-_Kotlin/`
 
 > [!warning] Enunciados intuidos
 > **No hay enunciado**: solo el código que entregó un compañero del curso pasado para los ejercicios 1, 2, 3 y 5 (la carpeta del ejercicio 4 venía vacía). Los enunciados de abajo están **reconstruidos a partir de ese código**: nombres de clases, valores por defecto y reglas de precio salen de ahí. Pueden no coincidir palabra por palabra con lo que pidió el profesor.
