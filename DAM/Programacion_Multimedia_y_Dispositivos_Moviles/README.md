@@ -7,7 +7,7 @@
 
 | Carpeta | Notas |
 | --- | --- |
-| [Android](Android/README.md) | 36 |
+| [Android](Android/README.md) | 37 |
 | [Exámenes_2025-26](Ex%C3%A1menes_2025-26/README.md) | 4 |
 | [Kotlin](Kotlin/README.md) | 39 |
 
@@ -127,6 +127,7 @@
 - [Práctica 3 - Tasks](Android/Practicas/Pr%C3%A1ctica%203%20-%20Tasks.md) ✅ completa (Room + ViewModel + repositorio · enunciado: [Task](Android/Ejercicios/Task.md)) · 🎯 muy parecida al examen
 	- [Guía - Tutorial Tasks paso a paso](Android/Ejercicios/Gu%C3%ADa%20-%20Tutorial%20Tasks%20paso%20a%20paso.md) ✅ tutorial desde cero (archivo a archivo, pruebas, errores típicos y plan de examen)
 - [Examen 2025-26 - StockKeeper resuelto paso a paso](Android/Examenes/Examen%202025-26%20-%20StockKeeper%20resuelto%20paso%20a%20paso.md) ✅ examen del curso pasado resuelto con el estilo de Tasks (18 requisitos, tutorial desde cero y fallos típicos sin internet)
+	- [Examen Android - Qué copiar de Tasks](Android/Examenes/Examen%20Android%20-%20Qu%C3%A9%20copiar%20de%20Tasks.md) ✅ orden de creación (qué se copia literal y qué se cambia) y las 6 piezas que Tasks no tiene
 - [24 - Preferencias]
 - [25 - Fragmentos]
 - [26 - Vistas de navegación]

@@ -21,6 +21,10 @@
 
 ## 📁 Examenes
 
+### 📖 Teoría y apuntes
+
+- [Examen Android · Qué copiar de Tasks y qué es nuevo](Examenes/Examen%20Android%20-%20Qu%C3%A9%20copiar%20de%20Tasks.md) ✅
+
 ### 💻 Ejercicios y actividades
 
 - [Examen 2025-26 · StockKeeper resuelto paso a paso](Examenes/Examen%202025-26%20-%20StockKeeper%20resuelto%20paso%20a%20paso.md) ✅

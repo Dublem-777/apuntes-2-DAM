@@ -111,6 +111,7 @@ tags:
 - [[Práctica 3 - Tasks]] ✅ completa (Room + ViewModel + repositorio · enunciado: [[Task]]) · 🎯 muy parecida al examen
 	- [[Guía - Tutorial Tasks paso a paso]] ✅ tutorial desde cero (archivo a archivo, pruebas, errores típicos y plan de examen)
 - [[Examen 2025-26 - StockKeeper resuelto paso a paso]] ✅ examen del curso pasado resuelto con el estilo de Tasks (18 requisitos, tutorial desde cero y fallos típicos sin internet)
+	- [[Examen Android - Qué copiar de Tasks]] ✅ orden de creación (qué se copia literal y qué se cambia) y las 6 piezas que Tasks no tiene
 - [24 - Preferencias]
 - [25 - Fragmentos]
 - [26 - Vistas de navegación]

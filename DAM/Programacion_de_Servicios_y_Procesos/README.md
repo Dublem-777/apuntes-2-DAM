@@ -7,7 +7,7 @@
 
 | Carpeta | Notas |
 | --- | --- |
-| [Preparación_examen_temas_3_a_5](Preparaci%C3%B3n_examen_temas_3_a_5/README.md) | 6 |
+| [Preparación_examen_temas_3_a_5](Preparaci%C3%B3n_examen_temas_3_a_5/README.md) | 7 |
 | [Tema 1](Tema%201/README.md) | 4 |
 | [Tema 2](Tema%202/README.md) | 5 |
 | [Tema 3](Tema%203/README.md) | 2 |
@@ -26,6 +26,7 @@
 > [!TIP]
 > **Preparación de examen RA2 (Temas 3, 4 y 5)**
 > - 🐣 [Explicación desde cero](Preparaci%C3%B3n_examen_temas_3_a_5/1%20-%20Teoria/1.1%20Explicacion%20desde%20cero%20%28T3-T5%29.md) — empieza aquí: solo lo que sale en los tests (hilos, cerrojos, semáforos, barreras, variables atómicas y ejecutores) con analogías, avisos de test, qué sincronizador toca según el enunciado, plantilla del práctico y chuleta.
+> - 🗂️ [Fichas de cada herramienta](Preparaci%C3%B3n_examen_temas_3_a_5/1%20-%20Teoria/1.2%20Fichas%20de%20cada%20herramienta%20%28T3-T8%29.md) — qué es cada herramienta (de `Thread` a `ExecutorCompletionService`), cuándo se usa, cómo se usa en pasos, código mínimo y errores típicos. Para consultar rápido mientras completas un `TODO`.
 > - 🧭 [Guía práctica desde cero](Preparaci%C3%B3n_examen_temas_3_a_5/3%20-%20Practico/3.0%20Guia%20practica%20desde%20cero%20%28T3-T8%29.md) — para el práctico: cómo reconocer la herramienta en una historia (el profe no la dirá) y un ejemplo ejecutado de cada una, todos en la cocina del friegaplatos: hilos, `interrupt`/`join`, `synchronized`, `volatile`, `wait`/`notifyAll`, `Lock` + `Condition`, `Semaphore`, las cuatro barreras, atómicas (T6) y ejecutores (T8). Proyecto en `GuiaPractica/`.
 > - 🏋️ [3.2 Ejercicios con TODO (T3-T8)](Preparaci%C3%B3n_examen_temas_3_a_5/3%20-%20Practico/3.2%20Ejercicios%20con%20TODO%20%28T3-T8%29.md) — 15 historias para adivinar la herramienta y 6 ejercicios con `// TODO` (dos simulacros de dos ejercicios + dos extra), con solución plegada y salida real. Proyecto en `EjerciciosTODO/`.
 > - 🍽️ [3.3 Ejercicio completo resuelto (T3-T8)](Preparaci%C3%B3n_examen_temas_3_a_5/3%20-%20Practico/3.3%20Ejercicio%20completo%20resuelto%20%28T3-T8%29.md) — un solo ejercicio con **todo** lo de la guía práctica (una noche en el restaurante: de los hilos y `volatile` a `Phaser`, `Exchanger`, atómicas y los cuatro usos del ejecutor), resuelto clase a clase, con la salida real explicada y pruebas para romperlo. Proyecto en `EjercicioCompleto/`.

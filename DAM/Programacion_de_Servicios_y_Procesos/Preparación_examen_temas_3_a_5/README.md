@@ -8,6 +8,7 @@
 ### 📖 Teoría y apuntes
 
 - [1.1 · Explicación desde cero (Temas 3, 4, 5, 6 y 8)](1%20-%20Teoria/1.1%20Explicacion%20desde%20cero%20%28T3-T5%29.md) ✅
+- [1.2 · Fichas de cada herramienta (Temas 3 a 8)](1%20-%20Teoria/1.2%20Fichas%20de%20cada%20herramienta%20%28T3-T8%29.md) ✅
 
 ### ✅ Cuestionarios y exámenes
 
