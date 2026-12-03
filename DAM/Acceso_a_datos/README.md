@@ -16,6 +16,10 @@
 
 - [04 · Reglas de nomenclatura en los ejercicios](04%20-%20Reglas%20de%20nomenclatura%20en%20los%20ejercicios.md)
 
+### 📎 Otros
+
+- [Pruebas de la API de salas](pruebas.md)
+
 ---
 
 ## 🗂️ Índice de la asignatura

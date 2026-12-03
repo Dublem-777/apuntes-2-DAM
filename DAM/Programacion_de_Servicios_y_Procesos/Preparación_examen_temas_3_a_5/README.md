@@ -19,12 +19,14 @@
 ### 📖 Teoría y apuntes
 
 - [3.0 · Guía práctica desde cero (Temas 3 a 8)](3%20-%20Practico/3.0%20Guia%20practica%20desde%20cero%20%28T3-T8%29.md) ✅
+- [3.5 · Explicación de los ejercicios en estático (Temas 3 a 8)](3%20-%20Practico/3.5%20Explicacion%20de%20los%20ejercicios%20en%20estatico%20%28T3-T8%29.md) ✅
 
 ### 💻 Ejercicios y actividades
 
 - [3.1 · Examen RA2 (Hilos) resuelto paso a paso](3%20-%20Practico/3.1%20Examen%20RA2%20resuelto%20paso%20a%20paso%20%28T3-T5%29.md) ✅
 - [3.2 · Ejercicios con TODO (Temas 3 a 8)](3%20-%20Practico/3.2%20Ejercicios%20con%20TODO%20%28T3-T8%29.md) ✅
 - [3.3 · Ejercicio completo: una noche en el restaurante (Temas 3 a 8)](3%20-%20Practico/3.3%20Ejercicio%20completo%20resuelto%20%28T3-T8%29.md) ✅
+- [3.4 · Ejercicios con TODO en estático (Temas 3 a 8)](3%20-%20Practico/3.4%20Ejercicios%20con%20TODO%20en%20estatico%20%28T3-T8%29.md) ✅
 
 ## 🧩 Proyecto de código: [EjercicioCompleto](3%20-%20Practico/EjercicioCompleto)
 
@@ -41,6 +43,30 @@
 ## 🧩 Proyecto de código: [X1_BarEjecutor](3%20-%20Practico/EjerciciosTODO/X1_BarEjecutor)
 
 ## 🧩 Proyecto de código: [X2_Cartas](3%20-%20Practico/EjerciciosTODO/X2_Cartas)
+
+## 📁 3 - Practico/EjerciciosTODOEstatico
+
+## 🧩 Proyecto de código: [E1_Gasolinera](3%20-%20Practico/EjerciciosTODOEstatico/E1_Gasolinera)
+
+## 🧩 Proyecto de código: [E2_Concierto](3%20-%20Practico/EjerciciosTODOEstatico/E2_Concierto)
+
+## 🧩 Proyecto de código: [E3_Remeros](3%20-%20Practico/EjerciciosTODOEstatico/E3_Remeros)
+
+## 🧩 Proyecto de código: [E4_Pasteleria](3%20-%20Practico/EjerciciosTODOEstatico/E4_Pasteleria)
+
+## 🧩 Proyecto de código: [E5_ViajeFinDeCurso](3%20-%20Practico/EjerciciosTODOEstatico/E5_ViajeFinDeCurso)
+
+## 🧩 Proyecto de código: [E6_ContadoresTrafico](3%20-%20Practico/EjerciciosTODOEstatico/E6_ContadoresTrafico)
+
+## 🧩 Proyecto de código: [E7_Faro](3%20-%20Practico/EjerciciosTODOEstatico/E7_Faro)
+
+## 🧩 Proyecto de código: [E8_Correctores](3%20-%20Practico/EjerciciosTODOEstatico/E8_Correctores)
+
+## 🧩 Proyecto de código: [E9_EscapeRoom](3%20-%20Practico/EjerciciosTODOEstatico/E9_EscapeRoom)
+
+## 🧩 Proyecto de código: [S1_TallerBicis](3%20-%20Practico/EjerciciosTODOEstatico/S1_TallerBicis)
+
+## 🧩 Proyecto de código: [S2_CadenaMontaje](3%20-%20Practico/EjerciciosTODOEstatico/S2_CadenaMontaje)
 
 ## 📁 3 - Practico/ExamenRA2
 
