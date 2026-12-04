@@ -24,9 +24,9 @@
 ### 💻 Ejercicios y actividades
 
 - [3.1 · Examen RA2 (Hilos) resuelto paso a paso](3%20-%20Practico/3.1%20Examen%20RA2%20resuelto%20paso%20a%20paso%20%28T3-T5%29.md) ✅
-- [3.2 · Ejercicios con TODO (Temas 3 a 8)](3%20-%20Practico/3.2%20Ejercicios%20con%20TODO%20%28T3-T8%29.md) ✅
 - [3.3 · Ejercicio completo: una noche en el restaurante (Temas 3 a 8)](3%20-%20Practico/3.3%20Ejercicio%20completo%20resuelto%20%28T3-T8%29.md) ✅
 - [3.4 · Ejercicios con TODO en estático (Temas 3 a 8)](3%20-%20Practico/3.4%20Ejercicios%20con%20TODO%20en%20estatico%20%28T3-T8%29.md) ✅
+- [3.6 · Examen RA2 del año pasado en estático con TODO (Temas 3 a 5)](3%20-%20Practico/3.6%20Examen%20RA2%20en%20estatico%20con%20TODO%20%28T3-T5%29.md) ✅
 
 ## 🧩 Proyecto de código: [EjercicioCompleto](3%20-%20Practico/EjercicioCompleto)
 
@@ -73,6 +73,12 @@
 ## 🧩 Proyecto de código: [Ejercicio1](3%20-%20Practico/ExamenRA2/Ejercicio1)
 
 ## 🧩 Proyecto de código: [Ejercicio2](3%20-%20Practico/ExamenRA2/Ejercicio2)
+
+## 📁 3 - Practico/ExamenRA2Estatico
+
+## 🧩 Proyecto de código: [Ejercicio1](3%20-%20Practico/ExamenRA2Estatico/Ejercicio1)
+
+## 🧩 Proyecto de código: [Ejercicio2](3%20-%20Practico/ExamenRA2Estatico/Ejercicio2)
 
 ## 📁 3 - Practico/GuiaPractica
 
